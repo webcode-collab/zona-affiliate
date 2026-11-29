@@ -1,324 +1,748 @@
-import os
-import json
-import time
-import glob
-import random
-import asyncio
-import subprocess
-import urllib.request
-import urllib.parse
-from datetime import datetime, timezone, timedelta
-import requests
-import edge_tts
-from PIL import Image, ImageDraw, ImageFont
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zona Affiliate HQ — Studio Konten TikTok Affiliate 3D</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: #0b0f17; color: #f1f5f9; overflow: hidden; display: flex; flex-direction: column; height: 100vh; width: 100vw; }
 
-WIB = timezone(timedelta(hours=7))
-STATE_FILE = "status_affiliate.json"
-ASET_DIR = "aset_produk"
-TEMP_DIR = "temp_affiliate"
+    .topbar { height: 48px; background: #111827; border-bottom: 1px solid #1f2937; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; font-size: 12px; flex-shrink: 0; z-index: 10; }
+    .badges { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .badge { background: #1f2937; border: 1px solid #374151; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+    .badge.gold { border-color: #eab308; color: #facc15; background: rgba(234, 179, 8, 0.14); }
+    .badge.closed { border-color: #ef4444; color: #f87171; background: rgba(239, 68, 68, 0.14); }
+    .badge.weather { border-color: #06b6d4; color: #22d3ee; background: rgba(6, 182, 212, 0.14); }
 
-KATALOG_PRODUK_AFFILIATE = [
-    {
-        "kode": "JHG-01",
-        "nama": "Jas Hujan Gamis Syari Anti Rembes",
-        "kata_kunci_aset": "gamis",
-        "hooks": [
-            "Musim hujan pakai gamis sering ribet dan bagian bawahnya basah kena cipratan? Coba pakai jas hujan model gamis ini!",
-            "Hujan deras tetap anggun dan kering total! Jas hujan gamis bahan tebal anti rembes, gak perlu takut rok atau gamis basah lagi.",
-            "Ibu-ibu dan ukhti wajib simpan ini di jok motor! Jas hujan gamis lebar, muat tas ransel, resleting tertutup rapat anti bocor."
-        ],
-        "cta": "Klik keranjang kuning di pojok kiri bawah sebelum warna favoritmu habis!",
-        "caption": "Musim hujan gak perlu takut gamis basah lagi! Bahan tebal, lebar, anti rembes sampai bawah. Cek keranjang kuning sekarang! 🌧️✨ #jashujangamis #jashujanmuslimah #perlengkapanhujan #racuntiktok #shoptokopedia",
-        "komisi_est": "12% - 15%"
-    },
-    {
-        "kode": "CSP-02",
-        "nama": "Cover Sepatu Hujan PVC Anti Slip",
-        "kata_kunci_aset": "sepatu",
-        "hooks": [
-            "Sepatu mahal rusak dan bau apek gara-gara kehujanan di jalan? Langsung bungkus pakai cover sepatu PVC anti slip ini!",
-            "Gak perlu nyeker lagi pas hujan deras! Cover sepatu hujan elastis dengan sol karet bergerigi, anti licin dan gampang dilipat.",
-            "Anak sekolah dan pekerja kantoran wajib simpan ini di tas! Sepatu tetap kering kinclong walau menerjang genangan air."
-        ],
-        "cta": "Ambil promo gratis ongkirnya di keranjang kuning kiri bawah sekarang!",
-        "caption": "Selamatkan sepatumu dari becek dan hujan deras! Cover sepatu PVC tebal anti slip, tinggal slup langsung aman. Klik keranjang kuning! 👟🌧️ #coversepatu #jashujansepatu #antiHujan #racunshopee #tiktokaffiliate",
-        "komisi_est": "10% - 15%"
+    .live-pill { display: inline-flex; align-items: center; gap: 6px; color: #facc15; font-weight: 600; }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #facc15; animation: pulseLive 1.4s infinite; }
+    @keyframes pulseLive { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.8); } }
+
+    .workspace { display: flex; flex: 1; position: relative; overflow: hidden; width: 100%; }
+    #canvas-container { flex: 1; position: relative; min-width: 0; background: #090d16; }
+
+    .agent-label {
+      position: absolute; transform: translate(-50%, -100%); pointer-events: none;
+      display: flex; flex-direction: column; align-items: center; gap: 4px; z-index: 5;
     }
-]
+    .bubble {
+      background: #fefce8; color: #0f172a; padding: 5px 11px; border-radius: 8px;
+      font-size: 11px; font-weight: 600; box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+      white-space: nowrap; display: none; border: 1px solid #facc15;
+    }
+    .bubble::after {
+      content: ''; position: absolute; bottom: -5px; left: 50%; transform: translateX(-50%);
+      border-width: 5px 5px 0; border-style: solid; border-color: #fefce8 transparent transparent;
+    }
+    .nametag {
+      background: rgba(17, 24, 39, 0.92); border: 1px solid #4b5563; color: #f8fafc;
+      padding: 3px 10px; border-radius: 14px; font-size: 11px; font-weight: 600;
+      display: flex; align-items: center; gap: 6px; backdrop-filter: blur(4px);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #64748b; }
+    .dot.working { background: #facc15; box-shadow: 0 0 10px #facc15; }
+    .dot.monitoring { background: #ec4899; box-shadow: 0 0 8px #ec4899; }
+    .dot.break { background: #38bdf8; box-shadow: 0 0 8px #38bdf8; }
 
-def waktu_wib():
-    return datetime.now(WIB)
+    .command-box {
+      position: absolute; bottom: 16px; left: 16px; background: rgba(17, 24, 39, 0.95);
+      border: 1px solid #374151; padding: 10px 14px; border-radius: 10px; display: flex; gap: 10px; align-items: center;
+      backdrop-filter: blur(8px); z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,0.5); flex-wrap: wrap;
+    }
+    .cloud-info { font-size: 11px; color: #9ca3af; }
+    button { background: #ca8a04; color: #0f172a; border: none; padding: 8px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 12px; }
+    button:hover { background: #eab308; }
 
-def push_live_status():
-    if os.environ.get("GITHUB_ACTIONS") != "true":
-        return
-    try:
-        subprocess.run(["git", "config", "user.name", "Reza Head Commerce"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        subprocess.run(["git", "config", "user.email", "reza@zonaaffiliate.local"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        subprocess.run(["git", "add", STATE_FILE], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        diff = subprocess.run(["git", "diff", "--staged", "--quiet"], check=False)
-        if diff.returncode != 0:
-            subprocess.run(["git", "commit", "-m", "Live update status studio affiliate"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            subprocess.run(["git", "fetch", "origin", "main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            rb = subprocess.run(["git", "rebase", "-X", "ours", "origin/main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            if rb.returncode != 0:
-                subprocess.run(["git", "rebase", "--abort"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-                subprocess.run(["git", "pull", "-X", "ours", "origin", "main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            subprocess.run(["git", "push", "origin", "main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    except Exception:
-        pass
+    .cam-controls { position: absolute; bottom: 16px; right: 16px; display: flex; gap: 6px; z-index: 10; }
+    .cam-btn { background: rgba(17, 24, 39, 0.9); border: 1px solid #374151; color: #e5e7eb; padding: 6px 10px; font-size: 11px; font-weight: 600; }
+    .cam-btn:hover { background: #374151; }
 
-def load_state():
-    if os.path.exists(STATE_FILE):
-        with open(STATE_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {
-        "office_open": True,
-        "last_updated": "",
-        "active_work": 0,
-        "total_drafts": 0,
-        "watchlist": [],
-        "latest_promo": {},
-        "logs": [],
-        "crew": {
-            "vina": {"name": "Vina", "role": "Affiliate Trend & Hook Scout", "division": "Riset Produk Laris", "status": "Standby", "bubble": "Siap riset hook konversi"},
-            "bima": {"name": "Bima", "role": "9:16 Vertical Video Editor", "division": "Produksi Konten Vertikal", "status": "Standby", "bubble": "Siap render video 9:16"},
-            "maya": {"name": "Maya", "role": "TikTok Draft & Cart Router", "division": "Distribusi Inbox TikTok", "status": "Standby", "bubble": "Siap kirim ke Draft HP Bos"},
-            "tio":  {"name": "Tio",  "role": "Caption, Hashtag & CTR Analyst", "division": "Optimasi Keranjang Kuning", "status": "Standby", "bubble": "Menyiapkan tag & CTA"},
-            "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Kualitas & Laporan", "status": "Monitoring", "bubble": "Mengawasi performa konten"}
+    .right-panel { width: 360px; flex-shrink: 0; background: #111827; border-left: 1px solid #1f2937; display: flex; flex-direction: column; padding: 14px; overflow-y: auto; z-index: 10; }
+    .panel-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #9ca3af; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+    .crew-card { background: #1f2937; border: 1px solid #374151; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; }
+    .crew-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; }
+    .crew-role { font-size: 11px; color: #9ca3af; }
+    .crew-status { font-size: 11px; margin-top: 3px; color: #fde047; }
+
+    .watchlist-box { background: #090d16; border: 1px solid #374151; border-radius: 8px; padding: 8px; font-size: 11px; max-height: 135px; overflow-y: auto; margin-bottom: 10px; }
+    .watch-item { padding: 5px 0; border-bottom: 1px solid #1f2937; }
+    .watch-item a { color: #facc15; text-decoration: none; font-weight: 600; }
+    .watch-meta { color: #9ca3af; font-size: 10px; }
+
+    .log-box { background: #090d16; border: 1px solid #374151; border-radius: 8px; padding: 8px; font-size: 11px; height: 145px; overflow-y: auto; color: #d1d5db; line-height: 1.4; }
+    .log-box div { margin-bottom: 5px; border-bottom: 1px solid #1f2937; padding-bottom: 4px; }
+    .log-box div:first-child { color: #facc15; font-weight: 600; }
+
+    .promo-card { background: #090d16; border: 1px solid #374151; border-radius: 8px; padding: 8px; font-size: 11px; color: #e5e7eb; margin-top: 4px; }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="badges">
+      <span><strong>ZONA AFFILIATE HQ — TIKTOK &amp; SHOPTOKOPEDIA STUDIO</strong></span>
+      <span class="badge gold" id="crew-active">SHIFT STUDIO (06:00-22:00 WIB)</span>
+      <span class="badge" id="draft-counter">0 DRAFT TERKIRIM</span>
+      <span class="badge weather" id="weather-badge">Pontianak: Memuat Cuaca...</span>
+    </div>
+    <div class="live-pill">
+      <span class="live-dot"></span>
+      <span id="last-sync-text">Menghubungkan Studio Live...</span>
+    </div>
+  </div>
+
+  <div class="workspace">
+    <div id="canvas-container">
+      <div id="label-vina" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Vina (Hook Scout)</div></div>
+      <div id="label-bima" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Bima (9:16 Editor)</div></div>
+      <div id="label-maya" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Maya (Draft Router)</div></div>
+      <div id="label-tio"  class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Tio (CTR &amp; SEO)</div></div>
+      <div id="label-reza" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot monitoring"></span>Reza (Head Commerce)</div></div>
+
+      <div class="command-box">
+        <div class="cloud-info">
+          <strong>Produksi Konten Keranjang Kuning Otomatis</strong><br/>
+          Jas Hujan Gamis &amp; Cover Sepatu PVC • Jadwal 08, 12, 17, 20 WIB
+        </div>
+        <button onclick="mulaiKerja()">Produksi Konten Affiliate Sekarang</button>
+      </div>
+
+      <div class="cam-controls">
+        <button class="cam-btn" onclick="setCameraView('overview')">Studio Utama</button>
+        <button class="cam-btn" onclick="setCameraView('showcase')">Rak Produk &amp; Ringlight</button>
+        <button class="cam-btn" onclick="setCameraView('outdoor')">Jendela Jalan</button>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="panel-title">Tim Kreator Affiliate (Real-Time)</div>
+      <div id="crew-list"></div>
+
+      <div class="panel-title" style="margin-top: 8px;">Katalog Produk &amp; Komisi Aktif (Riset Vina)</div>
+      <div class="watchlist-box" id="watchlist-box"><div style="color:#9ca3af;">Menunggu riset produk shift berikutnya.</div></div>
+
+      <div class="panel-title">
+        <span>Live Affiliate Production Log</span>
+        <span style="font-size:10px; color:#facc15;">LIVE 3S</span>
+      </div>
+      <div class="log-box" id="activity-log"></div>
+
+      <div class="panel-title" style="margin-top: 8px;">Draft Video Terakhir di HP Bos</div>
+      <div class="promo-card" id="promo-box">Belum ada draft dikirim pada sesi ini.</div>
+    </div>
+  </div>
+
+  <script>
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x090d16);
+    scene.fog = new THREE.FogExp2(0x090d16, 0.011);
+
+    const camera = new THREE.PerspectiveCamera(42, Math.max(container.clientWidth, 1) / Math.max(container.clientHeight, 1), 0.1, 1000);
+    camera.position.set(14.2, 10.8, 16.0);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    container.appendChild(renderer.domElement);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.maxPolarAngle = Math.PI / 2.05;
+    controls.target.set(0.5, 1.1, 0);
+
+    window.addEventListener('resize', () => {
+      camera.aspect = container.clientWidth / container.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(container.clientWidth, container.clientHeight);
+    });
+
+    function setCameraView(mode) {
+      if (mode === 'overview') { camera.position.set(14.2, 10.8, 16.0); controls.target.set(0.5, 1.1, 0); }
+      if (mode === 'showcase') { camera.position.set(2.5, 4.5, 8.2); controls.target.set(6.5, 1.2, -3.2); }
+      if (mode === 'outdoor')  { camera.position.set(-2.0, 3.2, 4.5); controls.target.set(-14.0, 2.0, -2.0); }
+    }
+
+    function buatTeksturMarmerStudio() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512; canvas.height = 512;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#cbd5e1'; ctx.fillRect(0, 0, 512, 512);
+      const tiles = 4, tileW = 512 / tiles;
+      for (let x = 0; x < tiles; x++) {
+        for (let y = 0; y < tiles; y++) {
+          ctx.fillStyle = ((x + y) % 2 === 0) ? '#e2e8f0' : '#cbd5e1';
+          ctx.fillRect(x * tileW + 2, y * tileW + 2, tileW - 4, tileW - 4);
         }
+      }
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.wrapS = THREE.RepeatWrapping; tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(5, 4);
+      return tex;
     }
 
-def save_state(state, sync_github=False):
-    state["last_updated"] = waktu_wib().strftime("%Y-%m-%d %H:%M:%S WIB")
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
-    if sync_github:
-        push_live_status()
-
-def tambah_log(state, pesan, sync_github=False):
-    jam_str = waktu_wib().strftime("%H:%M:%S WIB")
-    state["logs"].insert(0, f"[{jam_str}] {pesan}")
-    state["logs"] = state["logs"][:30]
-    print(f"[{jam_str}] {pesan}", flush=True)
-    save_state(state, sync_github=sync_github)
-
-def set_staf(state, key, status, bubble, sync_github=False):
-    state["crew"][key]["status"] = status
-    state["crew"][key]["bubble"] = bubble
-    save_state(state, sync_github=sync_github)
-
-def kirim_telegram_bos(pesan_teks, video_file=None):
-    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    tg_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    if not (tg_token and tg_chat_id):
-        return
-    try:
-        url_msg = f"https://api.telegram.org/bot{tg_token}/sendMessage"
-        data = urllib.parse.urlencode({"chat_id": tg_chat_id, "text": pesan_teks}).encode("utf-8")
-        urllib.request.urlopen(url_msg, data=data, timeout=15)
-
-        if video_file and os.path.exists(video_file):
-            with open(video_file, "rb") as vf:
-                requests.post(
-                    f"https://api.telegram.org/bot{tg_token}/sendVideo",
-                    data={"chat_id": tg_chat_id, "caption": "Preview Video 9:16 (Siap Keranjang Kuning)"},
-                    files={"video": vf},
-                    timeout=60
-                )
-    except Exception as e:
-        print("Info Telegram:", repr(e), flush=True)
-
-async def buat_suara_promo_id(teks_naskah, audio_out):
-    communicate = edge_tts.Communicate(teks_naskah, "id-ID-GadisNeural", rate="+8%")
-    await communicate.save(audio_out)
-
-def buat_frame_vertikal_9_16(produk, hook_teks, frame_out):
-    W, H = 1080, 1920
-    os.makedirs(ASET_DIR, exist_ok=True)
-    semua_gambar = glob.glob(os.path.join(ASET_DIR, "*.jpg")) + glob.glob(os.path.join(ASET_DIR, "*.png")) + glob.glob(os.path.join(ASET_DIR, "*.jpeg"))
-    cocok = [g for g in semua_gambar if produk["kata_kunci_aset"] in os.path.basename(g).lower()]
-    sumber_gambar = random.choice(cocok or semua_gambar) if (cocok or semua_gambar) else None
-
-    if sumber_gambar:
-        img = Image.open(sumber_gambar).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
-    else:
-        img = Image.new("RGB", (W, H), color=(15, 23, 42))
-
-    draw = ImageDraw.Draw(img, "RGBA")
-    draw.rectangle([(40, 160), (W - 40, 560)], fill=(15, 23, 42, 220), outline=(250, 204, 21, 255), width=6)
-    draw.rectangle([(40, 1340), (W - 40, 1660)], fill=(220, 38, 38, 235))
-
-    try:
-        font_judul = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 52)
-        font_isi = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 40)
-    except Exception:
-        font_judul = ImageFont.load_default()
-        font_isi = ImageFont.load_default()
-
-    draw.text((80, 195), f"PROMO MUSIM HUJAN • {produk['nama'][:28].upper()}", fill=(250, 204, 21), font=font_isi)
-
-    baris = []
-    kata_list = hook_teks.split()
-    baris_kini = ""
-    for k in kata_list:
-        if len(baris_kini) + len(k) + 1 <= 34:
-            baris_kini = (baris_kini + " " + k).strip()
-        else:
-            baris.append(baris_kini)
-            baris_kini = k
-    if baris_kini:
-        baris.append(baris_kini)
-
-    y_pos = 275
-    for b in baris[:4]:
-        draw.text((80, y_pos), b, fill=(255, 255, 255), font=font_judul)
-        y_pos += 64
-
-    draw.text((80, 1390), "👇 KLIK KERANJANG KUNING DI BAWAH", fill=(255, 255, 255), font=font_judul)
-    draw.text((80, 1480), "Stok Terbatas • Bisa COD & Gratis Ongkir", fill=(254, 240, 138), font=font_isi)
-    img.save(frame_out, quality=92)
-
-def render_video_vertikal_bima(produk, hook_teks, video_out):
-    os.makedirs(TEMP_DIR, exist_ok=True)
-    audio_path = os.path.join(TEMP_DIR, "voice.mp3")
-    frame_path = os.path.join(TEMP_DIR, "frame.jpg")
-
-    naskah_lengkap = f"{hook_teks} {produk['cta']}"
-    asyncio.run(buat_suara_promo_id(naskah_lengkap, audio_path))
-    buat_frame_vertikal_9_16(produk, hook_teks, frame_path)
-
-    cmd = [
-        "ffmpeg", "-y",
-        "-loop", "1", "-i", frame_path,
-        "-i", audio_path,
-        "-vf", "scale=1160:2062,zoompan=z='min(zoom+0.0008,1.08)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30",
-        "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "128k",
-        "-shortest", video_out
-    ]
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-
-def kirim_ke_tiktok_inbox_draft(video_path):
-    access_token = os.environ.get("TIKTOK_ACCESS_TOKEN", "").strip()
-    if not access_token:
-        return False, "TIKTOK_ACCESS_TOKEN belum dipasang (Video dikirim ke Telegram Bos sebagai cadangan)"
-
-    file_size = os.path.getsize(video_path)
-    init_url = "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/"
-    headers = {
-        "Authorization": f"Bearer {access_token}",
-        "Content-Type": "application/json; charset=UTF-8"
+    function buatTeksturLayarTikTok() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 256; canvas.height = 128;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#090d16'; ctx.fillRect(0, 0, 256, 128);
+      ctx.fillStyle = '#1e293b'; ctx.fillRect(92, 8, 72, 112);
+      ctx.fillStyle = '#facc15'; ctx.fillRect(98, 16, 60, 14);
+      ctx.fillStyle = '#ec4899'; ctx.fillRect(98, 96, 60, 16);
+      ctx.fillStyle = '#06b6d4'; ctx.fillRect(14, 24, 65, 10);
+      ctx.fillStyle = '#22c55e'; ctx.fillRect(14, 44, 65, 10);
+      ctx.fillStyle = '#f59e0b'; ctx.fillRect(176, 24, 65, 36);
+      return new THREE.CanvasTexture(canvas);
     }
-    payload = {
-        "source_info": {
-            "source": "FILE_UPLOAD",
-            "video_size": file_size,
-            "chunk_size": file_size,
-            "total_chunk_count": 1
+    const tiktokScreenTex = buatTeksturLayarTikTok();
+
+    const hemiLight = new THREE.HemisphereLight(0xfef08a, 0x1e293b, 0.75);
+    scene.add(hemiLight);
+    const dirLight = new THREE.DirectionalLight(0xffffff, 0.85);
+    dirLight.position.set(8, 16, 10);
+    dirLight.castShadow = true;
+    scene.add(dirLight);
+    const studioCeilingLight = new THREE.PointLight(0xfefce8, 0.95, 24);
+    studioCeilingLight.position.set(-1.0, 3.5, -0.5);
+    scene.add(studioCeilingLight);
+
+    const outdoorGround = new THREE.Mesh(
+      new THREE.PlaneGeometry(90, 90),
+      new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.35 })
+    );
+    outdoorGround.rotation.x = -Math.PI / 2;
+    outdoorGround.position.set(-15, -0.35, -10);
+    scene.add(outdoorGround);
+
+    for (let z = -30; z <= 25; z += 4.5) {
+      const dash = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.02, 2.2), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
+      dash.position.set(-14.5, -0.33, z);
+      scene.add(dash);
+    }
+
+    for (let z = -12; z <= 8; z += 10) {
+      const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 4.6), new THREE.MeshStandardMaterial({ color: 0x334155 }));
+      pole.position.set(-11.8, 2.0, z); scene.add(pole);
+      const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.18), new THREE.MeshBasicMaterial({ color: 0xfef08a }));
+      bulb.position.set(-12.3, 4.18, z); scene.add(bulb);
+      const ptLight = new THREE.PointLight(0xfde047, 1.3, 14);
+      ptLight.position.set(-12.3, 3.9, z); scene.add(ptLight);
+    }
+
+    const rainCount = 1400;
+    const rainGeo = new THREE.BufferGeometry();
+    const rainPositions = new Float32Array(rainCount * 3);
+    for (let i = 0; i < rainCount; i++) {
+      rainPositions[i * 3] = -9.3 - Math.random() * 18;
+      rainPositions[i * 3 + 1] = Math.random() * 14;
+      rainPositions[i * 3 + 2] = -18 + Math.random() * 32;
+    }
+    rainGeo.setAttribute('position', new THREE.BufferAttribute(rainPositions, 3));
+    const rainSystem = new THREE.Points(rainGeo, new THREE.PointsMaterial({ color: 0xbae6fd, size: 0.11, transparent: true, opacity: 0.75 }));
+    scene.add(rainSystem);
+
+    const floor = new THREE.Mesh(
+      new THREE.BoxGeometry(19, 0.3, 12),
+      new THREE.MeshStandardMaterial({ map: buatTeksturMarmerStudio(), roughness: 0.25, metalness: 0.1 })
+    );
+    floor.position.set(0.5, -0.15, 0); floor.receiveShadow = true; scene.add(floor);
+
+    const wallMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.65 });
+    const accentGoldMat = new THREE.MeshStandardMaterial({ color: 0xeab308, metalness: 0.5, roughness: 0.3 });
+    const trimMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.6, roughness: 0.3 });
+    const glassMat = new THREE.MeshPhysicalMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.16, roughness: 0.08 });
+
+    const wallLeftBottom = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.9, 12), wallMat);
+    wallLeftBottom.position.set(-8.85, 0.45, 0); scene.add(wallLeftBottom);
+    const winLeftGlass = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.7, 11.6), glassMat);
+    winLeftGlass.position.set(-8.85, 2.25, 0); scene.add(winLeftGlass);
+
+    const wallBack = new THREE.Mesh(new THREE.BoxGeometry(19, 3.8, 0.3), wallMat);
+    wallBack.position.set(0.5, 1.9, -5.85); scene.add(wallBack);
+
+    const neonBar = new THREE.Mesh(new THREE.BoxGeometry(6.5, 0.14, 0.08), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
+    neonBar.position.set(-2.5, 3.35, -5.68); scene.add(neonBar);
+
+    const rackGroup = new THREE.Group();
+    rackGroup.position.set(7.4, 0, -4.3);
+    const rackFrame = new THREE.Mesh(new THREE.BoxGeometry(2.6, 2.4, 0.8), trimMat);
+    rackFrame.position.y = 1.2; rackGroup.add(rackFrame);
+    for (let ry = 0.6; ry <= 2.0; ry += 0.7) {
+      const shelf = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.06, 0.78), accentGoldMat);
+      shelf.position.set(0, ry, 0.05); rackGroup.add(shelf);
+      for (let bx = -0.8; bx <= 0.8; bx += 0.55) {
+        const prodBox = new THREE.Mesh(
+          new THREE.BoxGeometry(0.36, 0.42, 0.36),
+          new THREE.MeshStandardMaterial({ color: bx < 0 ? 0xec4899 : 0x06b6d4 })
+        );
+        prodBox.position.set(bx, ry + 0.24, 0.1);
+        rackGroup.add(prodBox);
+      }
+    }
+    scene.add(rackGroup);
+
+    const tripodPole = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 1.9), trimMat);
+    tripodPole.position.set(5.4, 0.95, -4.2); scene.add(tripodPole);
+    const ringLight = new THREE.Mesh(
+      new THREE.TorusGeometry(0.32, 0.045, 12, 32),
+      new THREE.MeshBasicMaterial({ color: 0xffffff })
+    );
+    ringLight.position.set(5.4, 2.05, -4.2);
+    ringLight.rotation.y = -Math.PI / 5;
+    scene.add(ringLight);
+
+    const pantryFloor = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.03, 3.4), new THREE.MeshStandardMaterial({ color: 0x1e293b }));
+    pantryFloor.position.set(7.6, 0.015, 3.8); scene.add(pantryFloor);
+    const counter = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.95, 0.75), new THREE.MeshStandardMaterial({ color: 0xfacc15 }));
+    counter.position.set(8.2, 0.475, 4.9); scene.add(counter);
+
+    const agents3D = {};
+    const deskZones = {
+      vina: { x: -6.4, z: -3.6, aisleX: -4.6, corridorZ: -1.7 },
+      bima: { x: -2.8, z: -3.6, aisleX: -1.0, corridorZ: -1.7 },
+      maya: { x: -6.4, z:  0.6, aisleX: -4.6, corridorZ:  2.3 },
+      tio:  { x: -2.8, z:  0.6, aisleX: -1.0, corridorZ:  2.3 },
+      reza: { x:  2.2, z: -2.6, aisleX:  4.1, corridorZ: -1.3 }
+    };
+
+    const deskColliders = Object.values(deskZones).map(z => ({
+      minX: z.x - 1.25, maxX: z.x + 1.25, minZ: z.z - 0.05, maxZ: z.z + 1.25
+    }));
+
+    function cegahTembusMeja(pos, ag) {
+      for (const box of deskColliders) {
+        if (pos.x > box.minX && pos.x < box.maxX && pos.z > box.minZ && pos.z < box.maxZ) {
+          const dLeft = Math.abs(pos.x - box.minX);
+          const dRight = Math.abs(box.maxX - pos.x);
+          const dBack = Math.abs(pos.z - box.minZ);
+          const dFront = Math.abs(box.maxZ - pos.z);
+          const minD = Math.min(dLeft, dRight, dBack, dFront);
+          if (minD === dBack) pos.z = box.minZ - 0.08;
+          else if (minD === dFront) pos.z = box.maxZ + 0.08;
+          else if (minD === dLeft) pos.x = box.minX - 0.08;
+          else pos.x = box.maxX + 0.08;
+
+          if (ag && ag.waypoints && ag.waypoints.length > 0) {
+            const bypassZ = (pos.z < 0) ? -1.3 : 2.3;
+            ag.waypoints.unshift(new THREE.Vector3(pos.x, 0, bypassZ));
+          }
         }
+      }
     }
-    res_init = requests.post(init_url, headers=headers, json=payload, timeout=30).json()
-    data_init = res_init.get("data", {})
-    upload_url = data_init.get("upload_url")
-    publish_id = data_init.get("publish_id")
 
-    if not upload_url:
-        err_msg = res_init.get("error", {}).get("message", "Gagal inisialisasi upload TikTok")
-        return False, f"TikTok API: {err_msg}"
+    function buatWorkstationDanStaf(id, shirtColor, hairColor) {
+      const zone = deskZones[id];
+      const deskGroup = new THREE.Group();
+      deskGroup.position.set(zone.x, 0, zone.z);
 
-    with open(video_path, "rb") as vf:
-        video_bytes = vf.read()
+      const deskTop = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.08, 1.05), new THREE.MeshStandardMaterial({ color: 0xf8fafc }));
+      deskTop.position.set(0, 0.78, 0.55); deskTop.castShadow = true;
+      deskGroup.add(deskTop);
 
-    put_headers = {
-        "Content-Range": f"bytes 0-{file_size - 1}/{file_size}",
-        "Content-Type": "video/mp4"
+      const deskLegL = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.76, 0.9), trimMat);
+      deskLegL.position.set(-0.95, 0.38, 0.55); deskGroup.add(deskLegL);
+      const deskLegR = deskLegL.clone(); deskLegR.position.set(0.95, 0.38, 0.55); deskGroup.add(deskLegR);
+
+      const monitor = new THREE.Mesh(new THREE.BoxGeometry(1.12, 0.56, 0.05), trimMat);
+      monitor.position.set(0, 1.24, 0.72); deskGroup.add(monitor);
+
+      const screenMat = new THREE.MeshStandardMaterial({
+        color: 0x05080f,
+        map: tiktokScreenTex,
+        emissive: 0xfacc15,
+        emissiveMap: tiktokScreenTex,
+        emissiveIntensity: 0.0
+      });
+      const screen = new THREE.Mesh(new THREE.BoxGeometry(1.05, 0.50, 0.06), screenMat);
+      screen.position.set(0, 1.24, 0.71); deskGroup.add(screen);
+
+      const seat = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.08, 0.52), trimMat);
+      seat.position.set(0, 0.46, -0.15); deskGroup.add(seat);
+      const backrest = new THREE.Mesh(new THREE.BoxGeometry(0.50, 0.68, 0.08), trimMat);
+      backrest.position.set(0, 0.84, -0.40); deskGroup.add(backrest);
+
+      scene.add(deskGroup);
+
+      const charRoot = new THREE.Group();
+      const homePos = new THREE.Vector3(zone.x, 0, zone.z - 0.14);
+      charRoot.position.copy(homePos);
+
+      const skinMat = new THREE.MeshStandardMaterial({ color: 0xf1c27d, roughness: 0.6 });
+      const shirtMat = new THREE.MeshStandardMaterial({ color: shirtColor, roughness: 0.65 });
+      const pantsMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.8 });
+
+      const bodyPivot = new THREE.Group();
+      charRoot.add(bodyPivot);
+
+      const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.20, 0.18, 0.58, 16), shirtMat);
+      torso.position.set(0, 0.95, 0); bodyPivot.add(torso);
+
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.18, 20, 20), skinMat);
+      head.position.set(0, 1.42, 0); bodyPivot.add(head);
+
+      const hair = new THREE.Mesh(
+        new THREE.SphereGeometry(0.19, 20, 20, 0, Math.PI * 2, 0, Math.PI * 0.55),
+        new THREE.MeshStandardMaterial({ color: hairColor, roughness: 0.85 })
+      );
+      hair.position.set(0, 1.44, -0.01); bodyPivot.add(hair);
+
+      const armL = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.05, 0.48, 12), shirtMat);
+      armL.position.set(-0.24, 1.02, 0); bodyPivot.add(armL);
+      const armR = armL.clone(); armR.position.set(0.24, 1.02, 0); bodyPivot.add(armR);
+
+      const coffeeCup = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.11, 12), new THREE.MeshStandardMaterial({ color: 0xfacc15 }));
+      coffeeCup.position.set(0, -0.24, 0.08); coffeeCup.visible = false; armR.add(coffeeCup);
+
+      const sampleBox = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.18, 0.24), new THREE.MeshStandardMaterial({ color: 0xec4899 }));
+      sampleBox.position.set(0, -0.22, 0.15); sampleBox.visible = false; armR.add(sampleBox);
+
+      const legL = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.06, 0.62, 12), pantsMat);
+      legL.position.set(-0.10, 0.35, 0); bodyPivot.add(legL);
+      const legR = legL.clone(); legR.position.set(0.10, 0.35, 0); bodyPivot.add(legR);
+
+      scene.add(charRoot);
+
+      agents3D[id] = {
+        id, root: charRoot, body: bodyPivot, armL, armR, legL, legR, screenMat, coffeeCup, sampleBox,
+        homePos: homePos.clone(),
+        aisleX: zone.aisleX,
+        corridorZ: zone.corridorZ,
+        waypoints: [],
+        prevServerStatus: 'Standby',
+        serverStatus: 'Standby',
+        serverBubble: '',
+        mode: 'AT_DESK',
+        timer: 20 + Math.random() * 25,
+        localBubble: '',
+        breakType: ''
+      };
     }
-    res_put = requests.put(upload_url, headers=put_headers, data=video_bytes, timeout=90)
-    if res_put.status_code in [200, 201]:
-        return True, f"Terkirim ke Kotak Masuk Draft TikTok (Publish ID: {publish_id})"
-    return False, f"Gagal unggah chunk TikTok (HTTP {res_put.status_code})"
 
-def jalankan_shift_affiliate():
-    state = load_state()
-    sekarang = waktu_wib()
-    jam = sekarang.hour
+    buatWorkstationDanStaf('vina', 0x14b8a6, 0x1e1b18);
+    buatWorkstationDanStaf('bima', 0xeab308, 0x0f172a);
+    buatWorkstationDanStaf('maya', 0xec4899, 0x271710);
+    buatWorkstationDanStaf('tio',  0x06b6d4, 0x111827);
+    buatWorkstationDanStaf('reza', 0x334155, 0x090d16);
 
-    if jam < 6 or jam >= 22:
-        state["office_open"] = False
-        state["active_work"] = 0
-        for k in state["crew"]:
-            set_staf(state, k, "Off-Duty", "Studio tutup (22:00 - 06:00 WIB)")
-        tambah_log(state, "Studio Affiliate tutup (di luar jam kerja 06:00-22:00 WIB).", sync_github=True)
-        return
+    function buatRuteAman(ag, tujuanAkhir, jenisTujuan) {
+      const rute = [];
+      rute.push(new THREE.Vector3(ag.aisleX, 0, ag.homePos.z));
+      rute.push(new THREE.Vector3(ag.aisleX, 0, ag.corridorZ));
 
-    state["office_open"] = True
-    state["active_work"] = 1
-    tambah_log(state, "Shift Zona Affiliate HQ dimulai — tim riset produk & hook aktif.", sync_github=True)
+      if (jenisTujuan === 'SHOWCASE') {
+        rute.push(new THREE.Vector3(4.5, 0, ag.corridorZ));
+        rute.push(new THREE.Vector3(5.8, 0, -3.5));
+      } else if (jenisTujuan === 'COFFEE') {
+        rute.push(new THREE.Vector3(4.8, 0, ag.corridorZ));
+        rute.push(new THREE.Vector3(4.8, 0, 3.6));
+        rute.push(tujuanAkhir.clone());
+      } else if (jenisTujuan === 'HANDOVER_BIMA') {
+        rute.push(new THREE.Vector3(-1.0, 0, -1.7));
+        rute.push(new THREE.Vector3(-1.0, 0, -3.6));
+      } else if (jenisTujuan === 'HANDOVER_MAYA') {
+        rute.push(new THREE.Vector3(-1.0, 0, 2.3));
+        rute.push(new THREE.Vector3(-4.6, 0, 2.3));
+      }
+      ag.waypoints = rute;
+    }
 
-    # 1. Vina meriset hook produk perlengkapan hujan
-    set_staf(state, "vina", "Working", "Riset hook FOMO perlengkapan hujan...")
-    produk = random.choice(KATALOG_PRODUK_AFFILIATE)
-    hook_terpilih = random.choice(produk["hooks"])
-    state["watchlist"] = [
-        {
-            "title": f"{p['nama']} (Est. Komisi {p['komisi_est']})",
-            "url": "https://seller-id.tokopedia.com/",
-            "engagement_score": random.randint(18500, 49000),
-            "dub_type": f"Kode {p['kode']} • Siap Keranjang Kuning"
+    function buatRutePulang(ag) {
+      const safeZ = (ag.root.position.z < 0) ? -1.3 : 2.3;
+      ag.waypoints = [
+        new THREE.Vector3(ag.root.position.x, 0, safeZ),
+        new THREE.Vector3(ag.aisleX, 0, ag.corridorZ),
+        new THREE.Vector3(ag.aisleX, 0, ag.homePos.z),
+        ag.homePos.clone()
+      ];
+    }
+
+    let globalProjectBusy = false;
+    let isOfficeOpenNow = true;
+
+    function picuEstafetAffiliate(id, statusBaru) {
+      const ag = agents3D[id];
+      if (!ag) return;
+
+      if (id === 'vina' && ag.prevServerStatus === 'Working' && statusBaru === 'Standby') {
+        ag.mode = 'HANDOVER_GO';
+        buatRuteAman(ag, null, 'HANDOVER_BIMA');
+        ag.sampleBox.visible = true;
+        ag.localBubble = 'Mengantar naskah hook & sampel ke Bima...';
+      } else if (id === 'bima' && ag.prevServerStatus === 'Working' && statusBaru === 'Standby') {
+        ag.mode = 'HANDOVER_GO';
+        buatRuteAman(ag, null, 'HANDOVER_MAYA');
+        ag.sampleBox.visible = true;
+        ag.localBubble = 'Mengoper video 9:16 ke Maya untuk di-draft...';
+      } else if (statusBaru === 'Working' && ag.mode !== 'AT_DESK' && ag.mode !== 'BREAK_BACK') {
+        ag.mode = 'BREAK_BACK';
+        buatRutePulang(ag);
+        ag.coffeeCup.visible = false;
+        ag.sampleBox.visible = false;
+        ag.localBubble = 'Kembali ke meja produksi...';
+      }
+      ag.prevServerStatus = statusBaru;
+    }
+
+    async function syncWeather() {
+      try {
+        const res = await fetch('https://api.open-meteo.com/v1/forecast?latitude=-0.0263&longitude=109.3425&current=temperature_2m,precipitation,weather_code,is_day');
+        const data = await res.json();
+        const cur = data.current || {};
+        const wcode = cur.weather_code ?? 0;
+        const isRaining = (cur.precipitation > 0) || [51,53,55,61,63,65,80,81,82,95,96,99].includes(wcode);
+        const isDay = Boolean(cur.is_day);
+        const temp = Math.round(cur.temperature_2m ?? 29);
+        const cond = isRaining ? 'Hujan' : (isDay ? 'Cerah Berawan' : 'Malam Prime-Time');
+        document.getElementById('weather-badge').innerText = `Pontianak: ${temp}°C • ${cond}`;
+
+        scene.background.setHex(isDay ? (isRaining ? 0x334155 : 0x0284c7) : 0x090d16);
+        scene.fog.color.setHex(isDay ? (isRaining ? 0x334155 : 0x0284c7) : 0x090d16);
+        rainSystem.visible = isRaining;
+      } catch (e) {}
+    }
+    setInterval(syncWeather, 60000);
+    syncWeather();
+
+    const clock = new THREE.Clock();
+    function updateStudio() {
+      const dt = Math.min(clock.getDelta(), 0.1);
+      const t = clock.getElapsedTime();
+
+      if (rainSystem.visible) {
+        const posArr = rainGeo.attributes.position.array;
+        for (let i = 0; i < rainCount; i++) {
+          posArr[i * 3 + 1] -= 14.0 * dt;
+          if (posArr[i * 3 + 1] < -0.3) posArr[i * 3 + 1] = 13.5;
         }
-        for p in KATALOG_PRODUK_AFFILIATE
-    ]
-    set_staf(state, "vina", "Standby", f"Hook terkunci: {produk['kode']}")
-    tambah_log(state, f"Vina mengunci produk '{produk['nama']}' & mengirim naskah hook ke Bima.", sync_github=True)
+        rainGeo.attributes.position.needsUpdate = true;
+      }
 
-    # 2. Tio menyusun caption & hashtag SEO keranjang kuning
-    set_staf(state, "tio", "Working", "Meracik hashtag & CTA Keranjang Kuning...")
-    tambah_log(state, "Tio menyiapkan caption konversi tinggi & hashtag FYP.", sync_github=False)
+      studioCeilingLight.intensity = isOfficeOpenNow ? 0.95 : 0.1;
 
-    # 3. Bima merakit video vertikal 9:16 + suara promo Indonesia
-    set_staf(state, "bima", "Working", "Merender video vertikal 9:16 & VO Indo...")
-    tambah_log(state, "Bima sedang merakit video vertikal 1080x1920 & suara promo...", sync_github=True)
-    os.makedirs(TEMP_DIR, exist_ok=True)
-    video_hasil = os.path.join(TEMP_DIR, f"affiliate_{produk['kode']}_{int(time.time())}.mp4")
-
-    try:
-        render_video_vertikal_bima(produk, hook_terpilih, video_hasil)
-        set_staf(state, "bima", "Standby", "Video 9:16 selesai dirender")
-        set_staf(state, "tio", "Standby", "Caption & hashtag siap tempel")
-
-        # 4. Maya mengirim video ke TikTok Inbox Draft
-        set_staf(state, "maya", "Working", "Mengirim video ke Draft TikTok HP Bos...")
-        tambah_log(state, "Maya mengirim video ke Kotak Masuk Draft TikTok...", sync_github=True)
-        sukses_tt, info_tt = kirim_ke_tiktok_inbox_draft(video_hasil)
-
-        state["total_drafts"] = state.get("total_drafts", 0) + 1
-        state["latest_promo"] = {
-            "product_name": produk["nama"],
-            "caption": produk["caption"],
-            "delivery_status": info_tt
+      const adaYangIstirahat = Object.values(agents3D).some(a => a.mode.startsWith('BREAK_'));
+      for (const [id, ag] of Object.entries(agents3D)) {
+        if (!isOfficeOpenNow) {
+          ag.screenMat.emissiveIntensity = 0.0;
+          continue;
         }
-        set_staf(state, "maya", "Standby", "Draft terkirim ke TikTok")
-        tambah_log(state, f"Maya selesai: {info_tt}", sync_github=True)
 
-        # 5. Reza mengirim laporan + video + caption siap salin ke Telegram Bos
-        state["active_work"] = 0
-        set_staf(state, "reza", "Monitoring", "Laporan & caption terkirim ke HP Bos")
+        if (!globalProjectBusy && ag.serverStatus !== 'Working') {
+          ag.timer -= dt;
+          if (ag.timer <= 0) {
+            if (ag.mode === 'AT_DESK' && !adaYangIstirahat) {
+              const cekRak = Math.random() < 0.55;
+              ag.mode = 'BREAK_GO';
+              if (cekRak) {
+                ag.breakType = 'SHOWCASE';
+                buatRuteAman(ag, null, 'SHOWCASE');
+                ag.localBubble = 'Cek sampel Jas Hujan Gamis & Sepatu PVC...';
+              } else {
+                ag.breakType = 'COFFEE';
+                buatRuteAman(ag, new THREE.Vector3(7.4, 0, 3.6), 'COFFEE');
+                ag.localBubble = 'Bikin kopi sambil pantau tren TikTok...';
+              }
+            } else if (ag.mode === 'BREAK_STAY') {
+              ag.mode = 'BREAK_BACK';
+              buatRutePulang(ag);
+              ag.coffeeCup.visible = false;
+              ag.localBubble = 'Kembali ke meja kerja...';
+            }
+          }
+        }
 
-        pesan_bos = (
-            f"🛍️ KONTEN ZONA AFFILIATE HQ SIAP POSTING ({sekarang.strftime('%H:%M WIB')})\n"
-            f"• Produk: {produk['nama']} ({produk['kode']})\n"
-            f"• Status Pengiriman: {info_tt}\n\n"
-            f"📋 CAPTION & HASHTAG (Tinggal Salin):\n{produk['caption']}\n\n"
-            f"👉 Langkah di HP: Buka notifikasi Kotak Masuk TikTok -> Klik 'Tambah Tautan' -> Pilih Produk di Showcase -> Posting!\n"
-            f"• Pantau Studio 3D: https://webcode-collab.github.io/zona-affiliate/"
-        )
-        kirim_telegram_bos(pesan_bos, video_file=video_hasil)
-        tambah_log(state, "Reza mengirim laporan, video preview & caption ke Telegram Bos.", sync_github=True)
+        if (ag.waypoints.length > 0) {
+          const nextPt = ag.waypoints[0];
+          const dist = ag.root.position.distanceTo(nextPt);
+          if (dist > 0.08) {
+            ag.body.position.y = Math.abs(Math.sin(t * 10)) * 0.035;
+            const dir = new THREE.Vector3().subVectors(nextPt, ag.root.position).normalize();
+            ag.root.position.addScaledVector(dir, 2.35 * dt);
+            cegahTembusMeja(ag.root.position, ag);
+            ag.root.rotation.y = Math.atan2(dir.x, dir.z);
 
-    finally:
-        if os.path.exists(video_hasil):
-            os.remove(video_hasil)
+            ag.legL.rotation.x = Math.sin(t * 10) * 0.55;
+            ag.legR.rotation.x = -Math.sin(t * 10) * 0.55;
+            ag.armL.rotation.x = -Math.sin(t * 10) * 0.42;
+            ag.armR.rotation.x = ag.sampleBox.visible ? -Math.PI / 3 : Math.sin(t * 10) * 0.42;
+          } else {
+            ag.root.position.copy(nextPt);
+            ag.waypoints.shift();
+          }
+        } else {
+          if (ag.mode === 'HANDOVER_GO') {
+            ag.mode = 'HANDOVER_BACK';
+            buatRutePulang(ag);
+            ag.sampleBox.visible = false;
+            ag.localBubble = 'Bahan diterima tim! Kembali ke meja...';
+          } else if (ag.mode === 'HANDOVER_BACK' || ag.mode === 'BREAK_BACK') {
+            ag.mode = 'AT_DESK';
+            ag.breakType = '';
+            ag.timer = 40 + Math.random() * 45;
+            ag.localBubble = '';
+            ag.root.rotation.y = 0;
+          } else if (ag.mode === 'BREAK_GO') {
+            ag.mode = 'BREAK_STAY';
+            ag.timer = 7;
+            if (ag.breakType === 'COFFEE') {
+              ag.coffeeCup.visible = true;
+              ag.localBubble = 'Istirahat kopi sebentar...';
+            } else {
+              ag.root.rotation.y = Math.PI / 2;
+              ag.localBubble = 'Mengecek kualitas sampel produk...';
+            }
+          }
 
-if __name__ == "__main__":
-    jalankan_shift_affiliate()
+          if (ag.mode === 'AT_DESK') {
+            ag.body.position.y = -0.18 + Math.sin(t * 2.2 + id.length) * 0.01;
+            ag.legL.rotation.x = -Math.PI / 2.2;
+            ag.legR.rotation.x = -Math.PI / 2.2;
+            if (ag.serverStatus === 'Working') {
+              ag.armL.rotation.x = -Math.PI / 3 + Math.sin(t * 22) * 0.12;
+              ag.armR.rotation.x = -Math.PI / 3 + Math.cos(t * 22) * 0.12;
+              ag.screenMat.color.setHex(0xffffff);
+              ag.screenMat.emissiveIntensity = 0.9;
+            } else {
+              ag.armL.rotation.x = -Math.PI / 3.6;
+              ag.armR.rotation.x = -Math.PI / 3.6 + Math.sin(t * 1.5) * 0.04;
+              ag.screenMat.color.setHex(0x94a3b8);
+              ag.screenMat.emissiveIntensity = 0.35;
+            }
+          } else {
+            ag.screenMat.emissiveIntensity = 0.0;
+            ag.body.position.y = Math.sin(t * 2.5) * 0.015;
+            ag.legL.rotation.x = 0;
+            ag.legR.rotation.x = 0;
+            ag.armL.rotation.x = 0;
+            ag.armR.rotation.x = ag.coffeeCup.visible ? -Math.PI / 2.5 : 0;
+          }
+        }
+
+        const pos = new THREE.Vector3();
+        ag.root.getWorldPosition(pos);
+        pos.y += (ag.mode === 'AT_DESK') ? 1.65 : 1.85;
+        pos.project(camera);
+
+        const x = (pos.x * 0.5 + 0.5) * container.clientWidth;
+        const y = (-(pos.y * 0.5) + 0.5) * container.clientHeight;
+        const el = document.getElementById(`label-${id}`);
+        if (el) {
+          el.style.left = `${x}px`;
+          el.style.top = `${y}px`;
+          const bubbleEl = el.querySelector('.bubble');
+          const dotEl = el.querySelector('.dot');
+          const teks = ag.serverStatus === 'Working' ? ag.serverBubble : (ag.localBubble || ag.serverBubble);
+
+          if (teks) {
+            bubbleEl.style.display = 'block';
+            bubbleEl.innerText = teks;
+          } else {
+            bubbleEl.style.display = 'none';
+          }
+
+          if (ag.serverStatus === 'Working') dotEl.className = 'dot working';
+          else if (ag.mode.startsWith('BREAK_')) dotEl.className = 'dot break';
+          else if (ag.serverStatus === 'Monitoring') dotEl.className = 'dot monitoring';
+          else dotEl.className = 'dot';
+        }
+      }
+    }
+
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      updateStudio();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    let lastLogSignature = '';
+
+    async function syncState() {
+      try {
+        const rawUrl = 'https://raw.githubusercontent.com/webcode-collab/zona-affiliate/main/status_affiliate.json?t=' + Date.now();
+        let res = await fetch(rawUrl, { cache: 'no-store' });
+        if (!res.ok) {
+          res = await fetch('./status_affiliate.json?t=' + Date.now(), { cache: 'no-store' });
+        }
+        if (!res.ok) return;
+        const state = await res.json();
+
+        const jamWIB = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Pontianak" })).getHours();
+        isOfficeOpenNow = (jamWIB >= 6 && jamWIB < 22);
+
+        globalProjectBusy = (state.active_work === 1) && isOfficeOpenNow;
+        const badgeEl = document.getElementById('crew-active');
+        badgeEl.className = isOfficeOpenNow ? 'badge gold' : 'badge closed';
+        badgeEl.innerText = isOfficeOpenNow ? 'SHIFT STUDIO (06:00-22:00 WIB)' : 'STUDIO TUTUP (22:00-06:00 WIB)';
+
+        document.getElementById('draft-counter').innerText = `${state.total_drafts || 0} DRAFT TERKIRIM`;
+        document.getElementById('last-sync-text').innerText = state.last_updated ? `LIVE • ${state.last_updated}` : 'LIVE • Studio Aktif';
+
+        const crewList = document.getElementById('crew-list');
+        crewList.innerHTML = '';
+
+        for (const [key, info] of Object.entries(state.crew || {})) {
+          if (isOfficeOpenNow) picuEstafetAffiliate(key, info.status);
+          const ag = agents3D[key];
+          if (ag) {
+            ag.root.visible = isOfficeOpenNow;
+            ag.serverStatus = isOfficeOpenNow ? info.status : 'Off-Duty';
+            ag.serverBubble = isOfficeOpenNow ? info.bubble : '';
+          }
+          const elLabel = document.getElementById(`label-${key}`);
+          if (elLabel) elLabel.style.display = isOfficeOpenNow ? 'flex' : 'none';
+
+          const statusTampil = isOfficeOpenNow
+            ? (info.status === 'Working' ? info.bubble : (ag && ag.localBubble ? ag.localBubble : (info.bubble || 'Standby di meja')))
+            : 'Pulang (Jam 22:00 - 06:00 WIB)';
+
+          crewList.innerHTML += `
+            <div class="crew-card">
+              <div class="crew-header"><span>${info.name}</span><span style="color:${isOfficeOpenNow ? '#facc15' : '#f87171'}">${isOfficeOpenNow ? info.status : 'Off-Duty'}</span></div>
+              <div class="crew-role">${info.role} • ${info.division}</div>
+              <div class="crew-status">${statusTampil}</div>
+            </div>
+          `;
+        }
+
+        const watchBox = document.getElementById('watchlist-box');
+        if (state.watchlist && state.watchlist.length > 0) {
+          watchBox.innerHTML = state.watchlist.map((v, i) => `
+            <div class="watch-item">
+              <div>${i + 1}. <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a></div>
+              <div class="watch-meta">Potensi Klik: ${Number(v.engagement_score).toLocaleString()} • ${v.dub_type}</div>
+            </div>
+          `).join('');
+        }
+
+        const logList = state.logs || [];
+        const sig = logList.join('|');
+        if (sig !== lastLogSignature) {
+          lastLogSignature = sig;
+          const logBox = document.getElementById('activity-log');
+          logBox.innerHTML = logList.map(l => `<div>${l}</div>`).join('');
+          logBox.scrollTop = 0;
+        }
+
+        if (state.latest_promo && state.latest_promo.product_name) {
+          document.getElementById('promo-box').innerHTML = `
+            <div style="color:#facc15; font-weight:700; margin-bottom:4px;">${state.latest_promo.product_name}</div>
+            <div style="color:#38bdf8; font-size:10px; margin-bottom:6px;">${state.latest_promo.delivery_status}</div>
+            <div style="color:#cbd5e1; font-size:10px; background:#111827; padding:6px; border-radius:6px;">${state.latest_promo.caption}</div>
+          `;
+        }
+      } catch (e) {}
+    }
+
+    setInterval(syncState, 3000);
+    syncState();
+
+    function mulaiKerja() {
+      window.open('https://github.com/webcode-collab/zona-affiliate/actions', '_blank');
+    }
+  </script>
+</body>
+</html>

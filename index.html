@@ -57,19 +57,22 @@
     .cam-btn { background: rgba(15, 23, 42, 0.92); border: 1px solid #475569; color: #f1f5f9; padding: 6px 10px; font-size: 11px; font-weight: 600; }
     .cam-btn:hover { background: #334155; }
 
-    .right-panel { width: 360px; flex-shrink: 0; background: #0f172a; border-left: 1px solid #1e293b; display: flex; flex-direction: column; padding: 14px; overflow-y: auto; z-index: 10; }
+    .right-panel { width: 370px; flex-shrink: 0; background: #0f172a; border-left: 1px solid #1e293b; display: flex; flex-direction: column; padding: 14px; overflow-y: auto; z-index: 10; }
     .panel-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #94a3b8; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
     .crew-card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; }
     .crew-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; }
     .crew-role { font-size: 11px; color: #94a3b8; }
     .crew-status { font-size: 11px; margin-top: 3px; color: #fde047; }
 
-    .watchlist-box { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; max-height: 135px; overflow-y: auto; margin-bottom: 10px; }
+    .watchlist-box, .comment-box { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; max-height: 125px; overflow-y: auto; margin-bottom: 10px; }
     .watch-item { padding: 5px 0; border-bottom: 1px solid #1e293b; }
     .watch-item a { color: #facc15; text-decoration: none; font-weight: 600; }
     .watch-meta { color: #94a3b8; font-size: 10px; }
 
-    .log-box { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; height: 145px; overflow-y: auto; color: #e2e8f0; line-height: 1.4; }
+    .reply-item { padding: 5px 0; border-bottom: 1px solid #1e293b; color: #e2e8f0; }
+    .reply-topic { color: #38bdf8; font-weight: 700; font-size: 10px; }
+
+    .log-box { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; height: 135px; overflow-y: auto; color: #e2e8f0; line-height: 1.4; margin-bottom: 8px; }
     .log-box div { margin-bottom: 5px; border-bottom: 1px solid #1e293b; padding-bottom: 4px; }
     .log-box div:first-child { color: #facc15; font-weight: 600; }
 
@@ -82,7 +85,7 @@
 
   <div class="topbar">
     <div class="badges">
-      <span><strong>ZONA AFFILIATE HQ — LUXURY STUDIO &amp; SKYLINE</strong></span>
+      <span><strong>ZONA AFFILIATE HQ — MULTI-CATEGORY STUDIO</strong></span>
       <span class="badge gold" id="crew-active">SHIFT STUDIO (06:00-22:00 WIB)</span>
       <span class="badge" id="draft-counter">0 DRAFT TERKIRIM</span>
       <span class="badge weather" id="weather-badge">Pontianak: Memuat Cuaca...</span>
@@ -95,16 +98,16 @@
 
   <div class="workspace">
     <div id="canvas-container">
-      <div id="label-vina" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Vina (Hook Scout)</div></div>
+      <div id="label-vina" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Vina (Product Scout)</div></div>
       <div id="label-bima" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Bima (9:16 Editor)</div></div>
-      <div id="label-maya" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Maya (Draft Router)</div></div>
-      <div id="label-tio"  class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Tio (CTR &amp; SEO)</div></div>
+      <div id="label-maya" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Maya (Product &amp; Draft)</div></div>
+      <div id="label-tio"  class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot"></span>Tio (Caption &amp; Reply)</div></div>
       <div id="label-reza" class="agent-label"><div class="bubble"></div><div class="nametag"><span class="dot monitoring"></span>Reza (Head Commerce)</div></div>
 
       <div class="command-box">
         <div class="cloud-info">
-          <strong>Produksi Konten Keranjang Kuning Otomatis</strong><br/>
-          Jas Hujan Gamis &amp; Cover Sepatu PVC • Jadwal 08, 12, 17, 20 WIB
+          <strong>Riset Semua Produk TikTok • Kelola Katalog &amp; Draf Balas Komen</strong><br/>
+          Beauty, Home, Fashion, Gadget &amp; Rainwear • Jadwal 08, 12, 17, 20 WIB
         </div>
         <button onclick="mulaiKerja()">Jalankan Workflow di GitHub</button>
       </div>
@@ -120,8 +123,11 @@
       <div class="panel-title">Tim Kreator Affiliate (Real-Time)</div>
       <div id="crew-list"></div>
 
-      <div class="panel-title" style="margin-top: 8px;">Katalog Produk &amp; Komisi Aktif (Riset Vina)</div>
+      <div class="panel-title" style="margin-top: 8px;">Riset Produk Populer Lintas Kategori (Vina)</div>
       <div class="watchlist-box" id="watchlist-box"><div style="color:#94a3b8;">Menunggu riset produk shift berikutnya.</div></div>
+
+      <div class="panel-title">Draf Balas Komentar Postingan (Tio)</div>
+      <div class="comment-box" id="comment-box"><div style="color:#94a3b8;">Belum ada draf balasan komentar.</div></div>
 
       <div class="panel-title">
         <span>Live Affiliate Production Log</span>
@@ -129,7 +135,7 @@
       </div>
       <div class="log-box" id="activity-log"></div>
 
-      <div class="panel-title" style="margin-top: 8px;">Draft Video Terakhir di HP Bos</div>
+      <div class="panel-title" style="margin-top: 4px;">Draft Video Terakhir di HP Bos</div>
       <div class="promo-card" id="promo-box">Belum ada draft dikirim pada sesi ini.</div>
     </div>
   </div>
@@ -167,7 +173,6 @@
       if (mode === 'outdoor')  { camera.position.set(-2.5, 4.2, 5.5); controls.target.set(-18.0, 4.5, -2.0); }
     }
 
-    // Tekstur lantai marmer mewah dengan garis emas halus
     function buatTeksturMarmerMewah() {
       const canvas = document.createElement('canvas');
       canvas.width = 512; canvas.height = 512;
@@ -213,7 +218,6 @@
     studioCeilingLight.position.set(0.5, 3.8, -0.5);
     scene.add(studioCeilingLight);
 
-    // Kawasan kota megah di luar studio
     const outdoorGround = new THREE.Mesh(
       new THREE.PlaneGeometry(180, 180),
       new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.55 })
@@ -222,7 +226,6 @@
     outdoorGround.position.set(-25, -0.35, -10);
     scene.add(outdoorGround);
 
-    // Trotoar & Jalan raya lebar di sisi kiri/belakang studio
     const sidewalk = new THREE.Mesh(
       new THREE.BoxGeometry(3.2, 0.14, 70),
       new THREE.MeshStandardMaterial({ color: 0x475569, roughness: 0.7 })
@@ -243,7 +246,6 @@
       scene.add(dash);
     }
 
-    // Gedung-gedung megah bertingkat mengelilingi area luar
     const buildingGroup = new THREE.Group();
     const buildingSpecs = [
       { x: -26, z: -18, w: 7.5, h: 19, d: 7.5, col: 0x1e293b, accent: 0xeab308 },
@@ -264,7 +266,6 @@
       tower.position.set(b.x, b.h / 2 - 0.35, b.z);
       buildingGroup.add(tower);
 
-      // Mahkota / strip cahaya megah di puncak gedung
       const crown = new THREE.Mesh(
         new THREE.BoxGeometry(b.w + 0.25, 0.35, b.d + 0.25),
         new THREE.MeshBasicMaterial({ color: b.accent })
@@ -272,7 +273,6 @@
       crown.position.set(b.x, b.h - 0.45, b.z);
       buildingGroup.add(crown);
 
-      // Jendela bercahaya vertikal pada gedung
       for (let wy = 2.0; wy < b.h - 2.0; wy += 2.6) {
         const winStrip = new THREE.Mesh(
           new THREE.BoxGeometry(b.w * 0.72, 0.35, b.d + 0.08),
@@ -284,7 +284,6 @@
     });
     scene.add(buildingGroup);
 
-    // Kendaraan: Mobil & Motor yang melintas di jalan raya
     const traffic = [];
 
     function buatMobil(bodyColor, laneX, dirZ, speed) {
@@ -313,7 +312,7 @@
       car.position.set(laneX, -0.25, (Math.random() * 50) - 25);
       if (dirZ < 0) car.rotation.y = Math.PI;
       scene.add(car);
-      traffic.push({ mesh: car, laneX, dirZ, speed, isBike: false });
+      traffic.push({ mesh: car, laneX, dirZ, speed });
     }
 
     function buatMotor(bodyColor, laneX, dirZ, speed) {
@@ -349,7 +348,7 @@
       bike.position.set(laneX, -0.25, (Math.random() * 50) - 25);
       if (dirZ < 0) bike.rotation.y = Math.PI;
       scene.add(bike);
-      traffic.push({ mesh: bike, laneX, dirZ, speed, isBike: true });
+      traffic.push({ mesh: bike, laneX, dirZ, speed });
     }
 
     buatMobil(0xeab308, -15.2,  1, 7.5);
@@ -360,7 +359,6 @@
     buatMotor(0x22c55e, -14.1,  1, 10.5);
     buatMotor(0xf97316, -20.5, -1, 9.8);
 
-    // Lampu jalan kota
     for (let z = -18; z <= 14; z += 10.5) {
       const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 4.8), new THREE.MeshStandardMaterial({ color: 0x475569 }));
       pole.position.set(-12.1, 2.1, z); scene.add(pole);
@@ -370,7 +368,6 @@
       ptLight.position.set(-12.6, 4.05, z); scene.add(ptLight);
     }
 
-    // Efek hujan dinamis
     const rainCount = 1400;
     const rainGeo = new THREE.BufferGeometry();
     const rainPositions = new Float32Array(rainCount * 3);
@@ -383,7 +380,6 @@
     const rainSystem = new THREE.Points(rainGeo, new THREE.PointsMaterial({ color: 0xbae6fd, size: 0.11, transparent: true, opacity: 0.75 }));
     scene.add(rainSystem);
 
-    // Lantai & dinding studio mewah beraksen emas
     const floor = new THREE.Mesh(
       new THREE.BoxGeometry(19.4, 0.32, 12.4),
       new THREE.MeshStandardMaterial({ map: buatTeksturMarmerMewah(), roughness: 0.22, metalness: 0.25 })
@@ -412,7 +408,6 @@
     const neonBar = new THREE.Mesh(new THREE.BoxGeometry(7.2, 0.14, 0.08), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
     neonBar.position.set(-2.2, 3.45, -5.86); scene.add(neonBar);
 
-    // Rak produk mewah & ringlight
     const rackGroup = new THREE.Group();
     rackGroup.position.set(7.4, 0, -4.3);
     const rackFrame = new THREE.Mesh(new THREE.BoxGeometry(2.7, 2.5, 0.85), trimMat);
@@ -441,7 +436,6 @@
     ringLight.rotation.y = -Math.PI / 5;
     scene.add(ringLight);
 
-    // Lounge & bar kopi emas
     const pantryFloor = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.04, 3.4), new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.3 }));
     pantryFloor.position.set(7.6, 0.02, 3.8); scene.add(pantryFloor);
     const counter = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.98, 0.78), accentGoldMat);
@@ -625,12 +619,12 @@
         ag.mode = 'HANDOVER_GO';
         buatRuteAman(ag, null, 'HANDOVER_BIMA');
         ag.sampleBox.visible = true;
-        ag.localBubble = 'Mengantar naskah hook & sampel ke Bima...';
+        ag.localBubble = 'Mengantar hasil riset produk ke Bima...';
       } else if (id === 'bima' && ag.prevServerStatus === 'Working' && statusBaru === 'Standby') {
         ag.mode = 'HANDOVER_GO';
         buatRuteAman(ag, null, 'HANDOVER_MAYA');
         ag.sampleBox.visible = true;
-        ag.localBubble = 'Mengoper video 9:16 ke Maya untuk di-draft...';
+        ag.localBubble = 'Mengoper video 9:16 ke Maya...';
       } else if (statusBaru === 'Working' && ag.mode !== 'AT_DESK' && ag.mode !== 'BREAK_BACK') {
         ag.mode = 'BREAK_BACK';
         buatRutePulang(ag);
@@ -666,7 +660,6 @@
       const dt = Math.min(clock.getDelta(), 0.1);
       const t = clock.getElapsedTime();
 
-      // Pergerakan mobil & motor di jalan luar
       for (const v of traffic) {
         v.mesh.position.z += v.dirZ * v.speed * dt;
         if (v.dirZ > 0 && v.mesh.position.z > 32) v.mesh.position.z = -32;
@@ -700,7 +693,7 @@
               if (cekRak) {
                 ag.breakType = 'SHOWCASE';
                 buatRuteAman(ag, null, 'SHOWCASE');
-                ag.localBubble = 'Cek sampel Jas Hujan Gamis & Sepatu PVC...';
+                ag.localBubble = 'Cek sampel produk di rak...';
               } else {
                 ag.breakType = 'COFFEE';
                 buatRuteAman(ag, new THREE.Vector3(7.4, 0, 3.6), 'COFFEE');
@@ -875,7 +868,17 @@
           watchBox.innerHTML = state.watchlist.map((v, i) => `
             <div class="watch-item">
               <div>${i + 1}. <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a></div>
-              <div class="watch-meta">Potensi Klik: ${Number(v.engagement_score).toLocaleString()} • ${v.dub_type}</div>
+              <div class="watch-meta">Potensi Minat: ${Number(v.engagement_score).toLocaleString()} • ${v.dub_type}</div>
+            </div>
+          `).join('');
+        }
+
+        const commentBox = document.getElementById('comment-box');
+        if (state.comment_replies && state.comment_replies.length > 0) {
+          commentBox.innerHTML = state.comment_replies.map(c => `
+            <div class="reply-item">
+              <div class="reply-topic">${c.topik}</div>
+              <div>${c.balasan}</div>
             </div>
           `).join('');
         }

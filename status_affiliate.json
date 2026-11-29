@@ -1,11 +1,25 @@
 {
   "office_open": true,
-  "last_updated": "2026-11-29 11:53:21 WIB",
+  "last_updated": "2026-11-29 11:53:22 WIB",
   "active_work": 1,
   "total_drafts": 0,
-  "watchlist": [],
+  "watchlist": [
+    {
+      "title": "Jas Hujan Gamis Syari Anti Rembes (Est. Komisi 12% - 15%)",
+      "url": "https://seller-id.tokopedia.com/",
+      "engagement_score": 37415,
+      "dub_type": "Kode JHG-01 • Siap Keranjang Kuning"
+    },
+    {
+      "title": "Cover Sepatu Hujan PVC Anti Slip (Est. Komisi 10% - 15%)",
+      "url": "https://seller-id.tokopedia.com/",
+      "engagement_score": 29828,
+      "dub_type": "Kode CSP-02 • Siap Keranjang Kuning"
+    }
+  ],
   "latest_promo": {},
   "logs": [
+    "[11:53:22 WIB] Nara mengunci produk 'Jas Hujan Gamis Syari Anti Rembes' & mengirim naskah hook ke Raka.",
     "[11:53:21 WIB] Shift TikTok Affiliate dimulai — tim meriset produk & hook."
   ],
   "crew": {
@@ -14,7 +28,7 @@
       "role": "Product & Hook Scout",
       "division": "Riset Produk Laris",
       "status": "Standby",
-      "bubble": "Siap riset hook konversi"
+      "bubble": "Hook terkunci: JHG-01"
     },
     "raka": {
       "name": "Raka",

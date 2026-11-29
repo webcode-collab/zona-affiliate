@@ -1,0 +1,48 @@
+{
+  "office_open": true,
+  "last_updated": "2026-11-29 11:53:21 WIB",
+  "active_work": 1,
+  "total_drafts": 0,
+  "watchlist": [],
+  "latest_promo": {},
+  "logs": [
+    "[11:53:21 WIB] Shift TikTok Affiliate dimulai — tim meriset produk & hook."
+  ],
+  "crew": {
+    "nara": {
+      "name": "Nara",
+      "role": "Product & Hook Scout",
+      "division": "Riset Produk Laris",
+      "status": "Standby",
+      "bubble": "Siap riset hook konversi"
+    },
+    "raka": {
+      "name": "Raka",
+      "role": "9:16 Video & Voice Studio",
+      "division": "Produksi Konten Vertikal",
+      "status": "Standby",
+      "bubble": "Siap render video 9:16"
+    },
+    "sari": {
+      "name": "Sari",
+      "role": "TikTok Draft & SEO Router",
+      "division": "Distribusi Inbox TikTok",
+      "status": "Standby",
+      "bubble": "Siap kirim ke Draft HP Bos"
+    },
+    "kira": {
+      "name": "Kira",
+      "role": "Showcase & Caption Analyst",
+      "division": "Optimasi Keranjang Kuning",
+      "status": "Standby",
+      "bubble": "Menyiapkan tag & CTA"
+    },
+    "damar": {
+      "name": "Damar",
+      "role": "Head of Affiliate Studio",
+      "division": "Kontrol Kualitas & Laporan",
+      "status": "Monitoring",
+      "bubble": "Mengawasi performa konten"
+    }
+  }
+}

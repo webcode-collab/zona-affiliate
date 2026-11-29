@@ -1,6 +1,6 @@
 {
   "office_open": true,
-  "last_updated": "2026-11-29 11:53:22 WIB",
+  "last_updated": "2026-11-29 11:53:23 WIB",
   "active_work": 1,
   "total_drafts": 0,
   "watchlist": [
@@ -19,6 +19,7 @@
   ],
   "latest_promo": {},
   "logs": [
+    "[11:53:23 WIB] Raka sedang merakit video vertikal 1080x1920 & suara promo...",
     "[11:53:22 WIB] Nara mengunci produk 'Jas Hujan Gamis Syari Anti Rembes' & mengirim naskah hook ke Raka.",
     "[11:53:21 WIB] Shift TikTok Affiliate dimulai — tim meriset produk & hook."
   ],
@@ -34,8 +35,8 @@
       "name": "Raka",
       "role": "9:16 Video & Voice Studio",
       "division": "Produksi Konten Vertikal",
-      "status": "Standby",
-      "bubble": "Siap render video 9:16"
+      "status": "Working",
+      "bubble": "Merender video vertikal 9:16 & VO Indo..."
     },
     "sari": {
       "name": "Sari",

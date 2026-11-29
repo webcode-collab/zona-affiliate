@@ -5,21 +5,21 @@
   <title>Zona Affiliate HQ — Studio Konten TikTok Affiliate 3D</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: #0b0f17; color: #f1f5f9; overflow: hidden; display: flex; flex-direction: column; height: 100vh; width: 100vw; }
+    body { background: #070b14; color: #f8fafc; overflow: hidden; display: flex; flex-direction: column; height: 100vh; width: 100vw; }
 
-    .topbar { height: 48px; background: #111827; border-bottom: 1px solid #1f2937; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; font-size: 12px; flex-shrink: 0; z-index: 10; }
+    .topbar { height: 48px; background: #0f172a; border-bottom: 1px solid #334155; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; font-size: 12px; flex-shrink: 0; z-index: 10; }
     .badges { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-    .badge { background: #1f2937; border: 1px solid #374151; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
-    .badge.gold { border-color: #eab308; color: #facc15; background: rgba(234, 179, 8, 0.14); }
-    .badge.closed { border-color: #ef4444; color: #f87171; background: rgba(239, 68, 68, 0.14); }
-    .badge.weather { border-color: #06b6d4; color: #22d3ee; background: rgba(6, 182, 212, 0.14); }
+    .badge { background: #1e293b; border: 1px solid #475569; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+    .badge.gold { border-color: #eab308; color: #facc15; background: rgba(234, 179, 8, 0.16); }
+    .badge.closed { border-color: #ef4444; color: #f87171; background: rgba(239, 68, 68, 0.16); }
+    .badge.weather { border-color: #38bdf8; color: #7dd3fc; background: rgba(56, 189, 248, 0.14); }
 
     .live-pill { display: inline-flex; align-items: center; gap: 6px; color: #facc15; font-weight: 600; }
     .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #facc15; animation: pulseLive 1.4s infinite; }
     @keyframes pulseLive { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.8); } }
 
     .workspace { display: flex; flex: 1; position: relative; overflow: hidden; width: 100%; }
-    #canvas-container { flex: 1; position: relative; min-width: 0; background: #090d16; }
+    #canvas-container { flex: 1; position: relative; min-width: 0; background: #070b14; }
 
     .agent-label {
       position: absolute; transform: translate(-50%, -100%); pointer-events: none;
@@ -27,7 +27,7 @@
     }
     .bubble {
       background: #fefce8; color: #0f172a; padding: 5px 11px; border-radius: 8px;
-      font-size: 11px; font-weight: 600; box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+      font-size: 11px; font-weight: 600; box-shadow: 0 6px 16px rgba(0,0,0,0.55);
       white-space: nowrap; display: none; border: 1px solid #facc15;
     }
     .bubble::after {
@@ -35,45 +35,45 @@
       border-width: 5px 5px 0; border-style: solid; border-color: #fefce8 transparent transparent;
     }
     .nametag {
-      background: rgba(17, 24, 39, 0.92); border: 1px solid #4b5563; color: #f8fafc;
+      background: rgba(15, 23, 42, 0.92); border: 1px solid #eab308; color: #f8fafc;
       padding: 3px 10px; border-radius: 14px; font-size: 11px; font-weight: 600;
       display: flex; align-items: center; gap: 6px; backdrop-filter: blur(4px);
     }
     .dot { width: 8px; height: 8px; border-radius: 50%; background: #64748b; }
     .dot.working { background: #facc15; box-shadow: 0 0 10px #facc15; }
-    .dot.monitoring { background: #ec4899; box-shadow: 0 0 8px #ec4899; }
+    .dot.monitoring { background: #f472b6; box-shadow: 0 0 8px #f472b6; }
     .dot.break { background: #38bdf8; box-shadow: 0 0 8px #38bdf8; }
 
     .command-box {
-      position: absolute; bottom: 16px; left: 16px; background: rgba(17, 24, 39, 0.95);
-      border: 1px solid #374151; padding: 10px 14px; border-radius: 10px; display: flex; gap: 10px; align-items: center;
-      backdrop-filter: blur(8px); z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,0.5); flex-wrap: wrap;
+      position: absolute; bottom: 16px; left: 16px; background: rgba(15, 23, 42, 0.95);
+      border: 1px solid #eab308; padding: 10px 14px; border-radius: 10px; display: flex; gap: 10px; align-items: center;
+      backdrop-filter: blur(8px); z-index: 10; box-shadow: 0 8px 24px rgba(0,0,0,0.55); flex-wrap: wrap;
     }
-    .cloud-info { font-size: 11px; color: #9ca3af; }
-    button { background: #ca8a04; color: #0f172a; border: none; padding: 8px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 12px; }
-    button:hover { background: #eab308; }
+    .cloud-info { font-size: 11px; color: #cbd5e1; }
+    button { background: #eab308; color: #0f172a; border: none; padding: 8px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 12px; }
+    button:hover { background: #facc15; }
 
     .cam-controls { position: absolute; bottom: 16px; right: 16px; display: flex; gap: 6px; z-index: 10; }
-    .cam-btn { background: rgba(17, 24, 39, 0.9); border: 1px solid #374151; color: #e5e7eb; padding: 6px 10px; font-size: 11px; font-weight: 600; }
-    .cam-btn:hover { background: #374151; }
+    .cam-btn { background: rgba(15, 23, 42, 0.92); border: 1px solid #475569; color: #f1f5f9; padding: 6px 10px; font-size: 11px; font-weight: 600; }
+    .cam-btn:hover { background: #334155; }
 
-    .right-panel { width: 360px; flex-shrink: 0; background: #111827; border-left: 1px solid #1f2937; display: flex; flex-direction: column; padding: 14px; overflow-y: auto; z-index: 10; }
-    .panel-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #9ca3af; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
-    .crew-card { background: #1f2937; border: 1px solid #374151; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; }
+    .right-panel { width: 360px; flex-shrink: 0; background: #0f172a; border-left: 1px solid #1e293b; display: flex; flex-direction: column; padding: 14px; overflow-y: auto; z-index: 10; }
+    .panel-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #94a3b8; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+    .crew-card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; }
     .crew-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; }
-    .crew-role { font-size: 11px; color: #9ca3af; }
+    .crew-role { font-size: 11px; color: #94a3b8; }
     .crew-status { font-size: 11px; margin-top: 3px; color: #fde047; }
 
-    .watchlist-box { background: #090d16; border: 1px solid #374151; border-radius: 8px; padding: 8px; font-size: 11px; max-height: 135px; overflow-y: auto; margin-bottom: 10px; }
-    .watch-item { padding: 5px 0; border-bottom: 1px solid #1f2937; }
+    .watchlist-box { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; max-height: 135px; overflow-y: auto; margin-bottom: 10px; }
+    .watch-item { padding: 5px 0; border-bottom: 1px solid #1e293b; }
     .watch-item a { color: #facc15; text-decoration: none; font-weight: 600; }
-    .watch-meta { color: #9ca3af; font-size: 10px; }
+    .watch-meta { color: #94a3b8; font-size: 10px; }
 
-    .log-box { background: #090d16; border: 1px solid #374151; border-radius: 8px; padding: 8px; font-size: 11px; height: 145px; overflow-y: auto; color: #d1d5db; line-height: 1.4; }
-    .log-box div { margin-bottom: 5px; border-bottom: 1px solid #1f2937; padding-bottom: 4px; }
+    .log-box { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; height: 145px; overflow-y: auto; color: #e2e8f0; line-height: 1.4; }
+    .log-box div { margin-bottom: 5px; border-bottom: 1px solid #1e293b; padding-bottom: 4px; }
     .log-box div:first-child { color: #facc15; font-weight: 600; }
 
-    .promo-card { background: #090d16; border: 1px solid #374151; border-radius: 8px; padding: 8px; font-size: 11px; color: #e5e7eb; margin-top: 4px; }
+    .promo-card { background: #070b14; border: 1px solid #334155; border-radius: 8px; padding: 8px; font-size: 11px; color: #f1f5f9; margin-top: 4px; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -82,7 +82,7 @@
 
   <div class="topbar">
     <div class="badges">
-      <span><strong>ZONA AFFILIATE HQ — TIKTOK &amp; SHOPTOKOPEDIA STUDIO</strong></span>
+      <span><strong>ZONA AFFILIATE HQ — LUXURY STUDIO &amp; SKYLINE</strong></span>
       <span class="badge gold" id="crew-active">SHIFT STUDIO (06:00-22:00 WIB)</span>
       <span class="badge" id="draft-counter">0 DRAFT TERKIRIM</span>
       <span class="badge weather" id="weather-badge">Pontianak: Memuat Cuaca...</span>
@@ -106,13 +106,13 @@
           <strong>Produksi Konten Keranjang Kuning Otomatis</strong><br/>
           Jas Hujan Gamis &amp; Cover Sepatu PVC • Jadwal 08, 12, 17, 20 WIB
         </div>
-        <button onclick="mulaiKerja()">Produksi Konten Affiliate Sekarang</button>
+        <button onclick="mulaiKerja()">Jalankan Workflow di GitHub</button>
       </div>
 
       <div class="cam-controls">
-        <button class="cam-btn" onclick="setCameraView('overview')">Studio Utama</button>
-        <button class="cam-btn" onclick="setCameraView('showcase')">Rak Produk &amp; Ringlight</button>
-        <button class="cam-btn" onclick="setCameraView('outdoor')">Jendela Jalan</button>
+        <button class="cam-btn" onclick="setCameraView('overview')">Studio Mewah</button>
+        <button class="cam-btn" onclick="setCameraView('showcase')">Rak &amp; Ringlight</button>
+        <button class="cam-btn" onclick="setCameraView('outdoor')">Gedung &amp; Jalan</button>
       </div>
     </div>
 
@@ -121,7 +121,7 @@
       <div id="crew-list"></div>
 
       <div class="panel-title" style="margin-top: 8px;">Katalog Produk &amp; Komisi Aktif (Riset Vina)</div>
-      <div class="watchlist-box" id="watchlist-box"><div style="color:#9ca3af;">Menunggu riset produk shift berikutnya.</div></div>
+      <div class="watchlist-box" id="watchlist-box"><div style="color:#94a3b8;">Menunggu riset produk shift berikutnya.</div></div>
 
       <div class="panel-title">
         <span>Live Affiliate Production Log</span>
@@ -137,11 +137,11 @@
   <script>
     const container = document.getElementById('canvas-container');
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x090d16);
-    scene.fog = new THREE.FogExp2(0x090d16, 0.011);
+    scene.background = new THREE.Color(0x070b14);
+    scene.fog = new THREE.FogExp2(0x070b14, 0.0085);
 
     const camera = new THREE.PerspectiveCamera(42, Math.max(container.clientWidth, 1) / Math.max(container.clientHeight, 1), 0.1, 1000);
-    camera.position.set(14.2, 10.8, 16.0);
+    camera.position.set(14.5, 10.6, 16.2);
 
     const renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setSize(container.clientWidth, container.clientHeight);
@@ -153,7 +153,7 @@
     const controls = new THREE.OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.maxPolarAngle = Math.PI / 2.05;
-    controls.target.set(0.5, 1.1, 0);
+    controls.target.set(0.5, 1.2, 0);
 
     window.addEventListener('resize', () => {
       camera.aspect = container.clientWidth / container.clientHeight;
@@ -162,21 +162,25 @@
     });
 
     function setCameraView(mode) {
-      if (mode === 'overview') { camera.position.set(14.2, 10.8, 16.0); controls.target.set(0.5, 1.1, 0); }
-      if (mode === 'showcase') { camera.position.set(2.5, 4.5, 8.2); controls.target.set(6.5, 1.2, -3.2); }
-      if (mode === 'outdoor')  { camera.position.set(-2.0, 3.2, 4.5); controls.target.set(-14.0, 2.0, -2.0); }
+      if (mode === 'overview') { camera.position.set(14.5, 10.6, 16.2); controls.target.set(0.5, 1.2, 0); }
+      if (mode === 'showcase') { camera.position.set(2.4, 4.4, 7.8); controls.target.set(6.5, 1.3, -3.2); }
+      if (mode === 'outdoor')  { camera.position.set(-2.5, 4.2, 5.5); controls.target.set(-18.0, 4.5, -2.0); }
     }
 
-    function buatTeksturMarmerStudio() {
+    // Tekstur lantai marmer mewah dengan garis emas halus
+    function buatTeksturMarmerMewah() {
       const canvas = document.createElement('canvas');
       canvas.width = 512; canvas.height = 512;
       const ctx = canvas.getContext('2d');
-      ctx.fillStyle = '#cbd5e1'; ctx.fillRect(0, 0, 512, 512);
+      ctx.fillStyle = '#1e293b'; ctx.fillRect(0, 0, 512, 512);
       const tiles = 4, tileW = 512 / tiles;
       for (let x = 0; x < tiles; x++) {
         for (let y = 0; y < tiles; y++) {
-          ctx.fillStyle = ((x + y) % 2 === 0) ? '#e2e8f0' : '#cbd5e1';
-          ctx.fillRect(x * tileW + 2, y * tileW + 2, tileW - 4, tileW - 4);
+          ctx.fillStyle = ((x + y) % 2 === 0) ? '#273549' : '#1b2537';
+          ctx.fillRect(x * tileW, y * tileW, tileW, tileW);
+          ctx.strokeStyle = 'rgba(234, 179, 8, 0.35)';
+          ctx.lineWidth = 2;
+          ctx.strokeRect(x * tileW + 1, y * tileW + 1, tileW - 2, tileW - 2);
         }
       }
       const tex = new THREE.CanvasTexture(canvas);
@@ -192,112 +196,256 @@
       ctx.fillStyle = '#1e293b'; ctx.fillRect(92, 8, 72, 112);
       ctx.fillStyle = '#facc15'; ctx.fillRect(98, 16, 60, 14);
       ctx.fillStyle = '#ec4899'; ctx.fillRect(98, 96, 60, 16);
-      ctx.fillStyle = '#06b6d4'; ctx.fillRect(14, 24, 65, 10);
+      ctx.fillStyle = '#38bdf8'; ctx.fillRect(14, 24, 65, 10);
       ctx.fillStyle = '#22c55e'; ctx.fillRect(14, 44, 65, 10);
       ctx.fillStyle = '#f59e0b'; ctx.fillRect(176, 24, 65, 36);
       return new THREE.CanvasTexture(canvas);
     }
     const tiktokScreenTex = buatTeksturLayarTikTok();
 
-    const hemiLight = new THREE.HemisphereLight(0xfef08a, 0x1e293b, 0.75);
+    const hemiLight = new THREE.HemisphereLight(0xfef08a, 0x0f172a, 0.85);
     scene.add(hemiLight);
-    const dirLight = new THREE.DirectionalLight(0xffffff, 0.85);
-    dirLight.position.set(8, 16, 10);
+    const dirLight = new THREE.DirectionalLight(0xfffbeb, 1.0);
+    dirLight.position.set(10, 18, 12);
     dirLight.castShadow = true;
     scene.add(dirLight);
-    const studioCeilingLight = new THREE.PointLight(0xfefce8, 0.95, 24);
-    studioCeilingLight.position.set(-1.0, 3.5, -0.5);
+    const studioCeilingLight = new THREE.PointLight(0xfde047, 1.25, 28);
+    studioCeilingLight.position.set(0.5, 3.8, -0.5);
     scene.add(studioCeilingLight);
 
+    // Kawasan kota megah di luar studio
     const outdoorGround = new THREE.Mesh(
-      new THREE.PlaneGeometry(90, 90),
-      new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.35 })
+      new THREE.PlaneGeometry(180, 180),
+      new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.55 })
     );
     outdoorGround.rotation.x = -Math.PI / 2;
-    outdoorGround.position.set(-15, -0.35, -10);
+    outdoorGround.position.set(-25, -0.35, -10);
     scene.add(outdoorGround);
 
-    for (let z = -30; z <= 25; z += 4.5) {
-      const dash = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.02, 2.2), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
-      dash.position.set(-14.5, -0.33, z);
+    // Trotoar & Jalan raya lebar di sisi kiri/belakang studio
+    const sidewalk = new THREE.Mesh(
+      new THREE.BoxGeometry(3.2, 0.14, 70),
+      new THREE.MeshStandardMaterial({ color: 0x475569, roughness: 0.7 })
+    );
+    sidewalk.position.set(-10.8, -0.28, -2);
+    scene.add(sidewalk);
+
+    const road = new THREE.Mesh(
+      new THREE.BoxGeometry(9.5, 0.06, 80),
+      new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.45 })
+    );
+    road.position.set(-17.2, -0.32, -2);
+    scene.add(road);
+
+    for (let z = -36; z <= 32; z += 4.5) {
+      const dash = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.02, 2.2), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
+      dash.position.set(-17.2, -0.28, z);
       scene.add(dash);
     }
 
-    for (let z = -12; z <= 8; z += 10) {
-      const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 4.6), new THREE.MeshStandardMaterial({ color: 0x334155 }));
-      pole.position.set(-11.8, 2.0, z); scene.add(pole);
-      const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.18), new THREE.MeshBasicMaterial({ color: 0xfef08a }));
-      bulb.position.set(-12.3, 4.18, z); scene.add(bulb);
-      const ptLight = new THREE.PointLight(0xfde047, 1.3, 14);
-      ptLight.position.set(-12.3, 3.9, z); scene.add(ptLight);
+    // Gedung-gedung megah bertingkat mengelilingi area luar
+    const buildingGroup = new THREE.Group();
+    const buildingSpecs = [
+      { x: -26, z: -18, w: 7.5, h: 19, d: 7.5, col: 0x1e293b, accent: 0xeab308 },
+      { x: -27, z: -5,  w: 8.5, h: 25, d: 8.0, col: 0x0f172a, accent: 0x38bdf8 },
+      { x: -26, z: 9,   w: 7.0, h: 16, d: 7.0, col: 0x1e293b, accent: 0xfacc15 },
+      { x: -16, z: -24, w: 8.0, h: 22, d: 7.5, col: 0x0f172a, accent: 0xeab308 },
+      { x: -5,  z: -25, w: 9.0, h: 27, d: 8.0, col: 0x1e293b, accent: 0xf472b6 },
+      { x: 7,   z: -24, w: 7.5, h: 18, d: 7.5, col: 0x0f172a, accent: 0x38bdf8 },
+      { x: 18,  z: -16, w: 8.0, h: 21, d: 7.5, col: 0x1e293b, accent: 0xeab308 },
+      { x: 19,  z: -2,  w: 7.5, h: 15, d: 7.0, col: 0x0f172a, accent: 0xfacc15 },
+    ];
+
+    buildingSpecs.forEach((b) => {
+      const tower = new THREE.Mesh(
+        new THREE.BoxGeometry(b.w, b.h, b.d),
+        new THREE.MeshStandardMaterial({ color: b.col, roughness: 0.4, metalness: 0.35 })
+      );
+      tower.position.set(b.x, b.h / 2 - 0.35, b.z);
+      buildingGroup.add(tower);
+
+      // Mahkota / strip cahaya megah di puncak gedung
+      const crown = new THREE.Mesh(
+        new THREE.BoxGeometry(b.w + 0.25, 0.35, b.d + 0.25),
+        new THREE.MeshBasicMaterial({ color: b.accent })
+      );
+      crown.position.set(b.x, b.h - 0.45, b.z);
+      buildingGroup.add(crown);
+
+      // Jendela bercahaya vertikal pada gedung
+      for (let wy = 2.0; wy < b.h - 2.0; wy += 2.6) {
+        const winStrip = new THREE.Mesh(
+          new THREE.BoxGeometry(b.w * 0.72, 0.35, b.d + 0.08),
+          new THREE.MeshBasicMaterial({ color: 0xfef08a, transparent: true, opacity: 0.55 })
+        );
+        winStrip.position.set(b.x, wy - 0.35, b.z);
+        buildingGroup.add(winStrip);
+      }
+    });
+    scene.add(buildingGroup);
+
+    // Kendaraan: Mobil & Motor yang melintas di jalan raya
+    const traffic = [];
+
+    function buatMobil(bodyColor, laneX, dirZ, speed) {
+      const car = new THREE.Group();
+      const chassis = new THREE.Mesh(
+        new THREE.BoxGeometry(1.75, 0.65, 3.6),
+        new THREE.MeshStandardMaterial({ color: bodyColor, metalness: 0.5, roughness: 0.25 })
+      );
+      chassis.position.y = 0.45;
+      car.add(chassis);
+
+      const cabin = new THREE.Mesh(
+        new THREE.BoxGeometry(1.45, 0.52, 1.8),
+        new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.15, metalness: 0.7 })
+      );
+      cabin.position.set(0, 1.0, -0.15);
+      car.add(cabin);
+
+      const lampMat = new THREE.MeshBasicMaterial({ color: 0xfef9c3 });
+      const hlL = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.16, 0.08), lampMat);
+      hlL.position.set(-0.55, 0.48, 1.82);
+      const hlR = hlL.clone();
+      hlR.position.x = 0.55;
+      car.add(hlL, hlR);
+
+      car.position.set(laneX, -0.25, (Math.random() * 50) - 25);
+      if (dirZ < 0) car.rotation.y = Math.PI;
+      scene.add(car);
+      traffic.push({ mesh: car, laneX, dirZ, speed, isBike: false });
     }
 
+    function buatMotor(bodyColor, laneX, dirZ, speed) {
+      const bike = new THREE.Group();
+      const body = new THREE.Mesh(
+        new THREE.BoxGeometry(0.55, 0.55, 1.55),
+        new THREE.MeshStandardMaterial({ color: bodyColor, metalness: 0.4, roughness: 0.3 })
+      );
+      body.position.y = 0.45;
+      bike.add(body);
+
+      const rider = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.22, 0.2, 0.75, 10),
+        new THREE.MeshStandardMaterial({ color: 0x334155 })
+      );
+      rider.position.set(0, 1.05, -0.1);
+      bike.add(rider);
+
+      const helmet = new THREE.Mesh(
+        new THREE.SphereGeometry(0.2, 12, 12),
+        new THREE.MeshStandardMaterial({ color: 0xfacc15 })
+      );
+      helmet.position.set(0, 1.52, -0.05);
+      bike.add(helmet);
+
+      const light = new THREE.Mesh(
+        new THREE.SphereGeometry(0.11, 8, 8),
+        new THREE.MeshBasicMaterial({ color: 0xfef08a })
+      );
+      light.position.set(0, 0.75, 0.8);
+      bike.add(light);
+
+      bike.position.set(laneX, -0.25, (Math.random() * 50) - 25);
+      if (dirZ < 0) bike.rotation.y = Math.PI;
+      scene.add(bike);
+      traffic.push({ mesh: bike, laneX, dirZ, speed, isBike: true });
+    }
+
+    buatMobil(0xeab308, -15.2,  1, 7.5);
+    buatMobil(0x38bdf8, -15.2,  1, 6.2);
+    buatMobil(0xec4899, -19.2, -1, 8.0);
+    buatMobil(0xf8fafc, -19.2, -1, 6.8);
+    buatMotor(0xfacc15, -13.8,  1, 9.5);
+    buatMotor(0x22c55e, -14.1,  1, 10.5);
+    buatMotor(0xf97316, -20.5, -1, 9.8);
+
+    // Lampu jalan kota
+    for (let z = -18; z <= 14; z += 10.5) {
+      const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 4.8), new THREE.MeshStandardMaterial({ color: 0x475569 }));
+      pole.position.set(-12.1, 2.1, z); scene.add(pole);
+      const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.18), new THREE.MeshBasicMaterial({ color: 0xfef08a }));
+      bulb.position.set(-12.6, 4.35, z); scene.add(bulb);
+      const ptLight = new THREE.PointLight(0xfde047, 1.35, 15);
+      ptLight.position.set(-12.6, 4.05, z); scene.add(ptLight);
+    }
+
+    // Efek hujan dinamis
     const rainCount = 1400;
     const rainGeo = new THREE.BufferGeometry();
     const rainPositions = new Float32Array(rainCount * 3);
     for (let i = 0; i < rainCount; i++) {
-      rainPositions[i * 3] = -9.3 - Math.random() * 18;
-      rainPositions[i * 3 + 1] = Math.random() * 14;
-      rainPositions[i * 3 + 2] = -18 + Math.random() * 32;
+      rainPositions[i * 3] = -9.3 - Math.random() * 20;
+      rainPositions[i * 3 + 1] = Math.random() * 16;
+      rainPositions[i * 3 + 2] = -24 + Math.random() * 42;
     }
     rainGeo.setAttribute('position', new THREE.BufferAttribute(rainPositions, 3));
     const rainSystem = new THREE.Points(rainGeo, new THREE.PointsMaterial({ color: 0xbae6fd, size: 0.11, transparent: true, opacity: 0.75 }));
     scene.add(rainSystem);
 
+    // Lantai & dinding studio mewah beraksen emas
     const floor = new THREE.Mesh(
-      new THREE.BoxGeometry(19, 0.3, 12),
-      new THREE.MeshStandardMaterial({ map: buatTeksturMarmerStudio(), roughness: 0.25, metalness: 0.1 })
+      new THREE.BoxGeometry(19.4, 0.32, 12.4),
+      new THREE.MeshStandardMaterial({ map: buatTeksturMarmerMewah(), roughness: 0.22, metalness: 0.25 })
     );
     floor.position.set(0.5, -0.15, 0); floor.receiveShadow = true; scene.add(floor);
 
-    const wallMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.65 });
-    const accentGoldMat = new THREE.MeshStandardMaterial({ color: 0xeab308, metalness: 0.5, roughness: 0.3 });
-    const trimMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.6, roughness: 0.3 });
-    const glassMat = new THREE.MeshPhysicalMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.16, roughness: 0.08 });
+    const goldBorder = new THREE.Mesh(
+      new THREE.BoxGeometry(19.55, 0.08, 12.55),
+      new THREE.MeshStandardMaterial({ color: 0xeab308, metalness: 0.75, roughness: 0.2 })
+    );
+    goldBorder.position.set(0.5, -0.02, 0); scene.add(goldBorder);
 
-    const wallLeftBottom = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.9, 12), wallMat);
-    wallLeftBottom.position.set(-8.85, 0.45, 0); scene.add(wallLeftBottom);
-    const winLeftGlass = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.7, 11.6), glassMat);
-    winLeftGlass.position.set(-8.85, 2.25, 0); scene.add(winLeftGlass);
+    const wallMat = new THREE.MeshStandardMaterial({ color: 0x162033, roughness: 0.55, metalness: 0.2 });
+    const accentGoldMat = new THREE.MeshStandardMaterial({ color: 0xeab308, metalness: 0.75, roughness: 0.25 });
+    const trimMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.65, roughness: 0.3 });
+    const glassMat = new THREE.MeshPhysicalMaterial({ color: 0x7dd3fc, transparent: true, opacity: 0.14, roughness: 0.06 });
 
-    const wallBack = new THREE.Mesh(new THREE.BoxGeometry(19, 3.8, 0.3), wallMat);
-    wallBack.position.set(0.5, 1.9, -5.85); scene.add(wallBack);
+    const wallLeftBottom = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.9, 12.2), wallMat);
+    wallLeftBottom.position.set(-8.95, 0.45, 0); scene.add(wallLeftBottom);
+    const winLeftGlass = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.85, 11.8), glassMat);
+    winLeftGlass.position.set(-8.95, 2.32, 0); scene.add(winLeftGlass);
 
-    const neonBar = new THREE.Mesh(new THREE.BoxGeometry(6.5, 0.14, 0.08), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
-    neonBar.position.set(-2.5, 3.35, -5.68); scene.add(neonBar);
+    const wallBack = new THREE.Mesh(new THREE.BoxGeometry(19.4, 4.0, 0.32), wallMat);
+    wallBack.position.set(0.5, 2.0, -6.05); scene.add(wallBack);
 
+    const neonBar = new THREE.Mesh(new THREE.BoxGeometry(7.2, 0.14, 0.08), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
+    neonBar.position.set(-2.2, 3.45, -5.86); scene.add(neonBar);
+
+    // Rak produk mewah & ringlight
     const rackGroup = new THREE.Group();
     rackGroup.position.set(7.4, 0, -4.3);
-    const rackFrame = new THREE.Mesh(new THREE.BoxGeometry(2.6, 2.4, 0.8), trimMat);
-    rackFrame.position.y = 1.2; rackGroup.add(rackFrame);
+    const rackFrame = new THREE.Mesh(new THREE.BoxGeometry(2.7, 2.5, 0.85), trimMat);
+    rackFrame.position.y = 1.25; rackGroup.add(rackFrame);
     for (let ry = 0.6; ry <= 2.0; ry += 0.7) {
-      const shelf = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.06, 0.78), accentGoldMat);
+      const shelf = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.07, 0.82), accentGoldMat);
       shelf.position.set(0, ry, 0.05); rackGroup.add(shelf);
       for (let bx = -0.8; bx <= 0.8; bx += 0.55) {
         const prodBox = new THREE.Mesh(
-          new THREE.BoxGeometry(0.36, 0.42, 0.36),
-          new THREE.MeshStandardMaterial({ color: bx < 0 ? 0xec4899 : 0x06b6d4 })
+          new THREE.BoxGeometry(0.38, 0.44, 0.38),
+          new THREE.MeshStandardMaterial({ color: bx < 0 ? 0xec4899 : 0x38bdf8, roughness: 0.35 })
         );
-        prodBox.position.set(bx, ry + 0.24, 0.1);
+        prodBox.position.set(bx, ry + 0.26, 0.1);
         rackGroup.add(prodBox);
       }
     }
     scene.add(rackGroup);
 
-    const tripodPole = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 1.9), trimMat);
-    tripodPole.position.set(5.4, 0.95, -4.2); scene.add(tripodPole);
+    const tripodPole = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 1.95), accentGoldMat);
+    tripodPole.position.set(5.4, 0.98, -4.2); scene.add(tripodPole);
     const ringLight = new THREE.Mesh(
-      new THREE.TorusGeometry(0.32, 0.045, 12, 32),
-      new THREE.MeshBasicMaterial({ color: 0xffffff })
+      new THREE.TorusGeometry(0.34, 0.045, 12, 32),
+      new THREE.MeshBasicMaterial({ color: 0xfef08a })
     );
-    ringLight.position.set(5.4, 2.05, -4.2);
+    ringLight.position.set(5.4, 2.1, -4.2);
     ringLight.rotation.y = -Math.PI / 5;
     scene.add(ringLight);
 
-    const pantryFloor = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.03, 3.4), new THREE.MeshStandardMaterial({ color: 0x1e293b }));
-    pantryFloor.position.set(7.6, 0.015, 3.8); scene.add(pantryFloor);
-    const counter = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.95, 0.75), new THREE.MeshStandardMaterial({ color: 0xfacc15 }));
-    counter.position.set(8.2, 0.475, 4.9); scene.add(counter);
+    // Lounge & bar kopi emas
+    const pantryFloor = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.04, 3.4), new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.3 }));
+    pantryFloor.position.set(7.6, 0.02, 3.8); scene.add(pantryFloor);
+    const counter = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.98, 0.78), accentGoldMat);
+    counter.position.set(8.2, 0.49, 4.9); scene.add(counter);
 
     const agents3D = {};
     const deskZones = {
@@ -338,11 +486,18 @@
       const deskGroup = new THREE.Group();
       deskGroup.position.set(zone.x, 0, zone.z);
 
-      const deskTop = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.08, 1.05), new THREE.MeshStandardMaterial({ color: 0xf8fafc }));
+      const deskTop = new THREE.Mesh(
+        new THREE.BoxGeometry(2.15, 0.08, 1.05),
+        new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.3 })
+      );
       deskTop.position.set(0, 0.78, 0.55); deskTop.castShadow = true;
       deskGroup.add(deskTop);
 
-      const deskLegL = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.76, 0.9), trimMat);
+      const deskTrim = new THREE.Mesh(new THREE.BoxGeometry(2.18, 0.02, 1.08), accentGoldMat);
+      deskTrim.position.set(0, 0.74, 0.55);
+      deskGroup.add(deskTrim);
+
+      const deskLegL = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.76, 0.9), accentGoldMat);
       deskLegL.position.set(-0.95, 0.38, 0.55); deskGroup.add(deskLegL);
       const deskLegR = deskLegL.clone(); deskLegR.position.set(0.95, 0.38, 0.55); deskGroup.add(deskLegR);
 
@@ -424,8 +579,8 @@
     buatWorkstationDanStaf('vina', 0x14b8a6, 0x1e1b18);
     buatWorkstationDanStaf('bima', 0xeab308, 0x0f172a);
     buatWorkstationDanStaf('maya', 0xec4899, 0x271710);
-    buatWorkstationDanStaf('tio',  0x06b6d4, 0x111827);
-    buatWorkstationDanStaf('reza', 0x334155, 0x090d16);
+    buatWorkstationDanStaf('tio',  0x38bdf8, 0x111827);
+    buatWorkstationDanStaf('reza', 0xf8fafc, 0x090d16);
 
     function buatRuteAman(ag, tujuanAkhir, jenisTujuan) {
       const rute = [];
@@ -498,8 +653,8 @@
         const cond = isRaining ? 'Hujan' : (isDay ? 'Cerah Berawan' : 'Malam Prime-Time');
         document.getElementById('weather-badge').innerText = `Pontianak: ${temp}°C • ${cond}`;
 
-        scene.background.setHex(isDay ? (isRaining ? 0x334155 : 0x0284c7) : 0x090d16);
-        scene.fog.color.setHex(isDay ? (isRaining ? 0x334155 : 0x0284c7) : 0x090d16);
+        scene.background.setHex(isDay ? (isRaining ? 0x334155 : 0x0284c7) : 0x070b14);
+        scene.fog.color.setHex(isDay ? (isRaining ? 0x334155 : 0x0284c7) : 0x070b14);
         rainSystem.visible = isRaining;
       } catch (e) {}
     }
@@ -511,16 +666,23 @@
       const dt = Math.min(clock.getDelta(), 0.1);
       const t = clock.getElapsedTime();
 
+      // Pergerakan mobil & motor di jalan luar
+      for (const v of traffic) {
+        v.mesh.position.z += v.dirZ * v.speed * dt;
+        if (v.dirZ > 0 && v.mesh.position.z > 32) v.mesh.position.z = -32;
+        if (v.dirZ < 0 && v.mesh.position.z < -32) v.mesh.position.z = 32;
+      }
+
       if (rainSystem.visible) {
         const posArr = rainGeo.attributes.position.array;
         for (let i = 0; i < rainCount; i++) {
           posArr[i * 3 + 1] -= 14.0 * dt;
-          if (posArr[i * 3 + 1] < -0.3) posArr[i * 3 + 1] = 13.5;
+          if (posArr[i * 3 + 1] < -0.3) posArr[i * 3 + 1] = 15.0;
         }
         rainGeo.attributes.position.needsUpdate = true;
       }
 
-      studioCeilingLight.intensity = isOfficeOpenNow ? 0.95 : 0.1;
+      studioCeilingLight.intensity = isOfficeOpenNow ? 1.25 : 0.15;
 
       const adaYangIstirahat = Object.values(agents3D).some(a => a.mode.startsWith('BREAK_'));
       for (const [id, ag] of Object.entries(agents3D)) {

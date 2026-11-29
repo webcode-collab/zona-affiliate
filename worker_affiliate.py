@@ -26,7 +26,8 @@ KATALOG_DEFAULT = [
         "kategori": "Fashion & Perlengkapan Hujan",
         "nama": "Jas Hujan Gamis Syari Anti Rembes",
         "kata_kunci_aset": "gamis",
-        "skor_pencarian": 92,
+        "query_video": "raincoat woman walking rain fashion",
+        "skor_pencarian": 95,
         "komisi_est": "12% - 15%",
         "hooks": [
             "Musim hujan pakai gamis sering ribet dan bagian bawahnya basah kena cipratan? Coba pakai jas hujan model gamis ini!",
@@ -49,7 +50,8 @@ KATALOG_DEFAULT = [
         "kategori": "Aksesoris & Perlengkapan Hujan",
         "nama": "Cover Sepatu Hujan PVC Anti Slip",
         "kata_kunci_aset": "sepatu",
-        "skor_pencarian": 88,
+        "query_video": "rainy street shoes puddle walking",
+        "skor_pencarian": 90,
         "komisi_est": "10% - 15%",
         "hooks": [
             "Sepatu mahal rusak dan bau apek gara-gara kehujanan di jalan? Langsung bungkus pakai cover sepatu PVC anti slip ini!",
@@ -72,6 +74,7 @@ KATALOG_DEFAULT = [
         "kategori": "Beauty & Skincare",
         "nama": "Serum & Skincare Barrier Hydrating",
         "kata_kunci_aset": "skincare",
+        "query_video": "skincare routine serum glowing skin",
         "skor_pencarian": 96,
         "komisi_est": "15% - 20%",
         "hooks": [
@@ -94,6 +97,7 @@ KATALOG_DEFAULT = [
         "kategori": "Home & Living",
         "nama": "Organizer & Perlengkapan Rumah Minimalis",
         "kata_kunci_aset": "rumah",
+        "query_video": "modern home interior organization tidy",
         "skor_pencarian": 94,
         "komisi_est": "10% - 18%",
         "hooks": [
@@ -116,6 +120,7 @@ KATALOG_DEFAULT = [
         "kategori": "Gadget & Aksesoris HP",
         "nama": "Aksesoris Charging & Audio Harian",
         "kata_kunci_aset": "gadget",
+        "query_video": "smartphone desk setup tech accessories",
         "skor_pencarian": 91,
         "komisi_est": "8% - 14%",
         "hooks": [
@@ -189,7 +194,7 @@ def load_state() -> dict:
         "logs": [],
         "crew": {
             "vina": {"name": "Vina", "role": "Cross-Category Trend & Product Scout", "division": "Riset Semua Produk TikTok", "status": "Standby", "bubble": "Siap riset produk paling dicari"},
-            "bima": {"name": "Bima", "role": "9:16 Vertical Video Editor", "division": "Produksi Konten Vertikal", "status": "Standby", "bubble": "Siap render video 9:16"},
+            "bima": {"name": "Bima", "role": "9:16 Vertical Video Editor", "division": "Ambil Video Internet & Render 9:16", "status": "Standby", "bubble": "Siap tarik klip relevan & render 9:16"},
             "maya": {"name": "Maya", "role": "TikTok Draft & Product Manager", "division": "Manajemen Produk & Inbox Draft", "status": "Standby", "bubble": "Siap kelola produk & draf TikTok"},
             "tio": {"name": "Tio", "role": "Caption, Comment & CTR Specialist", "division": "Draf Balas Komen & CTA", "status": "Standby", "bubble": "Menyiapkan balasan komen & CTA"},
             "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Katalog & Laporan", "status": "Monitoring", "bubble": "Mengawasi katalog & performa"},
@@ -255,6 +260,65 @@ def kirim_telegram_bos(pesan_teks: str, video_file: str | None = None) -> None:
 async def buat_suara_promo_id(teks_naskah: str, audio_out: str) -> None:
     communicate = edge_tts.Communicate(teks_naskah, "id-ID-GadisNeural", rate="+8%")
     await communicate.save(audio_out)
+
+
+def ambil_sumber_video_internet(produk: dict, raw_clip_out: str) -> tuple[bool, str]:
+    """
+    Mencari dan mengunduh klip video relevan dari internet sesuai produk.
+    Menggunakan Pexels Video API jika PEXELS_API_KEY tersedia, atau mencoba yt-dlp jika terpasang.
+    """
+    query = produk.get("query_video") or f"{produk.get('nama', '')} product"
+    pexels_key = os.environ.get("PEXELS_API_KEY", "").strip()
+
+    # 1. Coba Pexels Video API jika kunci tersedia
+    if pexels_key:
+        try:
+            r = requests.get(
+                "https://api.pexels.com/videos/search",
+                headers={"Authorization": pexels_key},
+                params={"query": query, "per_page": 6, "orientation": "portrait"},
+                timeout=20,
+            )
+            if r.status_code == 200:
+                videos = r.json().get("videos") or []
+                random.shuffle(videos)
+                for vid in videos:
+                    files = vid.get("video_files") or []
+                    mp4s = [vf for vf in files if vf.get("file_type") == "video/mp4" and vf.get("link")]
+                    mp4s.sort(key=lambda x: abs((x.get("width") or 720) - 720))
+                    if mp4s:
+                        dl = requests.get(mp4s[0]["link"], timeout=45, stream=True)
+                        if dl.status_code == 200:
+                            with open(raw_clip_out, "wb") as f:
+                                for chunk in dl.iter_content(chunk_size=65536):
+                                    if chunk:
+                                        f.write(chunk)
+                            if os.path.exists(raw_clip_out) and os.path.getsize(raw_clip_out) > 10000:
+                                return True, f"Klip internet Pexels ('{query}')"
+        except Exception as e:
+            print(f"[Info Pexels] {e}", flush=True)
+
+    # 2. Coba yt-dlp jika terpasang di environment
+    try:
+        check_yt = subprocess.run(["yt-dlp", "--version"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if check_yt.returncode == 0:
+            search_term = f"ytsearch3:{query}"
+            cmd = [
+                "yt-dlp",
+                "--no-playlist",
+                "--max-filesize", "35M",
+                "--match-filter", "duration <= 45",
+                "-f", "best[ext=mp4]/best",
+                "-o", raw_clip_out,
+                search_term,
+            ]
+            res = subprocess.run(cmd, timeout=60, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            if res.returncode == 0 and os.path.exists(raw_clip_out) and os.path.getsize(raw_clip_out) > 10000:
+                return True, f"Klip internet ({query})"
+    except Exception as e:
+        print(f"[Info yt-dlp] {e}", flush=True)
+
+    return False, "Fallback visual lokal/studio (belum ada PEXELS_API_KEY atau klip publik)"
 
 
 def muat_gambar_aman(sumber_gambar: str | None, w: int, h: int) -> Image.Image:
@@ -352,12 +416,33 @@ def buat_frame_vertikal_9_16(produk: dict, hook_teks: str, frame_out: str) -> No
 def render_video_bima(produk: dict, hook_teks: str, video_out: str) -> str:
     os.makedirs(TEMP_DIR, exist_ok=True)
     audio_path = os.path.join(TEMP_DIR, f"voice_{produk['kode']}.mp3")
+    raw_clip_path = os.path.join(TEMP_DIR, f"webclip_{produk['kode']}.mp4")
     frame_path = os.path.join(TEMP_DIR, f"frame_{produk['kode']}.jpg")
 
     naskah_suara = f"{hook_teks} {produk['cta']}"
     asyncio.run(buat_suara_promo_id(naskah_suara, audio_path))
-    buat_frame_vertikal_9_16(produk, hook_teks, frame_path)
 
+    ada_klip_web, info_sumber = ambil_sumber_video_internet(produk, raw_clip_path)
+    print(f"[Bima Sumber Video] {info_sumber}", flush=True)
+
+    if ada_klip_web and os.path.exists(raw_clip_path):
+        # Crop/scale klip internet menjadi vertikal 9:16 (1080x1920) dan padukan dengan suara promo
+        vf_filter = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
+        cmd = [
+            "ffmpeg", "-y",
+            "-stream_loop", "-1", "-i", raw_clip_path,
+            "-i", audio_path,
+            "-vf", vf_filter,
+            "-c:v", "libx264", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "128k",
+            "-shortest",
+            "-movflags", "+faststart",
+            video_out,
+        ]
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return video_out
+
+    buat_frame_vertikal_9_16(produk, hook_teks, frame_path)
     cmd = [
         "ffmpeg", "-y",
         "-loop", "1", "-i", frame_path,
@@ -468,7 +553,6 @@ def jalankan_shift_affiliate() -> None:
     set_staf(state, "reza", "Monitoring", "Mengelola katalog lintas kategori & shift tim")
     tambah_log(state, f"Shift dimulai — Vina meriset {len(katalog)} produk lintas kategori TikTok.", sync_github=True)
 
-    # Vina memilih produk berbasis skor pencarian/potensi dengan variasi agar semua kategori terangkat
     bobot = [max(int(item.get("skor_pencarian", 80)), 10) for item in katalog]
     produk = random.choices(katalog, weights=bobot, k=1)[0]
     hook_terpilih = random.choice(produk.get("hooks") or [f"Rekomendasi populer: {produk['nama']}!"])
@@ -500,8 +584,9 @@ def jalankan_shift_affiliate() -> None:
     state["comment_replies"] = draf_komentar
     set_staf(state, "tio", "Standby", "Caption & balasan komen siap")
 
-    set_staf(state, "bima", "Working", "Merender video vertikal 1080x1920 & suara promo...")
-    tambah_log(state, "Bima sedang merakit video vertikal 1080x1920 & suara promo...", sync_github=True)
+    query_klip = produk.get("query_video") or produk["nama"]
+    set_staf(state, "bima", "Working", f"Mengambil video relevan ({query_klip[:20]})...")
+    tambah_log(state, f"Bima mengambil video relevan dari internet untuk '{produk['nama']}' & merakit 9:16...", sync_github=True)
     video_hasil = os.path.join(TEMP_DIR, f"draft_{produk['kode']}.mp4")
     render_video_bima(produk, hook_terpilih, video_hasil)
     set_staf(state, "bima", "Standby", "Video 9:16 selesai di-render")
@@ -523,6 +608,7 @@ def jalankan_shift_affiliate() -> None:
         f"📦 *ZONA AFFILIATE HQ — PRODUK & DRAFT SIAP*\n"
         f"Kategori: {produk.get('kategori', 'Umum')}\n"
         f"Produk: {produk['nama']}\n"
+        f"Keyword Video: {query_klip}\n"
         f"Status: {status_kirim}\n\n"
         f"Caption & CTA:\n{caption_final}\n\n"
         f"💬 *Draf Balas Komentar (Siap Pakai):*\n{teks_komen_tg}",

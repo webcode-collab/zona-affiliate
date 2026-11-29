@@ -15,44 +15,123 @@ import requests
 
 WIB = timezone(timedelta(hours=7))
 STATE_FILE = "status_affiliate.json"
+CATALOG_FILE = "katalog_produk.json"
 ASET_DIR = "aset_produk"
 TEMP_DIR = "temp_affiliate"
 REFRESH_OUT_FILE = "tiktok_refresh_terbaru.txt"
 
-KATALOG_PRODUK_AFFILIATE = [
+KATALOG_DEFAULT = [
     {
         "kode": "JHG-01",
+        "kategori": "Fashion & Perlengkapan Hujan",
         "nama": "Jas Hujan Gamis Syari Anti Rembes",
         "kata_kunci_aset": "gamis",
+        "skor_pencarian": 92,
+        "komisi_est": "12% - 15%",
         "hooks": [
             "Musim hujan pakai gamis sering ribet dan bagian bawahnya basah kena cipratan? Coba pakai jas hujan model gamis ini!",
             "Hujan deras tetap anggun dan kering total! Jas hujan gamis bahan tebal anti rembes, gak perlu takut rok atau gamis basah lagi.",
-            "Ibu-ibu dan ukhti wajib simpan ini di jok motor! Jas hujan gamis lebar, muat tas ransel, resleting tertutup rapat anti bocor.",
         ],
         "cta": "Klik keranjang kuning di pojok kiri bawah sebelum warna favoritmu habis!",
         "caption": (
             "Musim hujan gak perlu takut gamis basah lagi! Bahan tebal, lebar, "
             "anti rembes sampai bawah. Cek keranjang kuning sekarang! "
-            "#jashujangamis #jashujanmuslimah #perlengkapanhujan #racuntiktok #shoptokopedia"
+            "#jashujangamis #fashionmuslimah #racuntiktok #shoptokopedia"
         ),
-        "komisi_est": "12% - 15%",
+        "balasan_komentar": {
+            "harga_promo": "Kak, untuk harga & promo terbaru bisa langsung cek di keranjang kuning ya, sering ada potongan/gratis ongkir.",
+            "ukuran_bahan": "Bahan tebal anti rembes dengan potongan lebar supaya nyaman dipakai di atas gamis/outer kak.",
+            "cara_order": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih warna yang ready ya kak.",
+        },
     },
     {
         "kode": "CSP-02",
+        "kategori": "Aksesoris & Perlengkapan Hujan",
         "nama": "Cover Sepatu Hujan PVC Anti Slip",
         "kata_kunci_aset": "sepatu",
+        "skor_pencarian": 88,
+        "komisi_est": "10% - 15%",
         "hooks": [
             "Sepatu mahal rusak dan bau apek gara-gara kehujanan di jalan? Langsung bungkus pakai cover sepatu PVC anti slip ini!",
             "Gak perlu nyeker lagi pas hujan deras! Cover sepatu hujan elastis dengan sol karet bergerigi, anti licin dan gampang dilipat.",
-            "Anak sekolah dan pekerja kantoran wajib simpan ini di tas! Sepatu tetap kering kinclong walau menerjang genangan air.",
         ],
         "cta": "Ambil promo gratis ongkirnya di keranjang kuning kiri bawah sekarang!",
         "caption": (
             "Selamatkan sepatumu dari becek dan hujan deras! Cover sepatu PVC tebal "
             "anti slip, tinggal slup langsung aman. Klik keranjang kuning! "
-            "#coversepatu #jashujansepatu #antiHujan #racunshopee #tiktokaffiliate"
+            "#coversepatu #perlengkapanhujan #racuntiktok #tiktokaffiliate"
         ),
-        "komisi_est": "10% - 15%",
+        "balasan_komentar": {
+            "harga_promo": "Detail harga & voucher aktif ada di keranjang kuning kiri bawah ya kak, silakan dicek.",
+            "ukuran_bahan": "Material PVC lentur dengan sol anti slip supaya tidak licin saat melangkah kak.",
+            "cara_order": "Tinggal klik keranjang kuning di bawah dan sesuaikan ukuran sepatu kakak ya.",
+        },
+    },
+    {
+        "kode": "SKN-03",
+        "kategori": "Beauty & Skincare",
+        "nama": "Serum & Skincare Barrier Hydrating",
+        "kata_kunci_aset": "skincare",
+        "skor_pencarian": 96,
+        "komisi_est": "15% - 20%",
+        "hooks": [
+            "Kulit wajah terasa kering, kusam, dan gampang rewel? Ini urutan skincare harian yang paling banyak dicari buat jaga skin barrier!",
+            "Rahasia kulit kelihatan lebih lembap dan segar tanpa ribet: cek detail produk perawatan wajah terlaris ini di keranjang kuning.",
+        ],
+        "cta": "Cek detail & promo paketnya di keranjang kuning sekarang juga!",
+        "caption": (
+            "Wajib masuk rutin harian buat jaga kelembapan kulit! Cek keranjang kuning "
+            "sebelum kehabisan promo. #skincare #perawatanwajah #beautyfyp #racuntiktok"
+        ),
+        "balasan_komentar": {
+            "harga_promo": "Untuk harga satuan atau bundling promo bisa langsung lihat di keranjang kuning ya kak.",
+            "ukuran_bahan": "Cocok dipakai rutin pagi dan malam, pastikan sesuaikan dengan kebutuhan kulit kakak ya.",
+            "cara_order": "Klik keranjang kuning di pojok kiri bawah untuk melihat varian dan stok terbarunya kak.",
+        },
+    },
+    {
+        "kode": "HOM-04",
+        "kategori": "Home & Living",
+        "nama": "Organizer & Perlengkapan Rumah Minimalis",
+        "kata_kunci_aset": "rumah",
+        "skor_pencarian": 94,
+        "komisi_est": "10% - 18%",
+        "hooks": [
+            "Meja dan sudut rumah berantakan bikin mood turun? Solusi praktis biar ruangan langsung rapi dalam hitungan menit!",
+            "Barang kecil receh yang bikin rumah auto estetik dan efisien—wajib banget punya di rumah!",
+        ],
+        "cta": "Klik keranjang kuning di bawah buat amankan harga promonya!",
+        "caption": (
+            "Bikin rumah lebih rapi dan nyaman tanpa makan banyak tempat. Cek keranjang "
+            "kuning sekarang! #homeorganizer #dekorasirumah #perlengkapanrumah #fyp"
+        ),
+        "balasan_komentar": {
+            "harga_promo": "Harga promo dan ongkir bisa langsung dicek lewat keranjang kuning di video ini ya kak.",
+            "ukuran_bahan": "Desain ringkas dan kokoh untuk pemakaian harian di rumah maupun meja kerja kak.",
+            "cara_order": "Silakan klik keranjang kuning kiri bawah lalu checkout sesuai varian yang diinginkan kak.",
+        },
+    },
+    {
+        "kode": "TCH-05",
+        "kategori": "Gadget & Aksesoris HP",
+        "nama": "Aksesoris Charging & Audio Harian",
+        "kata_kunci_aset": "gadget",
+        "skor_pencarian": 91,
+        "komisi_est": "8% - 14%",
+        "hooks": [
+            "Baterai HP sering nge-drop pas lagi mobilitas tinggi? Cek aksesoris praktis yang paling dicari anak muda & pekerja aktif!",
+            "Upgrade perlengkapan HP harian biar makin praktis, cepat, dan anti ribet ke mana-mana.",
+        ],
+        "cta": "Lihat spesifikasi lengkap & promonya di keranjang kuning!",
+        "caption": (
+            "Aksesoris wajib buat teman aktivitas seharian. Klik keranjang kuning "
+            "sebelum promonya berakhir! #aksesorishp #gadget #racuntiktok #fyp"
+        ),
+        "balasan_komentar": {
+            "harga_promo": "Cek harga flash sale atau voucher aktif langsung di keranjang kuning ya kak.",
+            "ukuran_bahan": "Kompatibel untuk penggunaan harian dan mudah dibawa ke mana saja kak.",
+            "cara_order": "Klik keranjang kuning di kiri bawah video ini untuk cek stok & detailnya ya kak.",
+        },
     },
 ]
 
@@ -61,16 +140,34 @@ def waktu_wib() -> datetime:
     return datetime.now(WIB)
 
 
+def load_catalog() -> list[dict]:
+    if not os.path.exists(CATALOG_FILE):
+        with open(CATALOG_FILE, "w", encoding="utf-8") as f:
+            json.dump(KATALOG_DEFAULT, f, ensure_ascii=False, indent=2)
+        return list(KATALOG_DEFAULT)
+    try:
+        with open(CATALOG_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, list) and len(data) > 0:
+                return data
+    except Exception:
+        pass
+    return list(KATALOG_DEFAULT)
+
+
 def push_live_status() -> None:
     if os.environ.get("GITHUB_ACTIONS") == "true":
         return
     try:
         subprocess.run(["git", "config", "user.name", "Reza Head Commerce"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         subprocess.run(["git", "config", "user.email", "reza@zonaaffiliate.local"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        subprocess.run(["git", "add", STATE_FILE], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        files_to_add = [STATE_FILE]
+        if os.path.exists(CATALOG_FILE):
+            files_to_add.append(CATALOG_FILE)
+        subprocess.run(["git", "add", *files_to_add], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         diff = subprocess.run(["git", "diff", "--staged", "--quiet"], check=False)
         if diff.returncode != 0:
-            subprocess.run(["git", "commit", "-m", "Live update studio affiliate"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            subprocess.run(["git", "commit", "-m", "Live update studio affiliate & katalog"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         subprocess.run(["git", "fetch", "origin", "main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         rb = subprocess.run(["git", "rebase", "-X", "ours", "origin/main"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if rb.returncode != 0:
@@ -88,13 +185,14 @@ def load_state() -> dict:
         "total_drafts": 0,
         "watchlist": [],
         "latest_promo": {},
+        "comment_replies": [],
         "logs": [],
         "crew": {
-            "vina": {"name": "Vina", "role": "Affiliate Trend & Hook Scout", "division": "Riset Produk Laris", "status": "Standby", "bubble": "Siap riset hook konversi"},
+            "vina": {"name": "Vina", "role": "Cross-Category Trend & Product Scout", "division": "Riset Semua Produk TikTok", "status": "Standby", "bubble": "Siap riset produk paling dicari"},
             "bima": {"name": "Bima", "role": "9:16 Vertical Video Editor", "division": "Produksi Konten Vertikal", "status": "Standby", "bubble": "Siap render video 9:16"},
-            "maya": {"name": "Maya", "role": "TikTok Draft & Cart Router", "division": "Distribusi Inbox TikTok", "status": "Standby", "bubble": "Siap kirim ke Draft HP Bos"},
-            "tio": {"name": "Tio", "role": "Caption, Hashtag & CTR Analyst", "division": "Optimasi Keranjang Kuning", "status": "Standby", "bubble": "Menyiapkan tag & CTA"},
-            "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Kualitas & Laporan", "status": "Monitoring", "bubble": "Mengawasi performa konten"},
+            "maya": {"name": "Maya", "role": "TikTok Draft & Product Manager", "division": "Manajemen Produk & Inbox Draft", "status": "Standby", "bubble": "Siap kelola produk & draf TikTok"},
+            "tio": {"name": "Tio", "role": "Caption, Comment & CTR Specialist", "division": "Draf Balas Komen & CTA", "status": "Standby", "bubble": "Menyiapkan balasan komen & CTA"},
+            "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Katalog & Laporan", "status": "Monitoring", "bubble": "Mengawasi katalog & performa"},
         },
     }
     if os.path.exists(STATE_FILE):
@@ -164,14 +262,12 @@ def muat_gambar_aman(sumber_gambar: str | None, w: int, h: int) -> Image.Image:
         try:
             with Image.open(sumber_gambar) as raw:
                 img = raw.convert("RGB")
-                # Pastikan gambar memiliki ukuran valid dan bukan file korup
                 img.verify()
             with Image.open(sumber_gambar) as verified_raw:
                 return verified_raw.convert("RGB").resize((w, h), Image.Resampling.LANCZOS)
         except Exception as e:
             print(f"[Aset Dilewati - Bukan Gambar Valid] {sumber_gambar}: {e}", flush=True)
 
-    # Fallback elegan bernuansa studio emas & gelap jika file aset tidak ada atau rusak
     bg = Image.new("RGB", (w, h), (15, 23, 42))
     draw = ImageDraw.Draw(bg)
     for y in range(0, h, 8):
@@ -210,7 +306,6 @@ def buat_frame_vertikal_9_16(produk: dict, hook_teks: str, frame_out: str) -> No
     frame = muat_gambar_aman(sumber_terpilih, w, h)
     draw = ImageDraw.Draw(frame, "RGBA")
 
-    # Panel hook atas & CTA bawah agar teks kontras dan mudah dibaca di layar HP
     draw.rectangle([(40, 160), (w - 40, 560)], fill=(15, 23, 42, 225), outline=(250, 204, 21, 255), width=6)
     draw.rectangle([(40, 1340), (w - 40, 1660)], fill=(20, 28, 46, 235), outline=(250, 204, 21, 220), width=4)
 
@@ -226,7 +321,8 @@ def buat_frame_vertikal_9_16(produk: dict, hook_teks: str, frame_out: str) -> No
         font_judul = ImageFont.load_default()
         font_isi = ImageFont.load_default()
 
-    draw.text((80, 195), f"PROMO MUSIM HUJAN • {produk['nama'][:28].upper()}", fill=(250, 204, 21, 255), font=font_isi)
+    kategori_label = produk.get("kategori", "TRENDING TIKTOK")[:26].upper()
+    draw.text((80, 195), f"{kategori_label} • {produk['nama'][:22].upper()}", fill=(250, 204, 21, 255), font=font_isi)
 
     kata_kata = hook_teks.split()
     baris_list = []
@@ -248,7 +344,7 @@ def buat_frame_vertikal_9_16(produk: dict, hook_teks: str, frame_out: str) -> No
         y_pos += 64
 
     draw.text((80, 1390), "KLIK KERANJANG KUNING DI BAWAH", fill=(255, 255, 255, 255), font=font_judul)
-    draw.text((80, 1480), f"Komisi Est. {produk['komisi_est']} • Stok Terbatas", fill=(250, 204, 21, 255), font=font_isi)
+    draw.text((80, 1480), f"Komisi Est. {produk['komisi_est']} • Pilihan Populer", fill=(250, 204, 21, 255), font=font_isi)
 
     frame.convert("RGB").save(frame_out, quality=92)
 
@@ -319,9 +415,6 @@ def kirim_draft_ke_tiktok_maya(video_path: str, caption_teks: str) -> str:
 
     try:
         file_size = os.path.getsize(video_path)
-        chunk_size = file_size
-        total_chunks = 1
-
         init_res = requests.post(
             "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/",
             headers={
@@ -335,8 +428,8 @@ def kirim_draft_ke_tiktok_maya(video_path: str, caption_teks: str) -> str:
                 "source_info": {
                     "source": "FILE_UPLOAD",
                     "video_size": file_size,
-                    "chunk_size": chunk_size,
-                    "total_chunk_count": total_chunks,
+                    "chunk_size": file_size,
+                    "total_chunk_count": 1,
                 },
             },
             timeout=30,
@@ -370,30 +463,42 @@ def kirim_draft_ke_tiktok_maya(video_path: str, caption_teks: str) -> str:
 
 def jalankan_shift_affiliate() -> None:
     state = load_state()
+    katalog = load_catalog()
     state["active_work"] = 1
-    set_staf(state, "reza", "Monitoring", "Memimpin shift produksi konten affiliate")
-    tambah_log(state, "Shift TikTok Affiliate dimulai — tim meriset produk & hook.", sync_github=True)
+    set_staf(state, "reza", "Monitoring", "Mengelola katalog lintas kategori & shift tim")
+    tambah_log(state, f"Shift dimulai — Vina meriset {len(katalog)} produk lintas kategori TikTok.", sync_github=True)
 
-    produk = random.choice(KATALOG_PRODUK_AFFILIATE)
-    hook_terpilih = random.choice(produk["hooks"])
+    # Vina memilih produk berbasis skor pencarian/potensi dengan variasi agar semua kategori terangkat
+    bobot = [max(int(item.get("skor_pencarian", 80)), 10) for item in katalog]
+    produk = random.choices(katalog, weights=bobot, k=1)[0]
+    hook_terpilih = random.choice(produk.get("hooks") or [f"Rekomendasi populer: {produk['nama']}!"])
 
-    set_staf(state, "vina", "Working", f"Menganalisis hook: {produk['nama'][:22]}...")
-    tambah_log(state, f"Vina mengunci produk '{produk['nama']}' & mengirim naskah hook ke Bima.", sync_github=True)
+    set_staf(state, "vina", "Working", f"Riset {produk.get('kategori', 'Produk')}: {produk['nama'][:18]}...")
+    tambah_log(state, f"Vina memilih [{produk.get('kategori', 'Umum')}] '{produk['nama']}' & mengirim hook ke Bima.", sync_github=True)
     time.sleep(1)
 
+    teratas = sorted(katalog, key=lambda x: int(x.get("skor_pencarian", 0)), reverse=True)[:4]
     state["watchlist"] = [
         {
-            "title": f"{produk['nama']} — Hook Konversi",
+            "title": f"[{p.get('kategori', 'Umum')}] {p['nama']}",
             "url": "https://webcode-collab.github.io/zona-affiliate/",
-            "engagement_score": random.randint(1800, 6400),
-            "dub_type": f"Komisi {produk['komisi_est']} • 9:16 ID",
+            "engagement_score": int(p.get("skor_pencarian", 85)) * 55,
+            "dub_type": f"Komisi {p.get('komisi_est', '10%')} • 9:16 ID",
         }
+        for p in teratas
     ]
-    set_staf(state, "vina", "Standby", "Naskah hook siap dipakai tim")
+    set_staf(state, "vina", "Standby", "Daftar produk lintas kategori siap")
 
-    set_staf(state, "tio", "Working", "Menyusun caption, CTA & hashtag keranjang kuning")
-    caption_final = f"{produk['caption']} {produk['cta']}"
-    set_staf(state, "tio", "Standby", "Caption & hashtag siap")
+    set_staf(state, "tio", "Working", "Menyusun caption, CTA & draf balasan komentar")
+    caption_final = f"{produk['caption']} {produk.get('cta', 'Cek keranjang kuning!')}"
+    balasan_map = produk.get("balasan_komentar") or {}
+    draf_komentar = [
+        {"topik": "Harga & Promo", "balasan": balasan_map.get("harga_promo", "Cek promo & harga di keranjang kuning ya kak.")},
+        {"topik": "Detail & Varian", "balasan": balasan_map.get("ukuran_bahan", "Detail bahan/varian ada di deskripsi keranjang kuning ya kak.")},
+        {"topik": "Cara Checkout", "balasan": balasan_map.get("cara_order", "Klik keranjang kuning di kiri bawah video lalu checkout ya kak.")},
+    ]
+    state["comment_replies"] = draf_komentar
+    set_staf(state, "tio", "Standby", "Caption & balasan komen siap")
 
     set_staf(state, "bima", "Working", "Merender video vertikal 1080x1920 & suara promo...")
     tambah_log(state, "Bima sedang merakit video vertikal 1080x1920 & suara promo...", sync_github=True)
@@ -401,27 +506,31 @@ def jalankan_shift_affiliate() -> None:
     render_video_bima(produk, hook_terpilih, video_hasil)
     set_staf(state, "bima", "Standby", "Video 9:16 selesai di-render")
 
-    set_staf(state, "maya", "Working", "Mengirim draf video ke Inbox TikTok Sandbox...")
+    set_staf(state, "maya", "Working", "Mengelola produk & mengirim draf ke Inbox TikTok...")
     status_kirim = kirim_draft_ke_tiktok_maya(video_hasil, caption_final)
     state["total_drafts"] = int(state.get("total_drafts", 0)) + 1
     state["latest_promo"] = {
-        "product_name": produk["nama"],
+        "product_name": f"{produk['nama']} ({produk.get('kategori', 'Umum')})",
         "delivery_status": status_kirim,
         "caption": caption_final,
     }
-    set_staf(state, "maya", "Standby", "Draft diteruskan ke HP Bos")
+    set_staf(state, "maya", "Standby", "Produk dikelola & draf dikirim")
 
-    tambah_log(state, f"Maya & Reza selesai: {status_kirim} ({produk['nama']}).", sync_github=False)
+    tambah_log(state, f"Maya & Tio selesai: {status_kirim} ({produk['nama']}).", sync_github=False)
+
+    teks_komen_tg = "\n".join([f"• {item['topik']}: {item['balasan']}" for item in draf_komentar])
     kirim_telegram_bos(
-        f"📦 *ZONA AFFILIATE HQ — DRAFT SIAP CEK*\n"
+        f"📦 *ZONA AFFILIATE HQ — PRODUK & DRAFT SIAP*\n"
+        f"Kategori: {produk.get('kategori', 'Umum')}\n"
         f"Produk: {produk['nama']}\n"
         f"Status: {status_kirim}\n\n"
-        f"Caption & CTA:\n{caption_final}",
+        f"Caption & CTA:\n{caption_final}\n\n"
+        f"💬 *Draf Balas Komentar (Siap Pakai):*\n{teks_komen_tg}",
         video_file=video_hasil,
     )
 
     state["active_work"] = 0
-    set_staf(state, "reza", "Monitoring", "Shift selesai — siap untuk jadwal berikutnya", sync_github=True)
+    set_staf(state, "reza", "Monitoring", "Shift selesai — katalog & balasan komen siap", sync_github=True)
 
 
 if __name__ == "__main__":

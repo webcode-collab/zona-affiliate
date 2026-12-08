@@ -27,9 +27,8 @@ REFRESH_OUT_FILE = "tiktok_refresh_terbaru.txt"
 FLOW_URL = "https://flow.google.com"
 
 GEMINI_MODELS = [
+    "gemini-3.8-flash",
     "gemini-3.5-flash-lite",
-    "gemini-3-flash-preview",
-    "gemini-2.5-pro",
 ]
 
 WINNING_PRODUCTS_ID = [
@@ -325,6 +324,26 @@ def _normalkan_cookies_playwright(raw_text: str) -> list[dict]:
     return cleaned
 
 
+def _cari_kotak_prompt_flow(page):
+    selectors = [
+        "textarea",
+        "[contenteditable='true']",
+        "input[type='text']",
+        "[role='textbox']",
+    ]
+    for sel in selectors:
+        loc = page.locator(sel)
+        total = loc.count()
+        for idx in range(total - 1, -1, -1):
+            el = loc.nth(idx)
+            try:
+                if el.is_visible() and el.is_enabled():
+                    return el
+            except Exception:
+                continue
+    return None
+
+
 def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, str]:
     cookies_env = os.environ.get("GOOGLE_FLOW_COOKIES_JSON", "").strip()
     if not cookies_env:
@@ -370,46 +389,58 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
 
             page.on("response", on_response)
             page.goto(FLOW_URL, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_timeout(5000)
+            page.wait_for_timeout(6000)
 
             if "accounts.google.com" in page.url:
                 browser.close()
                 return False, "Cookies Google Flow expired"
 
-            for label_btn in ["New project", "Create with Flow", "Buat project baru", "Get started"]:
-                btn = page.get_by_role("button", name=label_btn, exact=False).first
-                if btn.count() > 0 and btn.is_visible():
-                    btn.click()
-                    page.wait_for_timeout(3500)
-                    break
-
-            for ratio_text in ["9:16", "Portrait"]:
-                ratio_opt = page.get_by_text(ratio_text, exact=False).first
-                if ratio_opt.count() > 0 and ratio_opt.is_visible():
+            prompt_box = _cari_kotak_prompt_flow(page)
+            if prompt_box is None:
+                for label_btn in ["New project", "Create with Flow", "Buat project baru", "Get started", "Create", "New"]:
                     try:
-                        ratio_opt.click()
-                        page.wait_for_timeout(1000)
-                        break
+                        btn = page.get_by_role("button", name=re.compile(label_btn, re.I)).first
+                        if btn.count() > 0 and btn.is_visible():
+                            btn.click()
+                            page.wait_for_timeout(4000)
+                            prompt_box = _cari_kotak_prompt_flow(page)
+                            if prompt_box is not None:
+                                break
                     except Exception:
-                        pass
+                        continue
 
-            prompt_box = page.locator("textarea, [contenteditable='true'], input[type='text']").first
-            if prompt_box.count() == 0:
+            if prompt_box is None:
                 judul_hal = page.title()
                 browser.close()
                 return False, f"Input prompt Flow tidak muncul ({judul_hal[:25]})"
 
+            for ratio_text in ["9:16", "Portrait"]:
+                try:
+                    ratio_opt = page.get_by_text(ratio_text, exact=False).first
+                    if ratio_opt.count() > 0 and ratio_opt.is_visible():
+                        ratio_opt.click()
+                        page.wait_for_timeout(1000)
+                        break
+                except Exception:
+                    pass
+
             prompt_box.click()
-            prompt_box.fill(prompt_flow)
+            try:
+                prompt_box.fill(prompt_flow)
+            except Exception:
+                page.keyboard.type(prompt_flow, delay=15)
             page.wait_for_timeout(1000)
 
             submitted = False
-            for gen_label in ["Generate", "Create", "Buat", "Send"]:
-                gen_btn = page.get_by_role("button", name=gen_label, exact=False).last
-                if gen_btn.count() > 0 and gen_btn.is_visible() and gen_btn.is_enabled():
-                    gen_btn.click()
-                    submitted = True
-                    break
+            for gen_label in ["Generate", "Create", "Buat", "Send", "Submit"]:
+                try:
+                    gen_btn = page.get_by_role("button", name=re.compile(gen_label, re.I)).last
+                    if gen_btn.count() > 0 and gen_btn.is_visible() and gen_btn.is_enabled():
+                        gen_btn.click()
+                        submitted = True
+                        break
+                except Exception:
+                    continue
             if not submitted:
                 prompt_box.press("Enter")
 
@@ -435,7 +466,7 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
                         browser.close()
                         return True, "Google Flow AI"
 
-            dl_btn = page.get_by_role("button", name="Download", exact=False).last
+            dl_btn = page.get_by_role("button", name=re.compile("Download", re.I)).last
             if dl_btn.count() > 0 and dl_btn.is_visible():
                 with page.expect_download(timeout=45000) as download_info:
                     dl_btn.click()
@@ -663,10 +694,6 @@ def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
 
 
 def render_video_bima_720p_30fps(produk: dict, hook_teks: str, video_out: str) -> tuple[str, str]:
-    """
-    Merender video promosi TikTok berdurasi ~12 detik (720x1280 @ 30fps) dengan potongan cepat
-    (8 cut x 1.5 detik) dan hanya 1x panggilan Google Flow per shift agar hemat token.
-    """
     os.makedirs(TEMP_DIR, exist_ok=True)
     audio_path = os.path.join(TEMP_DIR, f"voice_{produk['kode']}.mp3")
     raw_flow_path = os.path.join(TEMP_DIR, f"flow_{produk['kode']}.mp4")
@@ -823,7 +850,10 @@ def kirim_draft_ke_tiktok_maya(video_path: str, caption_teks: str) -> str:
         publish_id = data_obj.get("publish_id", "")
 
         if not upload_url:
+            err_code = (init_res.get("error") or {}).get("code") or ""
             err_msg = (init_res.get("error") or {}).get("message") or str(init_res)
+            if "spam_risk_too_many_pending_share" in err_msg or "spam_risk_too_many_pending_share" in err_code:
+                return "Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi)"
             return f"Gagal init draft TikTok: {err_msg}"
 
         with open(video_path, "rb") as vf:

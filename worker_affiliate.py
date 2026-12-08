@@ -26,6 +26,12 @@ TEMP_DIR = "temp_affiliate"
 REFRESH_OUT_FILE = "tiktok_refresh_terbaru.txt"
 FLOW_URL = "https://flow.google.com"
 
+GEMINI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3-flash-preview",
+    "gemini-2.5-pro",
+]
+
 KATALOG_CADANGAN_LUAS = [
     {
         "kode": "SKN-101",
@@ -79,7 +85,7 @@ KATALOG_CADANGAN_LUAS = [
         "kode": "OTM-107",
         "kategori": "Otomotif & Harian",
         "nama": "Vacuum Cleaner Mobil & Sofa Portable Cordless",
-        "query_visual": "cordless handheld mini car vacuum cleaner",
+        "query_visual": "handheld cordless mini car vacuum cleaner",
         "prompt_flow": "Vertical 9:16 product demonstration film, sleek cordless handheld mini vacuum cleaner effortlessly cleaning crumbs from a modern car seat interior, crisp daylight, smooth tracking shot, no text",
         "komisi_est": "12% - 17%",
     },
@@ -124,6 +130,11 @@ def get_gemini_client() -> genai.Client | None:
         return None
 
 
+async def buat_suara_promo_id(teks_naskah: str, audio_out: str) -> None:
+    communicate = edge_tts.Communicate(teks_naskah, "id-ID-GadisNeural", rate="+6%")
+    await communicate.save(audio_out)
+
+
 def ambil_topik_google_trends_id() -> list[str]:
     try:
         url = "https://trends.google.com/trending/rss?geo=ID"
@@ -142,41 +153,43 @@ def riset_produk_dinamis_vina(state: dict) -> dict:
     client = get_gemini_client()
 
     if client:
-        try:
-            hindari_str = ", ".join(state.get("used_products", [])[-12:]) or "belum ada"
-            tren_str = ", ".join(tren_id[:6]) or "fashion, skincare, gadget, perlengkapan rumah"
-            prompt_riset = (
-                "Kamu adalah Vina, Product Trend Scout TikTok Affiliate & ShopTokopedia Indonesia.\n"
-                f"Tren pencarian Indonesia hari ini: {tren_str}.\n"
-                f"JANGAN pilih produk yang mirip atau sama dengan daftar berikut: [{hindari_str}].\n"
-                "Pilih 1 produk fisik terlaris dan unik di TikTok Shop Indonesia sekarang.\n"
-                "Balas HANYA JSON valid tanpa markdown:\n"
-                '{"kode":"AI-01","kategori":"...","nama":"Nama Produk Spesifik Bahasa Indonesia",'
-                '"query_visual":"3-5 english keywords for product photography",'
-                '"prompt_flow":"Vertical 9:16 commercial product film in English, realistic product showcase, smooth cinematic camera motion, natural lighting, no text",'
-                '"komisi_est":"12% - 18%",'
-                '"hook":"1 kalimat pembuka Bahasa Indonesia yang bikin penasaran (12-16 kata)",'
-                '"cta":"Klik keranjang kuning di pojok kiri bawah sebelum stok promonya habis!",'
-                '"caption":"Caption TikTok singkat & menarik + 4 hashtag relevan",'
-                '"balasan_komentar":{"harga_promo":"...","ukuran_bahan":"...","cara_order":"..."}}'
-            )
-            resp = client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt_riset,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.95,
-                ),
-            )
-            if resp and resp.text:
-                produk_ai = json.loads(resp.text.strip())
-                nama_ai = str(produk_ai.get("nama", "")).strip()
-                if nama_ai and nama_ai.lower() not in riwayat_produk:
-                    produk_ai["kode"] = f"TRD-{random.randint(100, 999)}"
-                    produk_ai["sumber_riset"] = "Gemini AI + Google Trends ID"
-                    return produk_ai
-        except Exception as e:
-            print(f"[Info Vina Gemini] {e}", flush=True)
+        hindari_str = ", ".join(state.get("used_products", [])[-12:]) or "belum ada"
+        tren_str = ", ".join(tren_id[:6]) or "fashion, skincare, gadget, perlengkapan rumah"
+        prompt_riset = (
+            "Kamu adalah Vina, Product Trend Scout TikTok Affiliate & ShopTokopedia Indonesia.\n"
+            f"Tren pencarian Indonesia hari ini: {tren_str}.\n"
+            f"JANGAN pilih produk yang mirip atau sama dengan daftar berikut: [{hindari_str}].\n"
+            "Pilih 1 produk fisik terlaris dan unik di TikTok Shop Indonesia sekarang.\n"
+            "Balas HANYA JSON valid tanpa markdown:\n"
+            '{"kode":"AI-01","kategori":"...","nama":"Nama Produk Spesifik Bahasa Indonesia",'
+            '"query_visual":"3-5 english keywords for product photography",'
+            '"prompt_flow":"Vertical 9:16 commercial product film in English, realistic product showcase, smooth cinematic camera motion, natural lighting, no text",'
+            '"komisi_est":"12% - 18%",'
+            '"hook":"1 kalimat pembuka Bahasa Indonesia yang bikin penasaran (12-16 kata)",'
+            '"cta":"Klik keranjang kuning di pojok kiri bawah sebelum stok promonya habis!",'
+            '"caption":"Caption TikTok singkat & menarik + 4 hashtag relevan",'
+            '"balasan_komentar":{"harga_promo":"...","ukuran_bahan":"...","cara_order":"..."}}'
+        )
+
+        for model_name in GEMINI_MODELS:
+            try:
+                resp = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt_riset,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.95,
+                    ),
+                )
+                if resp and resp.text:
+                    produk_ai = json.loads(resp.text.strip())
+                    nama_ai = str(produk_ai.get("nama", "")).strip()
+                    if nama_ai and nama_ai.lower() not in riwayat_produk:
+                        produk_ai["kode"] = f"TRD-{random.randint(100, 999)}"
+                        produk_ai["sumber_riset"] = f"Gemini ({model_name}) + Google Trends ID"
+                        return produk_ai
+            except Exception as e:
+                print(f"[Info Vina {model_name}] {e}", flush=True)
 
     kandidat_baru = [p for p in KATALOG_CADANGAN_LUAS if p["nama"].lower() not in riwayat_produk]
     if not kandidat_baru:
@@ -394,14 +407,9 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
 
 
 def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
-    """
-    Mengunduh 3 foto produk HD nyata dari pencarian gambar web (tanpa API key)
-    agar video selalu menampilkan wujud produk sungguhan, bukan latar polos.
-    """
     os.makedirs(TEMP_DIR, exist_ok=True)
     hasil_paths: list[str] = []
 
-    # 1. Cek foto lokal di aset_produk/ terlebih dahulu
     os.makedirs(ASET_DIR, exist_ok=True)
     kata_kunci = produk.get("nama", "").lower().split()[0]
     for ext in ("*.jpg", "*.jpeg", "*.png", "*.webp"):
@@ -412,7 +420,6 @@ def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
     if len(hasil_paths) >= jumlah:
         return hasil_paths[:jumlah]
 
-    # 2. Cari foto produk HD dari Bing Images HTML (tanpa API key)
     query = produk.get("query_visual") or produk.get("nama", "product")
     try:
         q_enc = urllib.parse.quote_plus(query)
@@ -423,7 +430,6 @@ def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
         }
         resp = requests.get(url, headers=headers, timeout=20)
         if resp.status_code == 200:
-            # Ekstrak URL gambar asli (murl) dari atribut JSON di halaman Bing Images
             urls_ditemukan = re.findall(r'murl&quot;:&quot;(https?://[^&]+?\.(?:jpg|jpeg|png|webp))', resp.text, re.IGNORECASE)
             if not urls_ditemukan:
                 urls_ditemukan = re.findall(r'"murl":"(https?://[^"]+?\.(?:jpg|jpeg|png|webp))"', resp.text, re.IGNORECASE)
@@ -518,11 +524,6 @@ def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
 
 
 def render_video_bima_60fps(produk: dict, hook_teks: str, video_out: str) -> tuple[str, str]:
-    """
-    Merender video vertikal 1080x1920 @ 60fps:
-    1. Google Flow AI (flow.google.com)
-    2. Multi-Scene Cinematic Showcase 60FPS menggunakan 3 Foto Produk Nyata dari Web
-    """
     os.makedirs(TEMP_DIR, exist_ok=True)
     audio_path = os.path.join(TEMP_DIR, f"voice_{produk['kode']}.mp3")
     raw_clip_path = os.path.join(TEMP_DIR, f"flow_{produk['kode']}.mp4")
@@ -532,7 +533,6 @@ def render_video_bima_60fps(produk: dict, hook_teks: str, video_out: str) -> tup
     asyncio.run(buat_suara_promo_id(naskah_suara, audio_path))
     buat_banner_overlay_transparan(produk, hook_teks, overlay_path)
 
-    # Jalur 1: Google Flow AI
     ada_flow, info_flow = generate_video_google_flow(produk, raw_clip_path)
     if ada_flow and os.path.exists(raw_clip_path):
         filter_complex = (
@@ -559,7 +559,6 @@ def render_video_bima_60fps(produk: dict, hook_teks: str, video_out: str) -> tup
         bersihkan_temp_lama(simpan_file=video_out)
         return video_out, info_flow
 
-    # Jalur 2: Multi-Scene Cinematic Motion 60FPS dari Foto Produk Nyata
     foto_produk_list = unduh_foto_produk_nyata(produk, jumlah=3)
     if not foto_produk_list:
         fallback_img = os.path.join(TEMP_DIR, "fallback_studio.jpg")
@@ -567,7 +566,6 @@ def render_video_bima_60fps(produk: dict, hook_teks: str, video_out: str) -> tup
         bg.save(fallback_img, quality=95)
         foto_produk_list = [fallback_img]
 
-    # Pastikan ada 3 scene dengan gerakan kamera berbeda (Zoom In, Pan Kanan, Zoom Out)
     while len(foto_produk_list) < 3:
         foto_produk_list.append(foto_produk_list[0])
 
@@ -590,7 +588,6 @@ def render_video_bima_60fps(produk: dict, hook_teks: str, video_out: str) -> tup
         subprocess.run(cmd_sc, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         scene_clips.append(sc_out)
 
-    # Gabungkan 3 scene dengan crossfade halus (xfade 0.5 detik) + overlay + audio
     filter_gabung = (
         "[0:v][1:v]xfade=transition=fade:duration=0.5:offset=3.5[v01];"
         "[v01][2:v]xfade=transition=fade:duration=0.5:offset=7.0[vbg];"
@@ -790,12 +787,10 @@ def jalankan_shift_affiliate() -> None:
     set_staf(state, "vina", "Working", "Riset produk baru lintas kategori...")
     produk = riset_produk_dinamis_vina(state)
 
-    # Catat ke riwayat anti-duplikat
     used = state.get("used_products", [])
     used.append(produk["nama"])
     state["used_products"] = used[-20:]
 
-    # Simpan juga ke katalog_produk.json untuk dashboard
     katalog_hist = []
     if os.path.exists(CATALOG_FILE):
         try:

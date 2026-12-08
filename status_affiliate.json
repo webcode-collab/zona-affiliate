@@ -1,24 +1,57 @@
 {
   "office_open": true,
-  "last_updated": "2026-11-29 11:53:23 WIB",
-  "active_work": 1,
-  "total_drafts": 0,
+  "last_updated": "2026-12-08 09:24:38 WIB",
+  "active_work": 0,
+  "total_drafts": 1,
   "watchlist": [
     {
-      "title": "Jas Hujan Gamis Syari Anti Rembes (Est. Komisi 12% - 15%)",
-      "url": "https://seller-id.tokopedia.com/",
-      "engagement_score": 37415,
-      "dub_type": "Kode JHG-01 • Siap Keranjang Kuning"
+      "title": "[Home & Living] Lampu LED Sensor Gerak & Meja Estetik",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5225,
+      "dub_type": "Komisi 12% - 18% • 9:16 ID"
     },
     {
-      "title": "Cover Sepatu Hujan PVC Anti Slip (Est. Komisi 10% - 15%)",
-      "url": "https://seller-id.tokopedia.com/",
-      "engagement_score": 29828,
-      "dub_type": "Kode CSP-02 • Siap Keranjang Kuning"
+      "title": "[Beauty & Skincare] Serum & Skincare Barrier Hydrating",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5170,
+      "dub_type": "Komisi 15% - 20% • 9:16 ID"
+    },
+    {
+      "title": "[Fashion & Perlengkapan Hujan] Jas Hujan Gamis Syari Anti Rembes",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5115,
+      "dub_type": "Komisi 12% - 15% • 9:16 ID"
+    },
+    {
+      "title": "[Home & Living] Organizer & Perlengkapan Rumah Minimalis",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5115,
+      "dub_type": "Komisi 10% - 18% • 9:16 ID"
     }
   ],
-  "latest_promo": {},
+  "latest_promo": {
+    "product_name": "Cover Sepatu Hujan PVC Anti Slip (Aksesoris & Perlengkapan Hujan)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716752864428935175)",
+    "caption": "Selamatkan sepatumu dari becek dan hujan deras! Cover sepatu PVC tebal anti slip, tinggal slup langsung aman. Klik keranjang kuning! #coversepatu #perlengkapanhujan #racuntiktok #tiktokaffiliate Cocok buat stok harian di rumah. Ambil promo gratis ongkirnya di keranjang kuning kiri bawah sekarang!"
+  },
+  "comment_replies": [
+    {
+      "topik": "Harga & Promo",
+      "balasan": "Detail harga & voucher aktif ada di keranjang kuning kiri bawah ya kak, silakan dicek."
+    },
+    {
+      "topik": "Detail & Varian",
+      "balasan": "Material PVC lentur dengan sol anti slip supaya tidak licin saat melangkah kak."
+    },
+    {
+      "topik": "Cara Checkout",
+      "balasan": "Tinggal klik keranjang kuning di bawah dan sesuaikan ukuran sepatu kakak ya."
+    }
+  ],
   "logs": [
+    "[09:24:34 WIB] Maya & Tio selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716752864428935175) (Cover Sepatu Hujan PVC Anti Slip).",
+    "[09:24:20 WIB] Vina memilih [Aksesoris & Perlengkapan Hujan] 'Cover Sepatu Hujan PVC Anti Slip' (skor 92).",
+    "[09:24:20 WIB] Shift otomatis dimulai — Vina melakukan riset & pembaruan katalog.",
     "[11:53:23 WIB] Raka sedang merakit video vertikal 1080x1920 & suara promo...",
     "[11:53:22 WIB] Nara mengunci produk 'Jas Hujan Gamis Syari Anti Rembes' & mengirim naskah hook ke Raka.",
     "[11:53:21 WIB] Shift TikTok Affiliate dimulai — tim meriset produk & hook."

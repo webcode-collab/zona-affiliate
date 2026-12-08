@@ -2,6 +2,7 @@ name: Shift Kantor TikTok Affiliate
 
 on:
   schedule:
+    # Jalan otomatis 4x sehari (08:00, 12:00, 17:00, 20:00 WIB)
     - cron: '0 1,5,10,13 * * *'
   workflow_dispatch:
 
@@ -11,23 +12,55 @@ permissions:
 jobs:
   produksi-affiliate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
-      - name: Install FFmpeg & Pustaka Python
+      - name: Install FFmpeg, Font & Pustaka Python
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Jalankan Shift Tim Affiliate
+      - name: Jalankan Shift Otomatis Tim Affiliate
         env:
-          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          AUTO_LOOP: "false"
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python worker_affiliate.py
+
+      - name: Update TikTok Refresh Token Otomatis (Jika Berubah)
+        if: ${{ hashFiles('tiktok_refresh_terbaru.txt') != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -n "$GH_TOKEN" ] && [ -s tiktok_refresh_terbaru.txt ]; then
+            NEW_TOKEN=$(tr -d '\r\n' < tiktok_refresh_terbaru.txt)
+            gh secret set TIKTOK_REFRESH_TOKEN --body "$NEW_TOKEN"
+            rm -f tiktok_refresh_terbaru.txt
+          fi
+
+      - name: Simpan Status & Katalog Terbaru ke Repo
+        run: |
+          git config user.name "Reza Head Commerce"
+          git config user.email "reza@zonaaffiliate.local"
+          git add status_affiliate.json katalog_produk.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update shift affiliate & katalog [skip ci]"
+            git pull --rebase -X ours origin main || true
+            git push origin main
+          fi

@@ -2,7 +2,7 @@ name: Shift Kantor TikTok Affiliate
 
 on:
   schedule:
-    # Jalan otomatis 4x sehari (08:00, 12:00, 17:00, 20:00 WIB)
+    # Berjalan otomatis 4x sehari (08:00, 12:00, 17:00, 20:00 WIB)
     - cron: '0 1,5,10,13 * * *'
   workflow_dispatch:
 
@@ -12,7 +12,7 @@ permissions:
 jobs:
   produksi-affiliate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
       - name: Checkout Repository
@@ -30,11 +30,18 @@ jobs:
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
           pip install --upgrade pip
-          pip install -r requirements.txt
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          else
+            pip install google-genai edge-tts Pillow requests playwright
+          fi
+          playwright install chromium
+          playwright install-deps chromium
 
-      - name: Jalankan Shift Otomatis Tim Affiliate
+      - name: Jalankan Shift Otomatis Tim Affiliate (Google Flow 60FPS)
         env:
-          AUTO_LOOP: "false"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_FLOW_COOKIES_JSON: ${{ secrets.GOOGLE_FLOW_COOKIES_JSON }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
@@ -60,7 +67,8 @@ jobs:
           git config user.email "reza@zonaaffiliate.local"
           git add status_affiliate.json katalog_produk.json
           if ! git diff --staged --quiet; then
-            git commit -m "Auto-update shift affiliate & katalog [skip ci]"
-            git pull --rebase -X ours origin main || true
+            git commit -m "Auto-update shift affiliate Google Flow & katalog [skip ci]"
+            git fetch origin main
+            git rebase -X ours origin/main || git rebase --abort
             git push origin main
           fi

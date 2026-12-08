@@ -32,86 +32,106 @@ GEMINI_MODELS = [
     "gemini-2.5-pro",
 ]
 
-KATALOG_CADANGAN_LUAS = [
+WINNING_PRODUCTS_ID = [
     {
-        "kode": "SKN-101",
-        "kategori": "Beauty & Skincare",
-        "nama": "Tinted Sunscreen SPF 50 PA++++ Matte",
-        "query_visual": "tinted sunscreen bottle skincare product",
-        "prompt_flow": "Vertical 9:16 commercial beauty film, sleek matte bottle of tinted sunscreen on travertine stone with warm golden sunlight and soft shadows, smooth macro camera glide, no text",
+        "kode": "BEST-01",
+        "kategori": "Fashion Muslimah & Hujan",
+        "nama": "Jas Hujan Gamis Syari Tebal Anti Rembes",
+        "query_visual": "long raincoat muslimah waterproof fashion",
+        "query_video": "raincoat waterproof rain umbrella street",
+        "prompt_flow": "Vertical 9:16 commercial product film, Muslimah woman wearing an elegant thick waterproof syari raincoat gamis walking on a wet city sidewalk in rain, water droplets beading off fabric, soft daylight, smooth gimbal tracking, no text",
+        "komisi_est": "12% - 15%",
+        "alasan_laku": "Pencarian tertinggi saat musim hujan, ukuran lebar menutup gamis sampai bawah.",
+    },
+    {
+        "kode": "BEST-02",
+        "kategori": "Perlengkapan Hujan Harian",
+        "nama": "Cover Sepatu Hujan PVC Tinggi Anti Slip",
+        "query_visual": "waterproof silicone pvc rain shoe cover",
+        "query_video": "rain puddle shoes walking wet street",
+        "prompt_flow": "Vertical 9:16 close-up commercial video, clean sneakers covered with thick waterproof PVC rain shoe covers with anti-slip soles stepping across a wet puddle, crisp water splash, daylight, smooth tracking shot, no text",
+        "komisi_est": "10% - 15%",
+        "alasan_laku": "Barang impulsif murah untuk pemotor & pekerja kantoran agar sepatu tidak basah.",
+    },
+    {
+        "kode": "BEST-03",
+        "kategori": "Skincare & Perawatan Wajah",
+        "nama": "Moisturizer Gel Ceramide Skin Barrier 5X",
+        "query_visual": "ceramide gel moisturizer jar skincare",
+        "query_video": "skincare cream texture water droplets",
+        "prompt_flow": "Vertical 9:16 beauty commercial film, frosted glass jar of hydrating ceramide gel moisturizer on clean stone surface with water droplets and warm morning sunlight, silky texture macro shot, ultra smooth glide, no text",
+        "komisi_est": "15% - 22%",
+        "alasan_laku": "Kategori nomor 1 di TikTok Shop dengan repeat order tinggi setiap bulan.",
+    },
+    {
+        "kode": "BEST-04",
+        "kategori": "Skincare & Sunscreen",
+        "nama": "Sunscreen Gel SPF 50 PA++++ No Whitecast",
+        "query_visual": "lightweight sunscreen tube skincare aesthetic",
+        "query_video": "sunlight skincare morning routine",
+        "prompt_flow": "Vertical 9:16 skincare commercial shot, sleek sunscreen tube beside fresh aloe and water ripples on a bright minimalist vanity table, soft sunlight reflection, smooth macro camera orbit, no text",
         "komisi_est": "15% - 20%",
+        "alasan_laku": "Produk wajib harian dengan konversi keranjang kuning tertinggi di kelas perawatan kulit.",
     },
     {
-        "kode": "TCH-102",
-        "kategori": "Gadget & Aksesoris",
-        "nama": "Mini Powerbank Magnetic Wireless 10000mAh",
-        "query_visual": "magnetic wireless powerbank iphone",
-        "prompt_flow": "Vertical 9:16 modern tech commercial, ultra-slim magnetic wireless powerbank snapping onto the back of a smartphone on a clean minimalist desk, studio rim lighting, smooth camera orbit, no text",
-        "komisi_est": "10% - 15%",
-    },
-    {
-        "kode": "HOM-103",
-        "kategori": "Home & Living",
-        "nama": "Blender Portable USB Juicer 6 Mata Pisau",
-        "query_visual": "portable mini blender smoothie cup",
-        "prompt_flow": "Vertical 9:16 lifestyle commercial video, sleek portable USB smoothie blender blending fresh strawberries and ice on a bright modern kitchen counter, crisp splash motion, smooth camera push-in, no text",
+        "kode": "BEST-05",
+        "kategori": "Kebutuhan Rumah & Dapur",
+        "nama": "Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
+        "query_visual": "reusable kitchen cleaning roll wipes",
+        "query_video": "cleaning kitchen counter wipe",
+        "prompt_flow": "Vertical 9:16 home demonstration film, hands tearing a sheet from a kitchen cleaning roll and wiping grease effortlessly off a modern stainless stove, bright clean kitchen, smooth tracking shot, no text",
         "komisi_est": "12% - 18%",
+        "alasan_laku": "Harga receh, ibu rumah tangga sering beli bundling 3-5 roll sekaligus.",
     },
     {
-        "kode": "FSH-104",
-        "kategori": "Fashion & Tas",
-        "nama": "Tas Selempang Sling Bag Anti Air Minimalis",
-        "query_visual": "waterproof crossbody sling bag minimalist",
-        "prompt_flow": "Vertical 9:16 fashion commercial shot, stylish minimalist waterproof crossbody sling bag worn over casual streetwear in a modern urban cafe setting, soft natural daylight, smooth gimbal tracking, no text",
-        "komisi_est": "12% - 16%",
+        "kode": "BEST-06",
+        "kategori": "Home & Kamar Mandi",
+        "nama": "Rak Sudut Kamar Mandi Aluminium Tanpa Bor",
+        "query_visual": "corner bathroom shower shelf organizer wall",
+        "query_video": "bathroom shelf bottles water",
+        "prompt_flow": "Vertical 9:16 interior organization film, sleek matte black corner bathroom shelf neatly holding shampoo and body wash bottles on modern ceramic tiles, clean soft lighting, smooth pan shot, no text",
+        "komisi_est": "12% - 18%",
+        "alasan_laku": "Solusi langsung untuk kamar mandi berantakan tanpa perlu melubangi keramik.",
     },
     {
-        "kode": "KCH-105",
-        "kategori": "Dapur & Rumah Tangga",
-        "nama": "Air Fryer Kaca Transparan Digital 4L",
-        "query_visual": "glass air fryer digital kitchen appliance",
-        "prompt_flow": "Vertical 9:16 kitchen appliance commercial, modern transparent glass basket air fryer cooking crispy golden food with warm interior glow on a clean marble countertop, smooth cinematic pan, no text",
+        "kode": "BEST-07",
+        "kategori": "Gadget & Aksesoris HP",
+        "nama": "Kabel Data Fast Charging 3-in-1 Braided Nylon",
+        "query_visual": "braided fast charging usb cable smartphone",
+        "query_video": "charging smartphone cable desk",
+        "prompt_flow": "Vertical 9:16 tech commercial shot, heavy-duty braided nylon 3-in-1 fast charging cable plugged into a modern smartphone on a clean desk setup, subtle LED indicator, studio rim light, smooth orbit, no text",
         "komisi_est": "10% - 15%",
+        "alasan_laku": "Kebutuhan universal semua pengguna HP dengan tingkat checkout impulsif tinggi.",
     },
     {
-        "kode": "HLT-106",
+        "kode": "BEST-08",
         "kategori": "Kesehatan & Minuman",
-        "nama": "Tumbler Stainless Tahan Dingin 24 Jam",
-        "query_visual": "insulated stainless steel tumbler bottle",
-        "prompt_flow": "Vertical 9:16 lifestyle commercial, matte pastel insulated stainless steel tumbler with condensation droplets on an outdoor wooden table in morning sun, smooth slow-motion camera glide, no text",
+        "nama": "Tumbler Stainless Vacuum 900ml dengan Sedotan",
+        "query_visual": "insulated stainless tumbler cup with straw",
+        "query_video": "pouring iced drink tumbler",
+        "prompt_flow": "Vertical 9:16 lifestyle commercial film, pastel matte 900ml insulated tumbler with handle and straw filled with iced drink and condensation drops on a cafe table, warm sunlight, smooth camera push-in, no text",
         "komisi_est": "12% - 18%",
+        "alasan_laku": "Tren bawa tumbler harian untuk kerja, kuliah, dan olahraga.",
     },
     {
-        "kode": "OTM-107",
-        "kategori": "Otomotif & Harian",
-        "nama": "Vacuum Cleaner Mobil & Sofa Portable Cordless",
-        "query_visual": "handheld cordless mini car vacuum cleaner",
-        "prompt_flow": "Vertical 9:16 product demonstration film, sleek cordless handheld mini vacuum cleaner effortlessly cleaning crumbs from a modern car seat interior, crisp daylight, smooth tracking shot, no text",
-        "komisi_est": "12% - 17%",
+        "kode": "BEST-09",
+        "kategori": "Pakaian & Innerwear",
+        "nama": "Kaos Kaki Jempol Muslimah Anti Licin Premium",
+        "query_visual": "modest cotton socks pastel fashion",
+        "query_video": "folded clothes fabric aesthetic",
+        "prompt_flow": "Vertical 9:16 fashion detail shot, neatly folded soft pastel cotton socks displayed on a warm wooden surface with soft natural window light, clean aesthetic framing, smooth slow pan, no text",
+        "komisi_est": "12% - 16%",
+        "alasan_laku": "Harga terjangkau, pembeli hampir selalu checkout paket 3-6 pasang.",
     },
     {
-        "kode": "LMP-108",
-        "kategori": "Home & Decor",
-        "nama": "Diffuser Aromaterapi Humidifier Efek Api",
-        "query_visual": "flame aroma diffuser humidifier",
-        "prompt_flow": "Vertical 9:16 cozy interior commercial, realistic warm flame-effect aromatherapy diffuser emitting gentle mist on a wooden bedside table at dusk, warm ambient lighting, smooth camera push, no text",
-        "komisi_est": "14% - 20%",
-    },
-    {
-        "kode": "AUD-109",
-        "kategori": "Audio & Gadget",
-        "nama": "TWS Earbuds Wireless Bass ENC Noise Cancelling",
-        "query_visual": "wireless earbuds charging case minimalist",
-        "prompt_flow": "Vertical 9:16 sleek tech commercial, modern wireless earbuds inside an open matte charging case with subtle LED indicator on a dark slate desk, soft studio rim light, smooth macro orbit, no text",
-        "komisi_est": "10% - 15%",
-    },
-    {
-        "kode": "ORG-110",
-        "kategori": "Home & Organizer",
-        "nama": "Rak Kosmetik & Skincare Putar 360 Derajat",
-        "query_visual": "360 rotating makeup skincare organizer",
-        "prompt_flow": "Vertical 9:16 aesthetic vanity video, clear acrylic 360 rotating skincare organizer neatly holding serum and moisturizer bottles in a bright modern bedroom, soft morning sunbeams, smooth pan, no text",
+        "kode": "BEST-10",
+        "kategori": "Laundry & Kebersihan",
+        "nama": "Parfum Laundry & Pelicin Pakaian Tahan Lama",
+        "query_visual": "fresh folded laundry towels home aesthetic",
+        "query_video": "folded towels laundry breeze",
+        "prompt_flow": "Vertical 9:16 home lifestyle video, stack of crisp freshly folded white and pastel towels on a bright bedroom bench with gentle morning breeze and sunlight, clean aesthetic, smooth camera glide, no text",
         "komisi_est": "12% - 18%",
+        "alasan_laku": "Produk habis pakai (consumable) dengan repeat order tinggi tiap minggu.",
     },
 ]
 
@@ -135,39 +155,68 @@ async def buat_suara_promo_id(teks_naskah: str, audio_out: str) -> None:
     await communicate.save(audio_out)
 
 
-def ambil_topik_google_trends_id() -> list[str]:
+def ambil_sinyal_pasar_indonesia() -> list[str]:
+    """
+    Mengambil sinyal kata kunci produk yang sedang banyak dicari pembeli Indonesia
+    dari Google Autocomplete Indonesia + Google Trends ID.
+    """
+    sinyal: list[str] = []
+    seed_queries = [
+        "rekomendasi tiktok shop ",
+        "racun shopee ",
+        "skincare viral ",
+        "perlengkapan rumah viral ",
+    ]
+    headers = {"User-Agent": "Mozilla/5.0"}
+
+    for seed in seed_queries:
+        try:
+            q = urllib.parse.quote_plus(seed)
+            url = f"https://suggestqueries.google.com/complete/search?client=firefox&hl=id&gl=id&q={q}"
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                if isinstance(data, list) and len(data) > 1:
+                    sinyal.extend([str(item) for item in data[1][:4]])
+        except Exception:
+            continue
+
     try:
-        url = "https://trends.google.com/trending/rss?geo=ID"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            xml_data = resp.read()
-        root = ET.fromstring(xml_data)
-        return [item.text.strip() for item in root.findall(".//item/title") if item.text][:10]
+        req_tr = urllib.request.Request("https://trends.google.com/trending/rss?geo=ID", headers=headers)
+        with urllib.request.urlopen(req_tr, timeout=10) as resp:
+            root = ET.fromstring(resp.read())
+            sinyal.extend([item.text.strip() for item in root.findall(".//item/title") if item.text][:6])
     except Exception:
-        return []
+        pass
+
+    return sinyal[:15]
 
 
 def riset_produk_dinamis_vina(state: dict) -> dict:
     riwayat_produk: list[str] = [p.lower() for p in state.get("used_products", [])]
-    tren_id = ambil_topik_google_trends_id()
+    sinyal_pasar = ambil_sinyal_pasar_indonesia()
     client = get_gemini_client()
 
     if client:
         hindari_str = ", ".join(state.get("used_products", [])[-12:]) or "belum ada"
-        tren_str = ", ".join(tren_id[:6]) or "fashion, skincare, gadget, perlengkapan rumah"
+        sinyal_str = ", ".join(sinyal_pasar[:10]) or "skincare barrier, jas hujan gamis, tisu dapur, tumbler, rak kamar mandi"
         prompt_riset = (
-            "Kamu adalah Vina, Product Trend Scout TikTok Affiliate & ShopTokopedia Indonesia.\n"
-            f"Tren pencarian Indonesia hari ini: {tren_str}.\n"
-            f"JANGAN pilih produk yang mirip atau sama dengan daftar berikut: [{hindari_str}].\n"
-            "Pilih 1 produk fisik terlaris dan unik di TikTok Shop Indonesia sekarang.\n"
+            "Kamu adalah Vina, Senior E-Commerce & TikTok Shop Market Researcher di Indonesia.\n"
+            f"Data pencarian pembeli Indonesia saat ini: [{sinyal_str}].\n"
+            f"Daftar produk yang SUDAH tayang (JANGAN dipilih lagi): [{hindari_str}].\n"
+            "Tugasmu: Pilih 1 produk fisik yang BENAR-BENAR LAKU KERAS, banyak dicari, dan tinggi tingkat checkout-nya "
+            "di TikTok Shop by Tokopedia Indonesia (harga Rp25.000 - Rp150.000, solusi masalah harian / kebutuhan rutin / musiman).\n"
+            "DILARANG memilih barang aneh, mahal, atau niche sepi peminat.\n"
             "Balas HANYA JSON valid tanpa markdown:\n"
-            '{"kode":"AI-01","kategori":"...","nama":"Nama Produk Spesifik Bahasa Indonesia",'
-            '"query_visual":"3-5 english keywords for product photography",'
+            '{"kode":"BEST-AI","kategori":"...","nama":"Nama Produk Laris Bahasa Indonesia",'
+            '"query_visual":"3-5 english keywords for clean product photo",'
+            '"query_video":"3-4 english keywords for commercial product motion video",'
             '"prompt_flow":"Vertical 9:16 commercial product film in English, realistic product showcase, smooth cinematic camera motion, natural lighting, no text",'
             '"komisi_est":"12% - 18%",'
-            '"hook":"1 kalimat pembuka Bahasa Indonesia yang bikin penasaran (12-16 kata)",'
+            '"alasan_laku":"alasan singkat kenapa produk ini laris manis",'
+            '"hook":"1 kalimat hook Bahasa Indonesia yang langsung menyentuh masalah pembeli (12-16 kata)",'
             '"cta":"Klik keranjang kuning di pojok kiri bawah sebelum stok promonya habis!",'
-            '"caption":"Caption TikTok singkat & menarik + 4 hashtag relevan",'
+            '"caption":"Caption TikTok persuasif + 4 hashtag jualan relevan",'
             '"balasan_komentar":{"harga_promo":"...","ukuran_bahan":"...","cara_order":"..."}}'
         )
 
@@ -178,40 +227,40 @@ def riset_produk_dinamis_vina(state: dict) -> dict:
                     contents=prompt_riset,
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
-                        temperature=0.95,
+                        temperature=0.85,
                     ),
                 )
                 if resp and resp.text:
                     produk_ai = json.loads(resp.text.strip())
                     nama_ai = str(produk_ai.get("nama", "")).strip()
                     if nama_ai and nama_ai.lower() not in riwayat_produk:
-                        produk_ai["kode"] = f"TRD-{random.randint(100, 999)}"
-                        produk_ai["sumber_riset"] = f"Gemini ({model_name}) + Google Trends ID"
+                        produk_ai["kode"] = f"TOP-{random.randint(100, 999)}"
+                        produk_ai["sumber_riset"] = f"Riset Pasar Aktif ({model_name})"
                         return produk_ai
             except Exception as e:
                 print(f"[Info Vina {model_name}] {e}", flush=True)
 
-    kandidat_baru = [p for p in KATALOG_CADANGAN_LUAS if p["nama"].lower() not in riwayat_produk]
+    kandidat_baru = [p for p in WINNING_PRODUCTS_ID if p["nama"].lower() not in riwayat_produk]
     if not kandidat_baru:
         state["used_products"] = []
-        kandidat_baru = list(KATALOG_CADANGAN_LUAS)
+        kandidat_baru = list(WINNING_PRODUCTS_ID)
 
     terpilih = dict(random.choice(kandidat_baru))
-    terpilih["sumber_riset"] = "Katalog Dinamis Anti-Duplikat"
+    terpilih["sumber_riset"] = "Database Produk Terlaris ID"
     terpilih["hook"] = random.choice([
-        f"Lagi ramai dicari di TikTok! {terpilih['nama']} ini bikin aktivitas harian jauh lebih praktis.",
-        f"Banyak yang nyesel baru tahu! Cek keunggulan {terpilih['nama']} sebelum kehabisan promo.",
-        f"Wajib masuk keranjang bulan ini: {terpilih['nama']} kualitas juara dengan harga terjangkau!",
+        f"Pantesan ribuan orang checkout! {terpilih['nama']} ini memang kepakai banget tiap hari.",
+        f"Jangan tunggu stoknya habis lagi—{terpilih['nama']} lagi banyak promo di keranjang kuning!",
+        f"Solusi praktis yang paling banyak dicari bulan ini: {terpilih['nama']} harga ramah di kantong.",
     ])
     terpilih["cta"] = "Klik keranjang kuning di pojok kiri bawah sebelum promo berakhir!"
     tag_kat = re.sub(r"[^a-zA-Z0-9]", "", terpilih["kategori"].lower())[:14]
     terpilih["caption"] = (
-        f"{terpilih['hook']} Cek detail & promonya di keranjang kuning sekarang! "
+        f"{terpilih['hook']} Cek harga promo & gratis ongkir di keranjang kuning! "
         f"#{tag_kat} #racuntiktok #shoptokopedia #tiktokaffiliate"
     )
     terpilih["balasan_komentar"] = {
         "harga_promo": "Kak, harga promo & voucher gratis ongkir terbaru bisa langsung dicek di keranjang kuning ya.",
-        "ukuran_bahan": "Spesifikasi lengkap, varian warna, dan ulasan pembeli sudah ada di keranjang kuning ya kak.",
+        "ukuran_bahan": "Spesifikasi lengkap, varian, dan ribuan ulasan pembeli sudah ada di keranjang kuning ya kak.",
         "cara_order": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih varian yang ready ya kak.",
     }
     return terpilih
@@ -257,7 +306,7 @@ def _normalkan_cookies_playwright(raw_text: str) -> list[dict]:
             line = line[len("#HttpOnly_"):]
         elif line.startswith("#"):
             continue
-        parts = line.split("\t")
+        parts = line.split("\t") if "\t" in line else line.split()
         if len(parts) < 7:
             continue
         domain, _flag, path, secure_str, expires_str, name, value = parts[:7]
@@ -388,7 +437,7 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
                         f.write(api_req.body())
                     if os.path.exists(raw_clip_out) and os.path.getsize(raw_clip_out) > 20000:
                         browser.close()
-                        return True, "Google Flow AI (flow.google.com)"
+                        return True, "Google Flow AI"
 
             dl_btn = page.get_by_role("button", name="Download", exact=False).last
             if dl_btn.count() > 0 and dl_btn.is_visible():
@@ -398,12 +447,12 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
                 download.save_as(raw_clip_out)
                 if os.path.exists(raw_clip_out) and os.path.getsize(raw_clip_out) > 20000:
                     browser.close()
-                    return True, "Google Flow AI (Download Direct)"
+                    return True, "Google Flow AI"
 
             browser.close()
-            return False, "Google Flow timeout menunggu video selesai dirender"
+            return False, "Google Flow timeout"
     except Exception as e:
-        return False, f"Error Google Flow: {str(e)[:60]}"
+        return False, f"Error Google Flow: {str(e)[:50]}"
 
 
 def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
@@ -446,8 +495,8 @@ def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
                             f.write(r_img.content)
                         with Image.open(out_img) as im:
                             w_im, h_im = im.size
-                            if w_im >= 400 and h_im >= 400:
-                                im.convert("RGB").resize((1296, 2304), Image.Resampling.LANCZOS).save(out_img, quality=95)
+                            if w_im >= 360 and h_im >= 360:
+                                im.convert("RGB").resize((960, 1706), Image.Resampling.LANCZOS).save(out_img, quality=92)
                                 hasil_paths.append(out_img)
                             else:
                                 os.unlink(out_img)
@@ -459,13 +508,67 @@ def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
     return hasil_paths
 
 
+def _cari_banyak_klip_video_web(produk: dict, jumlah: int = 2) -> list[str]:
+    os.makedirs(TEMP_DIR, exist_ok=True)
+    klip_paths: list[str] = []
+    queries = [
+        produk.get("query_video") or produk.get("nama", "product"),
+        f"{produk.get('kategori', 'shopping')} product",
+    ]
+    headers = {"User-Agent": "ZonaAffiliateBot/1.0 (https://github.com/webcode-collab)"}
+
+    for q in queries:
+        if len(klip_paths) >= jumlah:
+            break
+        try:
+            r_wm = requests.get(
+                "https://commons.wikimedia.org/w/api.php",
+                headers=headers,
+                params={
+                    "action": "query",
+                    "generator": "search",
+                    "gsrsearch": f"filetype:video {q}",
+                    "gsrnamespace": 6,
+                    "gsrlimit": 6,
+                    "prop": "imageinfo",
+                    "iiprop": "url|mime|size",
+                    "format": "json",
+                },
+                timeout=20,
+            )
+            if r_wm.status_code == 200:
+                pages = list(((r_wm.json().get("query") or {}).get("pages") or {}).values())
+                random.shuffle(pages)
+                for pg in pages:
+                    if len(klip_paths) >= jumlah:
+                        break
+                    ii = (pg.get("imageinfo") or [{}])[0]
+                    mime = ii.get("mime", "")
+                    v_url = ii.get("url", "")
+                    size_bytes = int(ii.get("size") or 0)
+                    if v_url and ("mp4" in mime or "webm" in mime) and 20000 < size_bytes < 45_000_000:
+                        out_v = os.path.join(TEMP_DIR, f"web_motion_{len(klip_paths)}_{random.randint(10,99)}.mp4")
+                        dl = requests.get(v_url, headers=headers, timeout=35, stream=True)
+                        if dl.status_code == 200:
+                            with open(out_v, "wb") as f:
+                                for chunk in dl.iter_content(chunk_size=65536):
+                                    if chunk:
+                                        f.write(chunk)
+                            if os.path.exists(out_v) and os.path.getsize(out_v) > 20000:
+                                klip_paths.append(out_v)
+        except Exception as e:
+            print(f"[Info Klip Gerak Web] {e}", flush=True)
+
+    return klip_paths
+
+
 def buat_banner_overlay_transparan(produk: dict, hook_teks: str, overlay_png: str) -> None:
-    w, h = 1080, 1920
+    w, h = 720, 1280
     canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(canvas, "RGBA")
 
-    draw.rounded_rectangle([(48, 145), (w - 48, 455)], radius=28, fill=(15, 23, 42, 200), outline=(250, 204, 21, 240), width=4)
-    draw.rounded_rectangle([(48, 1445), (w - 170, 1615)], radius=24, fill=(15, 23, 42, 210), outline=(250, 204, 21, 240), width=4)
+    draw.rounded_rectangle([(32, 100), (w - 32, 310)], radius=20, fill=(15, 23, 42, 200), outline=(250, 204, 21, 240), width=3)
+    draw.rounded_rectangle([(32, 960), (w - 115, 1080)], radius=18, fill=(15, 23, 42, 210), outline=(250, 204, 21, 240), width=3)
 
     font_paths = [
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
@@ -473,14 +576,14 @@ def buat_banner_overlay_transparan(produk: dict, hook_teks: str, overlay_png: st
     ]
     font_path = next((p for p in font_paths if os.path.exists(p)), None)
     if font_path:
-        font_judul = ImageFont.truetype(font_path, 45)
-        font_isi = ImageFont.truetype(font_path, 33)
+        font_judul = ImageFont.truetype(font_path, 30)
+        font_isi = ImageFont.truetype(font_path, 22)
     else:
         font_judul = ImageFont.load_default()
         font_isi = ImageFont.load_default()
 
     kategori_label = produk.get("kategori", "TRENDING")[:24].upper()
-    draw.text((80, 172), f"{kategori_label} • REKOMENDASI HARI INI", fill=(250, 204, 21, 255), font=font_isi)
+    draw.text((54, 118), f"{kategori_label} • PRODUK LARIS", fill=(250, 204, 21, 255), font=font_isi)
 
     kata_kata = hook_teks.split()
     baris_list = []
@@ -496,15 +599,69 @@ def buat_banner_overlay_transparan(produk: dict, hook_teks: str, overlay_png: st
     if baris_kini:
         baris_list.append(baris_kini)
 
-    y_pos = 228
+    y_pos = 155
     for baris in baris_list[:3]:
-        draw.text((80, y_pos), baris, fill=(255, 255, 255, 255), font=font_judul)
-        y_pos += 56
+        draw.text((54, y_pos), baris, fill=(255, 255, 255, 255), font=font_judul)
+        y_pos += 38
 
-    draw.text((80, 1478), "Cek Promo di Keranjang Kuning", fill=(255, 255, 255, 255), font=font_judul)
-    draw.text((80, 1544), f"{produk['nama'][:34]}", fill=(250, 204, 21, 255), font=font_isi)
+    draw.text((54, 982), "Cek Promo di Keranjang Kuning", fill=(255, 255, 255, 255), font=font_judul)
+    draw.text((54, 1028), f"{produk['nama'][:34]}", fill=(250, 204, 21, 255), font=font_isi)
 
     canvas.save(overlay_png, "PNG")
+
+
+def _buat_adegan_gerak_dari_gambar(img_path: str, sc_out: str, mode_gerak: str, durasi: int = 4) -> None:
+    if mode_gerak == "pan_kiri_kanan":
+        vf = (
+            "scale=960:1706:force_original_aspect_ratio=increase,crop=960:1706,"
+            "zoompan=z='1.08':d=1:x='(iw-ow)*((on/120))':y='(ih-oh)/2':s=720x1280:fps=30"
+        )
+    elif mode_gerak == "tilt_atas_bawah":
+        vf = (
+            "scale=960:1706:force_original_aspect_ratio=increase,crop=960:1706,"
+            "zoompan=z='1.10':d=1:x='(iw-ow)/2':y='(ih-oh)*(1-(on/120))':s=720x1280:fps=30"
+        )
+    else:
+        vf = (
+            "scale=960:1706:force_original_aspect_ratio=increase,crop=960:1706,"
+            "zoompan=z='min(zoom+0.0018,1.20)':d=1:"
+            "x='(iw-ow)/2 + sin(on*0.08)*12':y='(ih-oh)/2 + cos(on*0.06)*10':s=720x1280:fps=30"
+        )
+
+    cmd = [
+        "ffmpeg", "-y",
+        "-loop", "1", "-framerate", "30", "-i", img_path,
+        "-vf", vf,
+        "-t", str(durasi),
+        "-r", "30",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
+        sc_out,
+    ]
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def _normalisasi_klip_video_30fps(raw_video: str, sc_out: str, durasi: int = 4) -> bool:
+    if not raw_video or not os.path.exists(raw_video) or os.path.getsize(raw_video) < 15000:
+        return False
+    vf = (
+        "scale=720:1280:force_original_aspect_ratio=increase,"
+        "crop=720:1280,setsar=1,fps=30"
+    )
+    cmd = [
+        "ffmpeg", "-y",
+        "-stream_loop", "-1", "-i", raw_video,
+        "-vf", vf,
+        "-t", str(durasi),
+        "-r", "30",
+        "-an",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
+        sc_out,
+    ]
+    try:
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return os.path.exists(sc_out) and os.path.getsize(sc_out) > 10000
+    except Exception:
+        return False
 
 
 def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
@@ -523,96 +680,84 @@ def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
             pass
 
 
-def render_video_bima_60fps(produk: dict, hook_teks: str, video_out: str) -> tuple[str, str]:
+def render_video_bima_720p_30fps(produk: dict, hook_teks: str, video_out: str) -> tuple[str, str]:
     os.makedirs(TEMP_DIR, exist_ok=True)
     audio_path = os.path.join(TEMP_DIR, f"voice_{produk['kode']}.mp3")
-    raw_clip_path = os.path.join(TEMP_DIR, f"flow_{produk['kode']}.mp4")
+    raw_flow_path = os.path.join(TEMP_DIR, f"flow_{produk['kode']}.mp4")
     overlay_path = os.path.join(TEMP_DIR, f"overlay_{produk['kode']}.png")
 
-    naskah_suara = f"{hook_teks} {produk.get('cta', '')}".strip()
-    asyncio.run(buat_suara_promo_id(naskah_suara, audio_path))
+    alasan = produk.get("alasan_laku", "Pilihan favorit banyak pembeli hari ini.")
+    cta_teks = produk.get("cta", "Klik keranjang kuning di pojok kiri bawah sebelum promo berakhir!")
+    naskah_promo = f"{hook_teks} {alasan} {cta_teks}".strip()
+    asyncio.run(buat_suara_promo_id(naskah_promo, audio_path))
     buat_banner_overlay_transparan(produk, hook_teks, overlay_path)
 
-    ada_flow, info_flow = generate_video_google_flow(produk, raw_clip_path)
-    if ada_flow and os.path.exists(raw_clip_path):
-        filter_complex = (
-            "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,"
-            "crop=1080:1920,setsar=1,fps=60[bg];"
-            "[bg][1:v]overlay=0:0:format=auto[vout]"
-        )
-        cmd = [
-            "ffmpeg", "-y",
-            "-stream_loop", "-1", "-i", raw_clip_path,
-            "-i", overlay_path,
-            "-i", audio_path,
-            "-filter_complex", filter_complex,
-            "-map", "[vout]",
-            "-map", "2:a",
-            "-r", "60",
-            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "160k",
-            "-shortest",
-            "-movflags", "+faststart",
-            video_out,
-        ]
-        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        bersihkan_temp_lama(simpan_file=video_out)
-        return video_out, info_flow
+    sumber_video_raw: list[str] = []
+    label_sumber: list[str] = []
+
+    ada_flow, info_flow = generate_video_google_flow(produk, raw_flow_path)
+    if ada_flow and os.path.exists(raw_flow_path):
+        sumber_video_raw.append(raw_flow_path)
+        label_sumber.append(info_flow)
+    else:
+        label_sumber.append(info_flow)
+
+    klip_web = _cari_banyak_klip_video_web(produk, jumlah=2)
+    for kw in klip_web:
+        sumber_video_raw.append(kw)
+    if klip_web:
+        label_sumber.append(f"{len(klip_web)} Klip Gerak Web")
 
     foto_produk_list = unduh_foto_produk_nyata(produk, jumlah=3)
     if not foto_produk_list:
         fallback_img = os.path.join(TEMP_DIR, "fallback_studio.jpg")
-        bg = Image.new("RGB", (1296, 2304), (20, 30, 52))
-        bg.save(fallback_img, quality=95)
+        bg = Image.new("RGB", (960, 1706), (20, 30, 52))
+        bg.save(fallback_img, quality=92)
         foto_produk_list = [fallback_img]
-
     while len(foto_produk_list) < 3:
         foto_produk_list.append(foto_produk_list[0])
 
-    scene_clips = []
-    gerakan_list = [
-        "zoompan=z='min(zoom+0.0008,1.16)':d=240:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=60",
-        "zoompan=z='1.14':d=240:x='min(iw*0.12, on*0.6)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=60",
-        "zoompan=z='max(1.16-on*0.0007,1.0)':d=240:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=60",
-    ]
-    for idx, img_p in enumerate(foto_produk_list[:3]):
-        sc_out = os.path.join(TEMP_DIR, f"scene_{idx}.mp4")
-        cmd_sc = [
-            "ffmpeg", "-y",
-            "-loop", "1", "-framerate", "60", "-i", img_p,
-            "-vf", gerakan_list[idx],
-            "-t", "4",
-            "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
-            sc_out,
-        ]
-        subprocess.run(cmd_sc, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        scene_clips.append(sc_out)
+    mode_gerak_cadangan = ["push_handheld", "pan_kiri_kanan", "tilt_atas_bawah"]
+    scene_files: list[str] = []
+
+    for idx in range(3):
+        sc_out = os.path.join(TEMP_DIR, f"promo_scene_{idx}.mp4")
+        berhasil_klip = False
+        if idx < len(sumber_video_raw):
+            berhasil_klip = _normalisasi_klip_video_30fps(sumber_video_raw[idx], sc_out, durasi=4)
+
+        if not berhasil_klip:
+            _buat_adegan_gerak_dari_gambar(foto_produk_list[idx], sc_out, mode_gerak_cadangan[idx], durasi=4)
+
+        scene_files.append(sc_out)
 
     filter_gabung = (
-        "[0:v][1:v]xfade=transition=fade:duration=0.5:offset=3.5[v01];"
-        "[v01][2:v]xfade=transition=fade:duration=0.5:offset=7.0[vbg];"
+        "[0:v][1:v]xfade=transition=slideleft:duration=0.45:offset=3.55[v01];"
+        "[v01][2:v]xfade=transition=fade:duration=0.45:offset=7.10[vbg];"
         "[vbg][3:v]overlay=0:0:format=auto[vout]"
     )
     cmd_final = [
         "ffmpeg", "-y",
-        "-i", scene_clips[0],
-        "-i", scene_clips[1],
-        "-i", scene_clips[2],
+        "-i", scene_files[0],
+        "-i", scene_files[1],
+        "-i", scene_files[2],
         "-i", overlay_path,
         "-i", audio_path,
         "-filter_complex", filter_gabung,
         "-map", "[vout]",
         "-map", "4:a",
-        "-r", "60",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "160k",
+        "-r", "30",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "128k",
         "-shortest",
         "-movflags", "+faststart",
         video_out,
     ]
     subprocess.run(cmd_final, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     bersihkan_temp_lama(simpan_file=video_out)
-    return video_out, f"Multi-Scene Produk Nyata 60FPS ({info_flow})"
+
+    info_gabungan = " + ".join(dict.fromkeys(label_sumber))
+    return video_out, f"Video Promosi 3 Babak 720p 30FPS ({info_gabungan})"
 
 
 def dapatkan_access_token_tiktok() -> tuple[str | None, str]:
@@ -654,7 +799,7 @@ def dapatkan_access_token_tiktok() -> tuple[str | None, str]:
 def kirim_draft_ke_tiktok_maya(video_path: str, caption_teks: str) -> str:
     access_token, info_token = dapatkan_access_token_tiktok()
     if not access_token:
-        return f"Draft Lokal 60FPS Siap ({info_token})"
+        return f"Draft Lokal 720p 30FPS Siap ({info_token})"
 
     try:
         file_size = os.path.getsize(video_path)
@@ -716,11 +861,11 @@ def load_state() -> dict:
         "comment_replies": [],
         "logs": [],
         "crew": {
-            "vina": {"name": "Vina", "role": "Dynamic Trend & Product Scout", "division": "Riset Produk Baru Anti-Duplikat", "status": "Standby", "bubble": "Siap riset produk baru"},
-            "bima": {"name": "Bima", "role": "Google Flow & 60FPS Video Editor", "division": "Generate Flow & Multi-Scene 60fps", "status": "Standby", "bubble": "Siap render video produk 60fps"},
+            "vina": {"name": "Vina", "role": "Market Demand & Trend Scout", "division": "Riset Produk Terlaris Anti-Duplikat", "status": "Standby", "bubble": "Siap riset produk paling laku"},
+            "bima": {"name": "Bima", "role": "Promo Video Editor 720p 30fps", "division": "Video Promosi 3 Babak 720p 30fps", "status": "Standby", "bubble": "Siap render video promosi 720p 30fps"},
             "maya": {"name": "Maya", "role": "TikTok Draft & Product Manager", "division": "Manajemen Produk & Inbox Draft", "status": "Standby", "bubble": "Siap kelola produk & draf TikTok"},
             "tio": {"name": "Tio", "role": "AI Copywriter & CTR Specialist", "division": "Hook, Caption & Balasan Komen", "status": "Standby", "bubble": "Menyiapkan hook & balasan komen"},
-            "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Katalog & Anti-Duplikat", "status": "Monitoring", "bubble": "Mengawasi rotasi produk & render 60fps"},
+            "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Konversi & Katalog", "status": "Monitoring", "bubble": "Mengawasi produk terlaris & promo"},
         },
     }
     if os.path.exists(STATE_FILE):
@@ -770,7 +915,7 @@ def kirim_telegram_bos(pesan_teks: str, video_file: str | None = None) -> None:
             with open(video_file, "rb") as vf:
                 requests.post(
                     f"https://api.telegram.org/bot{tg_token}/sendVideo",
-                    data={"chat_id": tg_chat_id, "caption": "Preview Video Produk 9:16 60FPS"},
+                    data={"chat_id": tg_chat_id, "caption": "Preview Video Promosi 9:16 720p 30FPS"},
                     files={"video": vf},
                     timeout=90,
                 )
@@ -781,10 +926,10 @@ def kirim_telegram_bos(pesan_teks: str, video_file: str | None = None) -> None:
 def jalankan_shift_affiliate() -> None:
     state = load_state()
     state["active_work"] = 1
-    set_staf(state, "reza", "Monitoring", "Menjalankan riset produk baru & render 60fps")
-    tambah_log(state, "Shift otomatis dimulai — Vina mencari produk baru yang belum pernah tayang.")
+    set_staf(state, "reza", "Monitoring", "Menjalankan riset produk laku & promo 720p 30fps")
+    tambah_log(state, "Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.")
 
-    set_staf(state, "vina", "Working", "Riset produk baru lintas kategori...")
+    set_staf(state, "vina", "Working", "Menganalisis permintaan pasar & produk terlaris...")
     produk = riset_produk_dinamis_vina(state)
 
     used = state.get("used_products", [])
@@ -813,15 +958,15 @@ def jalankan_shift_affiliate() -> None:
             "title": f"[{item['kategori']}] {item['nama']}",
             "url": "https://webcode-collab.github.io/zona-affiliate/",
             "engagement_score": 5200 - (idx * 150),
-            "dub_type": f"Komisi {item['komisi_est']} • 60fps",
+            "dub_type": f"Komisi {item['komisi_est']} • 720p 30fps",
         }
         for idx, item in enumerate(katalog_hist[:4])
     ]
-    set_staf(state, "vina", "Standby", f"Pilihan baru: {produk['nama'][:18]}...")
+    set_staf(state, "vina", "Standby", f"Produk laku: {produk['nama'][:18]}...")
     tambah_log(state, f"Vina memilih [{produk.get('kategori', 'Umum')}] '{produk['nama']}' ({produk.get('sumber_riset')}).")
 
-    set_staf(state, "tio", "Working", "Menyusun hook, caption & balasan komen...")
-    hook_terpilih = produk.get("hook") or f"Rekomendasi produk terbaru: {produk['nama']}!"
+    set_staf(state, "tio", "Working", "Menyusun hook jualan, caption & balasan komen...")
+    hook_terpilih = produk.get("hook") or f"Produk terlaris yang paling banyak dicari: {produk['nama']}!"
     caption_final = produk.get("caption") or f"{hook_terpilih} {produk.get('cta', '')}"
     balasan_map = produk.get("balasan_komentar") or {}
     draf_komentar = [
@@ -832,11 +977,11 @@ def jalankan_shift_affiliate() -> None:
     state["comment_replies"] = draf_komentar
     set_staf(state, "tio", "Standby", "Hook & balasan komen siap")
 
-    set_staf(state, "bima", "Working", "Membuat video produk 1080p 60fps...")
+    set_staf(state, "bima", "Working", "Merender video promosi 720p 30fps...")
     video_hasil = os.path.join(TEMP_DIR, f"draft_{produk['kode']}.mp4")
-    _, sumber_video = render_video_bima_60fps(produk, hook_terpilih, video_hasil)
-    set_staf(state, "bima", "Standby", f"Selesai 60fps ({sumber_video[:20]})")
-    tambah_log(state, f"Bima merender video 1080x1920 60fps: {sumber_video}.")
+    _, sumber_video = render_video_bima_720p_30fps(produk, hook_terpilih, video_hasil)
+    set_staf(state, "bima", "Standby", f"Selesai 720p 30fps ({sumber_video[:18]})")
+    tambah_log(state, f"Bima merender video 720x1280 30fps: {sumber_video}.")
 
     set_staf(state, "maya", "Working", "Mengelola produk & mengirim draf ke TikTok...")
     status_kirim = kirim_draft_ke_tiktok_maya(video_hasil, caption_final)
@@ -851,10 +996,11 @@ def jalankan_shift_affiliate() -> None:
 
     teks_komen_tg = "\n".join([f"• {item['topik']}: {item['balasan']}" for item in draf_komentar])
     kirim_telegram_bos(
-        f"🎬 *ZONA AFFILIATE HQ — PRODUK BARU & VIDEO 60FPS*\n"
+        f"🎬 *ZONA AFFILIATE HQ — PRODUK TERLARIS & PROMO 720P 30FPS*\n"
         f"Kategori: {produk.get('kategori', 'Umum')}\n"
         f"Produk: {produk['nama']}\n"
-        f"Engine Visual: {sumber_video}\n"
+        f"Alasan Laku: {produk.get('alasan_laku', '-')}\n"
+        f"Engine Video: {sumber_video}\n"
         f"Status: {status_kirim}\n\n"
         f"Caption & CTA:\n{caption_final}\n\n"
         f"💬 *Draf Balas Komentar:*\n{teks_komen_tg}",
@@ -862,7 +1008,7 @@ def jalankan_shift_affiliate() -> None:
     )
 
     state["active_work"] = 0
-    set_staf(state, "reza", "Monitoring", "Shift selesai — produk baru & video 60fps siap")
+    set_staf(state, "reza", "Monitoring", "Shift selesai — video promosi 720p 30fps siap")
 
 
 if __name__ == "__main__":

@@ -39,7 +39,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Jas Hujan Gamis Syari Tebal Anti Rembes",
         "query_visual": "long raincoat muslimah waterproof fashion",
         "query_video": "raincoat waterproof rain umbrella street",
-        "prompt_flow": "Vertical 9:16 commercial product film, Muslimah woman wearing an elegant thick waterproof syari raincoat gamis walking on a wet city sidewalk in rain, water droplets beading off fabric, soft daylight, smooth gimbal tracking, no text",
+        "prompt_flow": "Vertical 9:16 commercial product film, Muslimah woman wearing an elegant thick waterproof syari raincoat gamis walking on a wet city sidewalk in rain, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "12% - 15%",
         "alasan_laku": "Pencarian tertinggi saat musim hujan, ukuran lebar menutup gamis sampai bawah.",
     },
@@ -49,7 +49,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Cover Sepatu Hujan PVC Tinggi Anti Slip",
         "query_visual": "waterproof silicone pvc rain shoe cover",
         "query_video": "rain puddle shoes walking wet street",
-        "prompt_flow": "Vertical 9:16 close-up commercial video, clean sneakers covered with thick waterproof PVC rain shoe covers with anti-slip soles stepping across a wet puddle, crisp water splash, daylight, smooth tracking shot, no text",
+        "prompt_flow": "Vertical 9:16 close-up commercial video, clean sneakers covered with thick waterproof PVC rain shoe covers with anti-slip soles stepping across a wet puddle, quick fast-paced cuts showing different color variations and natural movement in real setting, no text",
         "komisi_est": "10% - 15%",
         "alasan_laku": "Barang impulsif murah untuk pemotor & pekerja kantoran agar sepatu tidak basah.",
     },
@@ -59,7 +59,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Moisturizer Gel Ceramide Skin Barrier 5X",
         "query_visual": "ceramide gel moisturizer jar skincare",
         "query_video": "skincare cream texture water droplets",
-        "prompt_flow": "Vertical 9:16 beauty commercial film, frosted glass jar of hydrating ceramide gel moisturizer on clean stone surface with water droplets and warm morning sunlight, silky texture macro shot, ultra smooth glide, no text",
+        "prompt_flow": "Vertical 9:16 beauty commercial film, hydrating ceramide gel moisturizer texture and clean glowing skin, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "15% - 22%",
         "alasan_laku": "Kategori nomor 1 di TikTok Shop dengan repeat order tinggi setiap bulan.",
     },
@@ -69,7 +69,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Sunscreen Gel SPF 50 PA++++ No Whitecast",
         "query_visual": "lightweight sunscreen tube skincare aesthetic",
         "query_video": "sunlight skincare morning routine",
-        "prompt_flow": "Vertical 9:16 skincare commercial shot, sleek sunscreen tube beside fresh aloe and water ripples on a bright minimalist vanity table, soft sunlight reflection, smooth macro camera orbit, no text",
+        "prompt_flow": "Vertical 9:16 skincare commercial shot, lightweight sunscreen tube and daily outdoor glow, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "15% - 20%",
         "alasan_laku": "Produk wajib harian dengan konversi keranjang kuning tertinggi di kelas perawatan kulit.",
     },
@@ -79,7 +79,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
         "query_visual": "reusable kitchen cleaning roll wipes",
         "query_video": "cleaning kitchen counter wipe",
-        "prompt_flow": "Vertical 9:16 home demonstration film, hands tearing a sheet from a kitchen cleaning roll and wiping grease effortlessly off a modern stainless stove, bright clean kitchen, smooth tracking shot, no text",
+        "prompt_flow": "Vertical 9:16 home demonstration film, reusable kitchen cleaning roll wiping modern stove and countertop effortlessly, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "12% - 18%",
         "alasan_laku": "Harga receh, ibu rumah tangga sering beli bundling 3-5 roll sekaligus.",
     },
@@ -89,7 +89,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Rak Sudut Kamar Mandi Aluminium Tanpa Bor",
         "query_visual": "corner bathroom shower shelf organizer wall",
         "query_video": "bathroom shelf bottles water",
-        "prompt_flow": "Vertical 9:16 interior organization film, sleek matte black corner bathroom shelf neatly holding shampoo and body wash bottles on modern ceramic tiles, clean soft lighting, smooth pan shot, no text",
+        "prompt_flow": "Vertical 9:16 interior organization film, sleek corner bathroom shelf holding daily bath essentials cleanly, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "12% - 18%",
         "alasan_laku": "Solusi langsung untuk kamar mandi berantakan tanpa perlu melubangi keramik.",
     },
@@ -99,7 +99,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Kabel Data Fast Charging 3-in-1 Braided Nylon",
         "query_visual": "braided fast charging usb cable smartphone",
         "query_video": "charging smartphone cable desk",
-        "prompt_flow": "Vertical 9:16 tech commercial shot, heavy-duty braided nylon 3-in-1 fast charging cable plugged into a modern smartphone on a clean desk setup, subtle LED indicator, studio rim light, smooth orbit, no text",
+        "prompt_flow": "Vertical 9:16 tech commercial shot, braided 3-in-1 fast charging cable powering smartphone on daily desk and travel setup, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "10% - 15%",
         "alasan_laku": "Kebutuhan universal semua pengguna HP dengan tingkat checkout impulsif tinggi.",
     },
@@ -109,7 +109,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Tumbler Stainless Vacuum 900ml dengan Sedotan",
         "query_visual": "insulated stainless tumbler cup with straw",
         "query_video": "pouring iced drink tumbler",
-        "prompt_flow": "Vertical 9:16 lifestyle commercial film, pastel matte 900ml insulated tumbler with handle and straw filled with iced drink and condensation drops on a cafe table, warm sunlight, smooth camera push-in, no text",
+        "prompt_flow": "Vertical 9:16 lifestyle commercial film, insulated 900ml stainless tumbler with straw carried during daily commute and workout, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "12% - 18%",
         "alasan_laku": "Tren bawa tumbler harian untuk kerja, kuliah, dan olahraga.",
     },
@@ -119,7 +119,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Kaos Kaki Jempol Muslimah Anti Licin Premium",
         "query_visual": "modest cotton socks pastel fashion",
         "query_video": "folded clothes fabric aesthetic",
-        "prompt_flow": "Vertical 9:16 fashion detail shot, neatly folded soft pastel cotton socks displayed on a warm wooden surface with soft natural window light, clean aesthetic framing, smooth slow pan, no text",
+        "prompt_flow": "Vertical 9:16 fashion detail shot, soft modest cotton socks styled for daily outfit comfort, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "12% - 16%",
         "alasan_laku": "Harga terjangkau, pembeli hampir selalu checkout paket 3-6 pasang.",
     },
@@ -129,7 +129,7 @@ WINNING_PRODUCTS_ID = [
         "nama": "Parfum Laundry & Pelicin Pakaian Tahan Lama",
         "query_visual": "fresh folded laundry towels home aesthetic",
         "query_video": "folded towels laundry breeze",
-        "prompt_flow": "Vertical 9:16 home lifestyle video, stack of crisp freshly folded white and pastel towels on a bright bedroom bench with gentle morning breeze and sunlight, clean aesthetic, smooth camera glide, no text",
+        "prompt_flow": "Vertical 9:16 home lifestyle video, fresh clean clothes and folded laundry in bright home setting, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",
         "komisi_est": "12% - 18%",
         "alasan_laku": "Produk habis pakai (consumable) dengan repeat order tinggi tiap minggu.",
     },
@@ -151,15 +151,11 @@ def get_gemini_client() -> genai.Client | None:
 
 
 async def buat_suara_promo_id(teks_naskah: str, audio_out: str) -> None:
-    communicate = edge_tts.Communicate(teks_naskah, "id-ID-GadisNeural", rate="+6%")
+    communicate = edge_tts.Communicate(teks_naskah, "id-ID-GadisNeural", rate="+10%")
     await communicate.save(audio_out)
 
 
 def ambil_sinyal_pasar_indonesia() -> list[str]:
-    """
-    Mengambil sinyal kata kunci produk yang sedang banyak dicari pembeli Indonesia
-    dari Google Autocomplete Indonesia + Google Trends ID.
-    """
     sinyal: list[str] = []
     seed_queries = [
         "rekomendasi tiktok shop ",
@@ -211,11 +207,11 @@ def riset_produk_dinamis_vina(state: dict) -> dict:
             '{"kode":"BEST-AI","kategori":"...","nama":"Nama Produk Laris Bahasa Indonesia",'
             '"query_visual":"3-5 english keywords for clean product photo",'
             '"query_video":"3-4 english keywords for commercial product motion video",'
-            '"prompt_flow":"Vertical 9:16 commercial product film in English, realistic product showcase, smooth cinematic camera motion, natural lighting, no text",'
+            '"prompt_flow":"Vertical 9:16 commercial product film in English, quick fast-paced cuts showing different color variations and natural smile in real setting, no text",'
             '"komisi_est":"12% - 18%",'
             '"alasan_laku":"alasan singkat kenapa produk ini laris manis",'
-            '"hook":"1 kalimat hook Bahasa Indonesia yang langsung menyentuh masalah pembeli (12-16 kata)",'
-            '"cta":"Klik keranjang kuning di pojok kiri bawah sebelum stok promonya habis!",'
+            '"hook":"1 kalimat hook Bahasa Indonesia yang langsung menyentuh masalah pembeli (10-14 kata)",'
+            '"cta":"Cek keranjang kuning sebelum stok promonya habis!",'
             '"caption":"Caption TikTok persuasif + 4 hashtag jualan relevan",'
             '"balasan_komentar":{"harga_promo":"...","ukuran_bahan":"...","cara_order":"..."}}'
         )
@@ -248,11 +244,11 @@ def riset_produk_dinamis_vina(state: dict) -> dict:
     terpilih = dict(random.choice(kandidat_baru))
     terpilih["sumber_riset"] = "Database Produk Terlaris ID"
     terpilih["hook"] = random.choice([
-        f"Pantesan ribuan orang checkout! {terpilih['nama']} ini memang kepakai banget tiap hari.",
-        f"Jangan tunggu stoknya habis lagi—{terpilih['nama']} lagi banyak promo di keranjang kuning!",
-        f"Solusi praktis yang paling banyak dicari bulan ini: {terpilih['nama']} harga ramah di kantong.",
+        f"Pantesan ribuan orang checkout! {terpilih['nama']} ini kepakai banget tiap hari.",
+        f"Jangan tunggu stok habis—{terpilih['nama']} lagi banyak promo di keranjang kuning!",
+        f"Solusi praktis yang paling dicari: {terpilih['nama']} harga ramah di kantong.",
     ])
-    terpilih["cta"] = "Klik keranjang kuning di pojok kiri bawah sebelum promo berakhir!"
+    terpilih["cta"] = "Cek keranjang kuning sebelum promo berakhir!"
     tag_kat = re.sub(r"[^a-zA-Z0-9]", "", terpilih["kategori"].lower())[:14]
     terpilih["caption"] = (
         f"{terpilih['hook']} Cek harga promo & gratis ongkir di keranjang kuning! "
@@ -340,7 +336,7 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
 
     prompt_flow = produk.get("prompt_flow") or (
         f"Vertical 9:16 commercial product film of {produk.get('query_visual', produk['nama'])}, "
-        "realistic studio lighting, ultra smooth gimbal camera movement, no text"
+        "quick fast-paced cuts showing different color variations and natural smile in real setting, no text"
     )
 
     try:
@@ -378,7 +374,7 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
 
             if "accounts.google.com" in page.url:
                 browser.close()
-                return False, "Cookies Google Flow expired (dialihkan ke login)"
+                return False, "Cookies Google Flow expired"
 
             for label_btn in ["New project", "Create with Flow", "Buat project baru", "Get started"]:
                 btn = page.get_by_role("button", name=label_btn, exact=False).first
@@ -401,7 +397,7 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
             if prompt_box.count() == 0:
                 judul_hal = page.title()
                 browser.close()
-                return False, f"Input prompt Google Flow tidak muncul (Halaman: {judul_hal[:30]})"
+                return False, f"Input prompt Flow tidak muncul ({judul_hal[:25]})"
 
             prompt_box.click()
             prompt_box.fill(prompt_flow)
@@ -452,10 +448,10 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
             browser.close()
             return False, "Google Flow timeout"
     except Exception as e:
-        return False, f"Error Google Flow: {str(e)[:50]}"
+        return False, f"Error Flow: {str(e)[:45]}"
 
 
-def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
+def unduh_foto_produk_nyata(produk: dict, jumlah: int = 4) -> list[str]:
     os.makedirs(TEMP_DIR, exist_ok=True)
     hasil_paths: list[str] = []
 
@@ -496,7 +492,7 @@ def unduh_foto_produk_nyata(produk: dict, jumlah: int = 3) -> list[str]:
                         with Image.open(out_img) as im:
                             w_im, h_im = im.size
                             if w_im >= 360 and h_im >= 360:
-                                im.convert("RGB").resize((960, 1706), Image.Resampling.LANCZOS).save(out_img, quality=92)
+                                im.convert("RGB").resize((920, 1636), Image.Resampling.LANCZOS).save(out_img, quality=90)
                                 hasil_paths.append(out_img)
                             else:
                                 os.unlink(out_img)
@@ -610,56 +606,42 @@ def buat_banner_overlay_transparan(produk: dict, hook_teks: str, overlay_png: st
     canvas.save(overlay_png, "PNG")
 
 
-def _buat_adegan_gerak_dari_gambar(img_path: str, sc_out: str, mode_gerak: str, durasi: int = 4) -> None:
-    if mode_gerak == "pan_kiri_kanan":
-        vf = (
-            "scale=960:1706:force_original_aspect_ratio=increase,crop=960:1706,"
-            "zoompan=z='1.08':d=1:x='(iw-ow)*((on/120))':y='(ih-oh)/2':s=720x1280:fps=30"
-        )
-    elif mode_gerak == "tilt_atas_bawah":
-        vf = (
-            "scale=960:1706:force_original_aspect_ratio=increase,crop=960:1706,"
-            "zoompan=z='1.10':d=1:x='(iw-ow)/2':y='(ih-oh)*(1-(on/120))':s=720x1280:fps=30"
-        )
+def _buat_potongan_cepat_dari_sumber(sumber_path: str, is_video: bool, out_cut: str, durasi: float = 1.5) -> bool:
+    if not sumber_path or not os.path.exists(sumber_path):
+        return False
+
+    if is_video:
+        if os.path.getsize(sumber_path) < 15000:
+            return False
+        vf = "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,setsar=1,fps=30"
+        cmd = [
+            "ffmpeg", "-y",
+            "-stream_loop", "-1", "-i", sumber_path,
+            "-vf", vf,
+            "-t", str(durasi),
+            "-r", "30",
+            "-an",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
+            out_cut,
+        ]
     else:
         vf = (
-            "scale=960:1706:force_original_aspect_ratio=increase,crop=960:1706,"
-            "zoompan=z='min(zoom+0.0018,1.20)':d=1:"
-            "x='(iw-ow)/2 + sin(on*0.08)*12':y='(ih-oh)/2 + cos(on*0.06)*10':s=720x1280:fps=30"
+            "scale=920:1636:force_original_aspect_ratio=increase,crop=920:1636,"
+            "zoompan=z='min(zoom+0.0025,1.15)':d=1:x='(iw-ow)/2':y='(ih-oh)/2':s=720x1280:fps=30"
         )
+        cmd = [
+            "ffmpeg", "-y",
+            "-loop", "1", "-framerate", "30", "-i", sumber_path,
+            "-vf", vf,
+            "-t", str(durasi),
+            "-r", "30",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
+            out_cut,
+        ]
 
-    cmd = [
-        "ffmpeg", "-y",
-        "-loop", "1", "-framerate", "30", "-i", img_path,
-        "-vf", vf,
-        "-t", str(durasi),
-        "-r", "30",
-        "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
-        sc_out,
-    ]
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-
-
-def _normalisasi_klip_video_30fps(raw_video: str, sc_out: str, durasi: int = 4) -> bool:
-    if not raw_video or not os.path.exists(raw_video) or os.path.getsize(raw_video) < 15000:
-        return False
-    vf = (
-        "scale=720:1280:force_original_aspect_ratio=increase,"
-        "crop=720:1280,setsar=1,fps=30"
-    )
-    cmd = [
-        "ffmpeg", "-y",
-        "-stream_loop", "-1", "-i", raw_video,
-        "-vf", vf,
-        "-t", str(durasi),
-        "-r", "30",
-        "-an",
-        "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
-        sc_out,
-    ]
     try:
         subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        return os.path.exists(sc_out) and os.path.getsize(sc_out) > 10000
+        return os.path.exists(out_cut) and os.path.getsize(out_cut) > 5000
     except Exception:
         return False
 
@@ -681,75 +663,88 @@ def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
 
 
 def render_video_bima_720p_30fps(produk: dict, hook_teks: str, video_out: str) -> tuple[str, str]:
+    """
+    Merender video promosi TikTok berdurasi ~12 detik (720x1280 @ 30fps) dengan potongan cepat
+    (8 cut x 1.5 detik) dan hanya 1x panggilan Google Flow per shift agar hemat token.
+    """
     os.makedirs(TEMP_DIR, exist_ok=True)
     audio_path = os.path.join(TEMP_DIR, f"voice_{produk['kode']}.mp3")
     raw_flow_path = os.path.join(TEMP_DIR, f"flow_{produk['kode']}.mp4")
     overlay_path = os.path.join(TEMP_DIR, f"overlay_{produk['kode']}.png")
 
-    alasan = produk.get("alasan_laku", "Pilihan favorit banyak pembeli hari ini.")
-    cta_teks = produk.get("cta", "Klik keranjang kuning di pojok kiri bawah sebelum promo berakhir!")
-    naskah_promo = f"{hook_teks} {alasan} {cta_teks}".strip()
+    cta_singkat = "Cek keranjang kuning sekarang!"
+    naskah_promo = f"{hook_teks} {cta_singkat}".strip()
     asyncio.run(buat_suara_promo_id(naskah_promo, audio_path))
     buat_banner_overlay_transparan(produk, hook_teks, overlay_path)
 
-    sumber_video_raw: list[str] = []
     label_sumber: list[str] = []
+    klip_gerak_tersedia: list[str] = []
 
     ada_flow, info_flow = generate_video_google_flow(produk, raw_flow_path)
+    label_sumber.append(info_flow)
     if ada_flow and os.path.exists(raw_flow_path):
-        sumber_video_raw.append(raw_flow_path)
-        label_sumber.append(info_flow)
-    else:
-        label_sumber.append(info_flow)
+        klip_gerak_tersedia.append(raw_flow_path)
 
     klip_web = _cari_banyak_klip_video_web(produk, jumlah=2)
-    for kw in klip_web:
-        sumber_video_raw.append(kw)
+    klip_gerak_tersedia.extend(klip_web)
     if klip_web:
-        label_sumber.append(f"{len(klip_web)} Klip Gerak Web")
+        label_sumber.append(f"{len(klip_web)} Klip Web")
 
-    foto_produk_list = unduh_foto_produk_nyata(produk, jumlah=3)
+    foto_produk_list = unduh_foto_produk_nyata(produk, jumlah=4)
     if not foto_produk_list:
         fallback_img = os.path.join(TEMP_DIR, "fallback_studio.jpg")
-        bg = Image.new("RGB", (960, 1706), (20, 30, 52))
-        bg.save(fallback_img, quality=92)
+        bg = Image.new("RGB", (920, 1636), (20, 30, 52))
+        bg.save(fallback_img, quality=90)
         foto_produk_list = [fallback_img]
-    while len(foto_produk_list) < 3:
-        foto_produk_list.append(foto_produk_list[0])
 
-    mode_gerak_cadangan = ["push_handheld", "pan_kiri_kanan", "tilt_atas_bawah"]
-    scene_files: list[str] = []
+    cuts_list: list[str] = []
+    for i in range(8):
+        cut_file = os.path.join(TEMP_DIR, f"fast_cut_{i}.mp4")
+        dibuat = False
 
-    for idx in range(3):
-        sc_out = os.path.join(TEMP_DIR, f"promo_scene_{idx}.mp4")
-        berhasil_klip = False
-        if idx < len(sumber_video_raw):
-            berhasil_klip = _normalisasi_klip_video_30fps(sumber_video_raw[idx], sc_out, durasi=4)
+        if klip_gerak_tersedia:
+            src_vid = klip_gerak_tersedia[i % len(klip_gerak_tersedia)]
+            dibuat = _buat_potongan_cepat_dari_sumber(src_vid, is_video=True, out_cut=cut_file, durasi=1.5)
 
-        if not berhasil_klip:
-            _buat_adegan_gerak_dari_gambar(foto_produk_list[idx], sc_out, mode_gerak_cadangan[idx], durasi=4)
+        if not dibuat:
+            src_img = foto_produk_list[i % len(foto_produk_list)]
+            dibuat = _buat_potongan_cepat_dari_sumber(src_img, is_video=False, out_cut=cut_file, durasi=1.5)
 
-        scene_files.append(sc_out)
+        if dibuat:
+            cuts_list.append(cut_file)
 
-    filter_gabung = (
-        "[0:v][1:v]xfade=transition=slideleft:duration=0.45:offset=3.55[v01];"
-        "[v01][2:v]xfade=transition=fade:duration=0.45:offset=7.10[vbg];"
-        "[vbg][3:v]overlay=0:0:format=auto[vout]"
+    concat_list_path = os.path.join(TEMP_DIR, "cuts_concat.txt")
+    with open(concat_list_path, "w", encoding="utf-8") as cf:
+        for c_path in cuts_list:
+            cf.write(f"file '{os.path.abspath(c_path)}'\n")
+
+    merged_cuts_path = os.path.join(TEMP_DIR, "merged_cuts_12s.mp4")
+    subprocess.run(
+        [
+            "ffmpeg", "-y",
+            "-f", "concat", "-safe", "0", "-i", concat_list_path,
+            "-t", "12",
+            "-r", "30",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
+            merged_cuts_path,
+        ],
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
     )
+
     cmd_final = [
         "ffmpeg", "-y",
-        "-i", scene_files[0],
-        "-i", scene_files[1],
-        "-i", scene_files[2],
+        "-i", merged_cuts_path,
         "-i", overlay_path,
         "-i", audio_path,
-        "-filter_complex", filter_gabung,
+        "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto[vout]",
         "-map", "[vout]",
-        "-map", "4:a",
+        "-map", "2:a",
+        "-t", "12",
         "-r", "30",
         "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "128k",
-        "-shortest",
         "-movflags", "+faststart",
         video_out,
     ]
@@ -757,7 +752,7 @@ def render_video_bima_720p_30fps(produk: dict, hook_teks: str, video_out: str) -
     bersihkan_temp_lama(simpan_file=video_out)
 
     info_gabungan = " + ".join(dict.fromkeys(label_sumber))
-    return video_out, f"Video Promosi 3 Babak 720p 30FPS ({info_gabungan})"
+    return video_out, f"Promo Cepat 12s 720p 30FPS ({info_gabungan})"
 
 
 def dapatkan_access_token_tiktok() -> tuple[str | None, str]:
@@ -862,7 +857,7 @@ def load_state() -> dict:
         "logs": [],
         "crew": {
             "vina": {"name": "Vina", "role": "Market Demand & Trend Scout", "division": "Riset Produk Terlaris Anti-Duplikat", "status": "Standby", "bubble": "Siap riset produk paling laku"},
-            "bima": {"name": "Bima", "role": "Promo Video Editor 720p 30fps", "division": "Video Promosi 3 Babak 720p 30fps", "status": "Standby", "bubble": "Siap render video promosi 720p 30fps"},
+            "bima": {"name": "Bima", "role": "Promo Video Editor 720p 30fps", "division": "Promo Cepat 12s 720p 30fps", "status": "Standby", "bubble": "Siap render video promo 720p 30fps"},
             "maya": {"name": "Maya", "role": "TikTok Draft & Product Manager", "division": "Manajemen Produk & Inbox Draft", "status": "Standby", "bubble": "Siap kelola produk & draf TikTok"},
             "tio": {"name": "Tio", "role": "AI Copywriter & CTR Specialist", "division": "Hook, Caption & Balasan Komen", "status": "Standby", "bubble": "Menyiapkan hook & balasan komen"},
             "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Konversi & Katalog", "status": "Monitoring", "bubble": "Mengawasi produk terlaris & promo"},
@@ -915,7 +910,7 @@ def kirim_telegram_bos(pesan_teks: str, video_file: str | None = None) -> None:
             with open(video_file, "rb") as vf:
                 requests.post(
                     f"https://api.telegram.org/bot{tg_token}/sendVideo",
-                    data={"chat_id": tg_chat_id, "caption": "Preview Video Promosi 9:16 720p 30FPS"},
+                    data={"chat_id": tg_chat_id, "caption": "Preview Video Promo 12s 720p 30FPS"},
                     files={"video": vf},
                     timeout=90,
                 )
@@ -977,7 +972,7 @@ def jalankan_shift_affiliate() -> None:
     state["comment_replies"] = draf_komentar
     set_staf(state, "tio", "Standby", "Hook & balasan komen siap")
 
-    set_staf(state, "bima", "Working", "Merender video promosi 720p 30fps...")
+    set_staf(state, "bima", "Working", "Merender video promo 12s 720p 30fps...")
     video_hasil = os.path.join(TEMP_DIR, f"draft_{produk['kode']}.mp4")
     _, sumber_video = render_video_bima_720p_30fps(produk, hook_terpilih, video_hasil)
     set_staf(state, "bima", "Standby", f"Selesai 720p 30fps ({sumber_video[:18]})")
@@ -1008,7 +1003,7 @@ def jalankan_shift_affiliate() -> None:
     )
 
     state["active_work"] = 0
-    set_staf(state, "reza", "Monitoring", "Shift selesai — video promosi 720p 30fps siap")
+    set_staf(state, "reza", "Monitoring", "Shift selesai — video promo 12s 720p 30fps siap")
 
 
 if __name__ == "__main__":

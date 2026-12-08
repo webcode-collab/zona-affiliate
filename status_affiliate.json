@@ -1,54 +1,61 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-08 09:53:39 WIB",
+  "last_updated": "2026-12-08 10:14:41 WIB",
   "active_work": 0,
-  "total_drafts": 3,
+  "total_drafts": 4,
+  "used_products": [
+    "Mini Powerbank Magnetic Wireless 10000mAh"
+  ],
   "watchlist": [
     {
-      "title": "[Beauty & Skincare] Serum & Skincare Barrier Hydrating",
+      "title": "[Gadget & Aksesoris] Mini Powerbank Magnetic Wireless 10000mAh",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5335,
-      "dub_type": "Komisi 15% - 20% • Google Flow 60fps"
-    },
-    {
-      "title": "[Home & Living] Lampu LED Sensor Gerak & Meja Estetik",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5335,
-      "dub_type": "Komisi 12% - 18% • Google Flow 60fps"
-    },
-    {
-      "title": "[Aksesoris & Perlengkapan Hujan] Cover Sepatu Hujan PVC Anti Slip",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5170,
-      "dub_type": "Komisi 10% - 15% • Google Flow 60fps"
+      "engagement_score": 5200,
+      "dub_type": "Komisi 10% - 15% • 60fps"
     },
     {
       "title": "[Fashion & Perlengkapan Hujan] Jas Hujan Gamis Syari Anti Rembes",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5060,
-      "dub_type": "Komisi 12% - 15% • Google Flow 60fps"
+      "engagement_score": 5050,
+      "dub_type": "Komisi 12% - 15% • 60fps"
+    },
+    {
+      "title": "[Aksesoris & Perlengkapan Hujan] Cover Sepatu Hujan PVC Anti Slip",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 4900,
+      "dub_type": "Komisi 10% - 15% • 60fps"
+    },
+    {
+      "title": "[Beauty & Skincare] Serum & Skincare Barrier Hydrating",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 4750,
+      "dub_type": "Komisi 15% - 20% • 60fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Cover Sepatu Hujan PVC Anti Slip (Aksesoris & Perlengkapan Hujan)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716760273650092040)",
-    "caption": "Selamatkan sepatumu dari becek dan hujan deras! Cover sepatu PVC tebal anti slip, tinggal slup langsung aman. Klik keranjang kuning! #coversepatu #perlengkapanhujan #racuntiktok #tiktokaffiliate Ambil promo gratis ongkirnya di keranjang kuning kiri bawah sekarang!"
+    "product_name": "Mini Powerbank Magnetic Wireless 10000mAh (Gadget & Aksesoris)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716765786072795156)",
+    "caption": "Wajib masuk keranjang bulan ini: Mini Powerbank Magnetic Wireless 10000mAh kualitas juara dengan harga terjangkau! Cek detail & promonya di keranjang kuning sekarang! #gadgetaksesori #racuntiktok #shoptokopedia #tiktokaffiliate"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Detail harga & voucher aktif ada di keranjang kuning kiri bawah ya kak, silakan dicek."
+      "balasan": "Kak, harga promo & voucher gratis ongkir terbaru bisa langsung dicek di keranjang kuning ya."
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Material PVC lentur dengan sol anti slip supaya tidak licin saat melangkah kak."
+      "balasan": "Spesifikasi lengkap, varian warna, dan ulasan pembeli sudah ada di keranjang kuning ya kak."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah dan sesuaikan ukuran sepatu kakak ya."
+      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih varian yang ready ya kak."
     }
   ],
   "logs": [
+    "[10:14:36 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716765786072795156) (Mini Powerbank Magnetic Wireless 10000mAh).",
+    "[10:14:30 WIB] Bima merender video 1080x1920 60fps: Multi-Scene Produk Nyata 60FPS (Format GOOGLE_FLOW_COOKIES_JSON tidak valid).",
+    "[10:13:52 WIB] Vina memilih [Gadget & Aksesoris] 'Mini Powerbank Magnetic Wireless 10000mAh' (Katalog Dinamis Anti-Duplikat).",
+    "[10:13:50 WIB] Shift otomatis dimulai — Vina mencari produk baru yang belum pernah tayang.",
     "[09:53:37 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716760273650092040) (Cover Sepatu Hujan PVC Anti Slip).",
     "[09:53:32 WIB] Bima merender video 1080x1920 60fps menggunakan: Smooth Ken Burns 60FPS (Aset/Studio HD).",
     "[09:53:03 WIB] Vina memilih [Aksesoris & Perlengkapan Hujan] 'Cover Sepatu Hujan PVC Anti Slip'.",

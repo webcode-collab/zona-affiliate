@@ -1,61 +1,66 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-08 11:27:12 WIB",
+  "last_updated": "2026-12-08 18:33:16 WIB",
   "active_work": 0,
-  "total_drafts": 8,
+  "total_drafts": 9,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
     "Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow",
     "Kabel Data Fast Charging 3-in-1 Braided Nylon",
-    "Lip Tint Jelly Glossy Tahan Lama Anti Luntur"
+    "Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
+    "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
+      "title": "[Perawatan & Kecantikan] Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+    },
+    {
+      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Gadget & Aksesoris HP] Kabel Data Fast Charging 3-in-1 Braided Nylon",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 10% - 15% • 720p 30fps"
     },
     {
       "title": "[Skincare & Perawatan Diri] Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
-    },
-    {
-      "title": "[Fashion & Lifestyle] Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Lip Tint Jelly Glossy Tahan Lama Anti Luntur (Kecantikan & Perawatan Diri)",
+    "product_name": "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah (Perawatan & Kecantikan)",
     "delivery_status": "Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi)",
-    "caption": "Bikin bibir kamu kelihatan sehat, plump, dan glowing seharian tanpa bikin kering! Formulanya super ringan dan tahan lama banget dipakai makan. Yuk check out sekarang sebelum kehabisan warna favoritmu! #liptintviral #liptintlokal #makeupnatural #racuntiktok"
+    "caption": "Rahasia kulit plumpy dan bebas bruntusan tanpa bikin kantong bolong! Tekstur watery gel dingin gampang meresap bikin skin barrier auto sehat glowing. Checkout sekarang sebelum kehabisan harga flash sale! #skincareviral #racuntiktokshop #skinbarrier #moisturizerviral"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon jadi 30 ribuan aja Kak dari harga normal 60 ribu!"
+      "balasan": "Lagi ada promo diskon heboh plus gratis ongkir kak, langsung amankan di keranjang kuning ya!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 3.5ml dengan formula jelly gloss yang ringan di bibir."
+      "balasan": "Isi 30g dengan formula 5X Ceramide dan Centella Asiatica, tekstur gel dingin tanpa rasa lengket."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya Kak, pilih warna yang disukai!"
+      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini, pilih varian lalu tap checkout sekarang!"
     }
   ],
   "logs": [
+    "[18:33:13 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah).",
+    "[18:33:12 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[18:29:13 WIB] Vina memilih [Perawatan & Kecantikan] 'Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[18:24:48 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[11:27:09 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Lip Tint Jelly Glossy Tahan Lama Anti Luntur).",
     "[11:27:08 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[11:23:11 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Anti Luntur' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -81,11 +86,7 @@
     "[09:53:03 WIB] Vina memilih [Aksesoris & Perlengkapan Hujan] 'Cover Sepatu Hujan PVC Anti Slip'.",
     "[09:53:03 WIB] Shift otomatis dimulai — Vina riset tren produk & prompt Google Flow.",
     "[09:51:30 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716760039612794888) (Serum & Skincare Barrier Hydrating).",
-    "[09:51:23 WIB] Bima merender video 1080x1920 60fps menggunakan: Smooth Ken Burns 60FPS (Aset/Studio HD).",
-    "[09:50:57 WIB] Vina memilih [Beauty & Skincare] 'Serum & Skincare Barrier Hydrating'.",
-    "[09:50:57 WIB] Shift otomatis dimulai — Vina riset tren produk & prompt Google Flow.",
-    "[09:24:34 WIB] Maya & Tio selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716752864428935175) (Cover Sepatu Hujan PVC Anti Slip).",
-    "[09:24:20 WIB] Vina memilih [Aksesoris & Perlengkapan Hujan] 'Cover Sepatu Hujan PVC Anti Slip' (skor 92)."
+    "[09:51:23 WIB] Bima merender video 1080x1920 60fps menggunakan: Smooth Ken Burns 60FPS (Aset/Studio HD)."
   ],
   "crew": {
     "nara": {

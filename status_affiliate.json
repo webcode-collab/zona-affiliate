@@ -1,54 +1,58 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-08 09:24:38 WIB",
+  "last_updated": "2026-12-08 09:51:33 WIB",
   "active_work": 0,
-  "total_drafts": 1,
+  "total_drafts": 2,
   "watchlist": [
     {
       "title": "[Home & Living] Lampu LED Sensor Gerak & Meja Estetik",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5225,
-      "dub_type": "Komisi 12% - 18% • 9:16 ID"
+      "engagement_score": 5280,
+      "dub_type": "Komisi 12% - 18% • Google Flow 60fps"
     },
     {
       "title": "[Beauty & Skincare] Serum & Skincare Barrier Hydrating",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5170,
-      "dub_type": "Komisi 15% - 20% • 9:16 ID"
+      "engagement_score": 5225,
+      "dub_type": "Komisi 15% - 20% • Google Flow 60fps"
     },
     {
       "title": "[Fashion & Perlengkapan Hujan] Jas Hujan Gamis Syari Anti Rembes",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5115,
-      "dub_type": "Komisi 12% - 15% • 9:16 ID"
+      "dub_type": "Komisi 12% - 15% • Google Flow 60fps"
     },
     {
-      "title": "[Home & Living] Organizer & Perlengkapan Rumah Minimalis",
+      "title": "[Aksesoris & Perlengkapan Hujan] Cover Sepatu Hujan PVC Anti Slip",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5115,
-      "dub_type": "Komisi 10% - 18% • 9:16 ID"
+      "engagement_score": 5060,
+      "dub_type": "Komisi 10% - 15% • Google Flow 60fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Cover Sepatu Hujan PVC Anti Slip (Aksesoris & Perlengkapan Hujan)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716752864428935175)",
-    "caption": "Selamatkan sepatumu dari becek dan hujan deras! Cover sepatu PVC tebal anti slip, tinggal slup langsung aman. Klik keranjang kuning! #coversepatu #perlengkapanhujan #racuntiktok #tiktokaffiliate Cocok buat stok harian di rumah. Ambil promo gratis ongkirnya di keranjang kuning kiri bawah sekarang!"
+    "product_name": "Serum & Skincare Barrier Hydrating (Beauty & Skincare)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716760039612794888)",
+    "caption": "Wajib masuk rutin harian buat jaga kelembapan kulit! Cek keranjang kuning sebelum kehabisan promo. #skincare #perawatanwajah #beautyfyp #racuntiktok Cek detail & promo paketnya di keranjang kuning sekarang juga!"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Detail harga & voucher aktif ada di keranjang kuning kiri bawah ya kak, silakan dicek."
+      "balasan": "Untuk harga satuan atau bundling promo bisa langsung lihat di keranjang kuning ya kak."
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Material PVC lentur dengan sol anti slip supaya tidak licin saat melangkah kak."
+      "balasan": "Cocok dipakai rutin pagi dan malam, pastikan sesuaikan dengan kebutuhan kulit kakak ya."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah dan sesuaikan ukuran sepatu kakak ya."
+      "balasan": "Klik keranjang kuning di pojok kiri bawah untuk melihat varian dan stok terbarunya kak."
     }
   ],
   "logs": [
+    "[09:51:30 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716760039612794888) (Serum & Skincare Barrier Hydrating).",
+    "[09:51:23 WIB] Bima merender video 1080x1920 60fps menggunakan: Smooth Ken Burns 60FPS (Aset/Studio HD).",
+    "[09:50:57 WIB] Vina memilih [Beauty & Skincare] 'Serum & Skincare Barrier Hydrating'.",
+    "[09:50:57 WIB] Shift otomatis dimulai — Vina riset tren produk & prompt Google Flow.",
     "[09:24:34 WIB] Maya & Tio selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716752864428935175) (Cover Sepatu Hujan PVC Anti Slip).",
     "[09:24:20 WIB] Vina memilih [Aksesoris & Perlengkapan Hujan] 'Cover Sepatu Hujan PVC Anti Slip' (skor 92).",
     "[09:24:20 WIB] Shift otomatis dimulai — Vina melakukan riset & pembaruan katalog.",

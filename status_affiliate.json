@@ -1,58 +1,63 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-08 10:24:35 WIB",
+  "last_updated": "2026-12-08 11:06:25 WIB",
   "active_work": 0,
-  "total_drafts": 5,
+  "total_drafts": 6,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
-    "Jersey Retro Kolaborasi Persib x Klasik Sepakbola"
+    "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
+    "Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow"
   ],
   "watchlist": [
     {
-      "title": "[Fashion & Lifestyle] Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
+      "title": "[Skincare & Perawatan Diri] Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
-      "dub_type": "Komisi 12% - 18% • 60fps"
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+    },
+    {
+      "title": "[Fashion & Lifestyle] Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Gadget & Aksesoris] Mini Powerbank Magnetic Wireless 10000mAh",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
-      "dub_type": "Komisi 10% - 15% • 60fps"
+      "engagement_score": 4900,
+      "dub_type": "Komisi 10% - 15% • 720p 30fps"
     },
     {
       "title": "[Fashion & Perlengkapan Hujan] Jas Hujan Gamis Syari Anti Rembes",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 15% • 60fps"
-    },
-    {
-      "title": "[Aksesoris & Perlengkapan Hujan] Cover Sepatu Hujan PVC Anti Slip",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 10% - 15% • 60fps"
+      "dub_type": "Komisi 12% - 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Jersey Retro Kolaborasi Persib x Klasik Sepakbola (Fashion & Lifestyle)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716768535812474901)",
-    "caption": "Tampil keren dan berkelas dengan jersey retro edisi spesial. Kualitas bahan adem dan nyaman dipakai harian! #PersibBandung #JerseyRetro #ShopTokopedia #TrendTikTok"
+    "product_name": "Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow (Skincare & Perawatan Diri)",
+    "delivery_status": "Gagal init draft TikTok: spam_risk_too_many_pending_share",
+    "caption": "Solusi praktis perlindungan maksimal dari sinar UV setiap hari tanpa bikin wajah lengket. Wajib punya di tas kamu! #sunscreenviral #racuntiktok #skincareharian #fyp"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon spesial jadi Rp149.000 saja Kak dari harga normal Rp250.000!"
+      "balasan": "Lagi diskon flash sale hari ini jadi Rp49.000 saja kak, yuk gercep!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Tersedia ukuran S sampai XXL dengan bahan Dri-Fit premium yang adem dan menyerap keringat."
+      "balasan": "Isi bersih 60ml, aman untuk semua jenis kulit, sudah BPOM."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya Kak, pilih ukuran lalu selesaikan pembayaran!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya kak, lalu pilih metode pembayaran!"
     }
   ],
   "logs": [
+    "[11:06:22 WIB] Maya selesai: Gagal init draft TikTok: spam_risk_too_many_pending_share (Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow).",
+    "[11:06:21 WIB] Bima merender video 720x1280 30fps: Video Promosi 3 Babak 720p 30FPS (Input prompt Google Flow tidak muncul (Halaman: Google Flow - AI Creative Stud)).",
+    "[11:06:02 WIB] Vina memilih [Skincare & Perawatan Diri] 'Sunscreen Spray SPF 50+ PA++++ Anti UV Instant Glow' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[11:05:59 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[10:24:31 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716768535812474901) (Jersey Retro Kolaborasi Persib x Klasik Sepakbola).",
     "[10:24:28 WIB] Bima merender video 1080x1920 60fps: Multi-Scene Produk Nyata 60FPS (Google Flow timeout menunggu video selesai dirender).",
     "[10:20:06 WIB] Vina memilih [Fashion & Lifestyle] 'Jersey Retro Kolaborasi Persib x Klasik Sepakbola' (Gemini (gemini-3.5-flash-lite) + Google Trends ID).",

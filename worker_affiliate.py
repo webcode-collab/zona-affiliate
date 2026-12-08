@@ -4,6 +4,7 @@ import glob
 import json
 import os
 import random
+import shutil
 import subprocess
 import time
 import urllib.parse
@@ -140,6 +141,55 @@ KATALOG_DEFAULT = [
     },
 ]
 
+KANDIDAT_PRODUK_OTOMATIS = [
+    {
+        "kode": "KTP-06",
+        "kategori": "Fashion & Perlengkapan Hujan",
+        "nama": "Ponco & Tas Anti Air Komuter",
+        "kata_kunci_aset": "hujan",
+        "query_video": "commuter umbrella rain city street",
+        "skor_pencarian": 92,
+        "komisi_est": "12% - 16%",
+        "hooks": [
+            "Berangkat kerja atau kuliah pas gerimis sering bikin tas laptop lembap? Ini solusi praktis yang wajib disiapin!",
+            "Anti repot pas cuaca tiba-tiba berubah! Perlengkapan hujan ringkas yang muat masuk tas harian.",
+        ],
+        "cta": "Klik keranjang kuning di kiri bawah sebelum stok promo menipis!",
+        "caption": (
+            "Siap hadapi cuaca tak menentu tanpa bikin aktivitas terhambat. Cek "
+            "keranjang kuning sekarang! #perlengkapanhujan #komuter #racuntiktok #fyp"
+        ),
+        "balasan_komentar": {
+            "harga_promo": "Harga & voucher promo aktif bisa dicek langsung di keranjang kuning ya kak.",
+            "ukuran_bahan": "Bahan tahan air dan mudah dilipat saat tidak digunakan kak.",
+            "cara_order": "Klik keranjang kuning di pojok kiri bawah lalu pilih varian yang tersedia ya kak.",
+        },
+    },
+    {
+        "kode": "DPR-07",
+        "kategori": "Home & Living",
+        "nama": "Lampu LED Sensor Gerak & Meja Estetik",
+        "kata_kunci_aset": "lampu",
+        "query_video": "warm ambient desk lamp room aesthetic",
+        "skor_pencarian": 93,
+        "komisi_est": "12% - 18%",
+        "hooks": [
+            "Sudut kamar atau lemari gelap bikin susah cari barang malam hari? Pasang lampu praktis ini tanpa ribet kabel!",
+            "Cahaya hangat yang bikin suasana ruangan langsung beda—cek detailnya di keranjang kuning.",
+        ],
+        "cta": "Amankan harga promonya di keranjang kuning sekarang!",
+        "caption": (
+            "Pencahayaan praktis bikin ruangan makin nyaman dan estetik. Cek keranjang "
+            "kuning sebelum kehabisan! #lampuled #dekorrumah #racuntiktok #shoptokopedia"
+        ),
+        "balasan_komentar": {
+            "harga_promo": "Cek harga promo dan gratis ongkir langsung di keranjang kuning ya kak.",
+            "ukuran_bahan": "Ringkas, praktis dipasang, dan nyaman untuk penggunaan harian di rumah kak.",
+            "cara_order": "Klik keranjang kuning kiri bawah video ini untuk checkout ya kak.",
+        },
+    },
+]
+
 
 def waktu_wib() -> datetime:
     return datetime.now(WIB)
@@ -149,7 +199,7 @@ def load_catalog() -> list[dict]:
     if not os.path.exists(CATALOG_FILE):
         with open(CATALOG_FILE, "w", encoding="utf-8") as f:
             json.dump(KATALOG_DEFAULT, f, ensure_ascii=False, indent=2)
-        return list(KATALOG_DEFAULT)
+        return [dict(item) for item in KATALOG_DEFAULT]
     try:
         with open(CATALOG_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
@@ -157,7 +207,79 @@ def load_catalog() -> list[dict]:
                 return data
     except Exception:
         pass
-    return list(KATALOG_DEFAULT)
+    return [dict(item) for item in KATALOG_DEFAULT]
+
+
+def save_catalog(katalog: list[dict]) -> None:
+    with open(CATALOG_FILE, "w", encoding="utf-8") as f:
+        json.dump(katalog, f, ensure_ascii=False, indent=2)
+
+
+def riset_produk_otomatis(katalog: list[dict], state: dict) -> tuple[list[dict], dict]:
+    """
+    Vina melakukan riset otomatis: memperbarui skor tren dinamis dan menambahkan
+    kandidat produk baru secara berkala ke katalog jika belum ada.
+    """
+    diperbarui = [dict(item) for item in katalog]
+    kode_ada = {item.get("kode") for item in diperbarui}
+
+    # Sesekali tambahkan kandidat baru agar katalog terus berkembang otomatis
+    kandidat_baru = [c for c in KANDIDAT_PRODUK_OTOMATIS if c.get("kode") not in kode_ada]
+    if kandidat_baru and random.random() < 0.5:
+        tambahan = dict(random.choice(kandidat_baru))
+        diperbarui.append(tambahan)
+
+    # Perbarui skor pencarian secara dinamis (rentang wajar 85..99)
+    for item in diperbarui:
+        skor_awal = int(item.get("skor_pencarian", 90))
+        delta = random.choice([-2, -1, 0, 1, 2, 3])
+        item["skor_pencarian"] = max(85, min(99, skor_awal + delta))
+
+    save_catalog(diperbarui)
+    teratas = sorted(diperbarui, key=lambda x: int(x.get("skor_pencarian", 0)), reverse=True)[:4]
+    state["watchlist"] = [
+        {
+            "title": f"[{p.get('kategori', 'Umum')}] {p['nama']}",
+            "url": "https://webcode-collab.github.io/zona-affiliate/",
+            "engagement_score": int(p.get("skor_pencarian", 85)) * 55,
+            "dub_type": f"Komisi {p.get('komisi_est', '10%')} • 9:16 ID",
+        }
+        for p in teratas
+    ]
+
+    bobot = [max(int(item.get("skor_pencarian", 80)), 10) for item in diperbarui]
+    produk_terpilih = dict(random.choices(diperbarui, weights=bobot, k=1)[0])
+    return diperbarui, produk_terpilih
+
+
+def susun_naskah_dinamis(produk: dict) -> tuple[str, str, list[dict]]:
+    """
+    Tio menyusun variasi hook, caption, dan draf balasan komentar secara otomatis.
+    """
+    hooks_dasar = list(produk.get("hooks") or [])
+    angle_tambahan = [
+        f"Lagi banyak dicari! {produk['nama']} ({produk.get('kategori', 'Produk Pilihan')}) bikin aktivitas makin praktis.",
+        f"Stop scroll dulu! Kalau kamu butuh solusi {produk.get('kategori', 'harian')}, {produk['nama']} ini layak dicek.",
+    ]
+    kandidat_hook = hooks_dasar + angle_tambahan
+    hook_terpilih = random.choice(kandidat_hook)
+
+    cta = produk.get("cta", "Cek keranjang kuning sekarang!")
+    caption_dasar = produk.get("caption", produk["nama"])
+    penutup_variasi = [
+        "Stok & promo bisa berubah sewaktu-waktu.",
+        "Cocok buat stok harian di rumah.",
+        "Banyak yang checkout sebelum promo selesai.",
+    ]
+    caption_final = f"{caption_dasar} {random.choice(penutup_variasi)} {cta}".strip()
+
+    balasan_map = produk.get("balasan_komentar") or {}
+    draf_komentar = [
+        {"topik": "Harga & Promo", "balasan": balasan_map.get("harga_promo", "Cek promo & harga di keranjang kuning ya kak.")},
+        {"topik": "Detail & Varian", "balasan": balasan_map.get("ukuran_bahan", "Detail bahan/varian ada di deskripsi keranjang kuning ya kak.")},
+        {"topik": "Cara Checkout", "balasan": balasan_map.get("cara_order", "Klik keranjang kuning di kiri bawah video lalu checkout ya kak.")},
+    ]
+    return hook_terpilih, caption_final, draf_komentar
 
 
 def push_live_status() -> None:
@@ -263,14 +385,9 @@ async def buat_suara_promo_id(teks_naskah: str, audio_out: str) -> None:
 
 
 def ambil_sumber_video_internet(produk: dict, raw_clip_out: str) -> tuple[bool, str]:
-    """
-    Mencari dan mengunduh klip video relevan dari internet sesuai produk.
-    Menggunakan Pexels Video API jika PEXELS_API_KEY tersedia, atau mencoba yt-dlp jika terpasang.
-    """
     query = produk.get("query_video") or f"{produk.get('nama', '')} product"
     pexels_key = os.environ.get("PEXELS_API_KEY", "").strip()
 
-    # 1. Coba Pexels Video API jika kunci tersedia
     if pexels_key:
         try:
             r = requests.get(
@@ -298,7 +415,6 @@ def ambil_sumber_video_internet(produk: dict, raw_clip_out: str) -> tuple[bool, 
         except Exception as e:
             print(f"[Info Pexels] {e}", flush=True)
 
-    # 2. Coba yt-dlp jika terpasang di environment
     try:
         check_yt = subprocess.run(["yt-dlp", "--version"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if check_yt.returncode == 0:
@@ -413,20 +529,35 @@ def buat_frame_vertikal_9_16(produk: dict, hook_teks: str, frame_out: str) -> No
     frame.convert("RGB").save(frame_out, quality=92)
 
 
+def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
+    if not os.path.isdir(TEMP_DIR):
+        return
+    for nama in os.listdir(TEMP_DIR):
+        jalur = os.path.join(TEMP_DIR, nama)
+        if simpan_file and os.path.abspath(jalur) == os.path.abspath(simpan_file):
+            continue
+        try:
+            if os.path.isfile(jalur) or os.path.islink(jalur):
+                os.unlink(jalur)
+            elif os.path.isdir(jalur):
+                shutil.rmtree(jalur)
+        except Exception:
+            pass
+
+
 def render_video_bima(produk: dict, hook_teks: str, video_out: str) -> str:
     os.makedirs(TEMP_DIR, exist_ok=True)
     audio_path = os.path.join(TEMP_DIR, f"voice_{produk['kode']}.mp3")
     raw_clip_path = os.path.join(TEMP_DIR, f"webclip_{produk['kode']}.mp4")
     frame_path = os.path.join(TEMP_DIR, f"frame_{produk['kode']}.jpg")
 
-    naskah_suara = f"{hook_teks} {produk['cta']}"
+    naskah_suara = f"{hook_teks} {produk.get('cta', '')}".strip()
     asyncio.run(buat_suara_promo_id(naskah_suara, audio_path))
 
     ada_klip_web, info_sumber = ambil_sumber_video_internet(produk, raw_clip_path)
     print(f"[Bima Sumber Video] {info_sumber}", flush=True)
 
     if ada_klip_web and os.path.exists(raw_clip_path):
-        # Crop/scale klip internet menjadi vertikal 9:16 (1080x1920) dan padukan dengan suara promo
         vf_filter = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
         cmd = [
             "ffmpeg", "-y",
@@ -440,6 +571,7 @@ def render_video_bima(produk: dict, hook_teks: str, video_out: str) -> str:
             video_out,
         ]
         subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        bersihkan_temp_lama(simpan_file=video_out)
         return video_out
 
     buat_frame_vertikal_9_16(produk, hook_teks, frame_path)
@@ -454,6 +586,7 @@ def render_video_bima(produk: dict, hook_teks: str, video_out: str) -> str:
         video_out,
     ]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    bersihkan_temp_lama(simpan_file=video_out)
     return video_out
 
 
@@ -546,52 +679,34 @@ def kirim_draft_ke_tiktok_maya(video_path: str, caption_teks: str) -> str:
         return f"Error kirim draft TikTok: {e}"
 
 
-def jalankan_shift_affiliate() -> None:
+def jalankan_shift_affiliate(sync_github: bool = True) -> None:
     state = load_state()
-    katalog = load_catalog()
+    katalog_awal = load_catalog()
     state["active_work"] = 1
-    set_staf(state, "reza", "Monitoring", "Mengelola katalog lintas kategori & shift tim")
-    tambah_log(state, f"Shift dimulai — Vina meriset {len(katalog)} produk lintas kategori TikTok.", sync_github=True)
+    set_staf(state, "reza", "Monitoring", "Mengelola katalog lintas kategori & shift tim", sync_github=False)
+    tambah_log(state, "Shift otomatis dimulai — Vina melakukan riset & pembaruan katalog.", sync_github=False)
 
-    bobot = [max(int(item.get("skor_pencarian", 80)), 10) for item in katalog]
-    produk = random.choices(katalog, weights=bobot, k=1)[0]
-    hook_terpilih = random.choice(produk.get("hooks") or [f"Rekomendasi populer: {produk['nama']}!"])
+    set_staf(state, "vina", "Working", "Riset tren & memperbarui katalog produk...", sync_github=False)
+    katalog, produk = riset_produk_otomatis(katalog_awal, state)
+    set_staf(state, "vina", "Standby", f"Pilihan: {produk['nama'][:18]}...", sync_github=False)
+    tambah_log(
+        state,
+        f"Vina memilih [{produk.get('kategori', 'Umum')}] '{produk['nama']}' (skor {produk.get('skor_pencarian')}).",
+        sync_github=False,
+    )
 
-    set_staf(state, "vina", "Working", f"Riset {produk.get('kategori', 'Produk')}: {produk['nama'][:18]}...")
-    tambah_log(state, f"Vina memilih [{produk.get('kategori', 'Umum')}] '{produk['nama']}' & mengirim hook ke Bima.", sync_github=True)
-    time.sleep(1)
-
-    teratas = sorted(katalog, key=lambda x: int(x.get("skor_pencarian", 0)), reverse=True)[:4]
-    state["watchlist"] = [
-        {
-            "title": f"[{p.get('kategori', 'Umum')}] {p['nama']}",
-            "url": "https://webcode-collab.github.io/zona-affiliate/",
-            "engagement_score": int(p.get("skor_pencarian", 85)) * 55,
-            "dub_type": f"Komisi {p.get('komisi_est', '10%')} • 9:16 ID",
-        }
-        for p in teratas
-    ]
-    set_staf(state, "vina", "Standby", "Daftar produk lintas kategori siap")
-
-    set_staf(state, "tio", "Working", "Menyusun caption, CTA & draf balasan komentar")
-    caption_final = f"{produk['caption']} {produk.get('cta', 'Cek keranjang kuning!')}"
-    balasan_map = produk.get("balasan_komentar") or {}
-    draf_komentar = [
-        {"topik": "Harga & Promo", "balasan": balasan_map.get("harga_promo", "Cek promo & harga di keranjang kuning ya kak.")},
-        {"topik": "Detail & Varian", "balasan": balasan_map.get("ukuran_bahan", "Detail bahan/varian ada di deskripsi keranjang kuning ya kak.")},
-        {"topik": "Cara Checkout", "balasan": balasan_map.get("cara_order", "Klik keranjang kuning di kiri bawah video lalu checkout ya kak.")},
-    ]
+    set_staf(state, "tio", "Working", "Menyusun hook, caption, CTA & balasan komen...", sync_github=False)
+    hook_terpilih, caption_final, draf_komentar = susun_naskah_dinamis(produk)
     state["comment_replies"] = draf_komentar
-    set_staf(state, "tio", "Standby", "Caption & balasan komen siap")
+    set_staf(state, "tio", "Standby", "Naskah & balasan komen siap", sync_github=False)
 
     query_klip = produk.get("query_video") or produk["nama"]
-    set_staf(state, "bima", "Working", f"Mengambil video relevan ({query_klip[:20]})...")
-    tambah_log(state, f"Bima mengambil video relevan dari internet untuk '{produk['nama']}' & merakit 9:16...", sync_github=True)
+    set_staf(state, "bima", "Working", f"Mengambil video ({query_klip[:20]}) & render 9:16...", sync_github=False)
     video_hasil = os.path.join(TEMP_DIR, f"draft_{produk['kode']}.mp4")
     render_video_bima(produk, hook_terpilih, video_hasil)
-    set_staf(state, "bima", "Standby", "Video 9:16 selesai di-render")
+    set_staf(state, "bima", "Standby", "Video 9:16 selesai di-render", sync_github=False)
 
-    set_staf(state, "maya", "Working", "Mengelola produk & mengirim draf ke Inbox TikTok...")
+    set_staf(state, "maya", "Working", "Mengelola produk & mengirim draf ke TikTok...", sync_github=False)
     status_kirim = kirim_draft_ke_tiktok_maya(video_hasil, caption_final)
     state["total_drafts"] = int(state.get("total_drafts", 0)) + 1
     state["latest_promo"] = {
@@ -599,8 +714,7 @@ def jalankan_shift_affiliate() -> None:
         "delivery_status": status_kirim,
         "caption": caption_final,
     }
-    set_staf(state, "maya", "Standby", "Produk dikelola & draf dikirim")
-
+    set_staf(state, "maya", "Standby", "Produk dikelola & draf dikirim", sync_github=False)
     tambah_log(state, f"Maya & Tio selesai: {status_kirim} ({produk['nama']}).", sync_github=False)
 
     teks_komen_tg = "\n".join([f"• {item['topik']}: {item['balasan']}" for item in draf_komentar])
@@ -616,8 +730,31 @@ def jalankan_shift_affiliate() -> None:
     )
 
     state["active_work"] = 0
-    set_staf(state, "reza", "Monitoring", "Shift selesai — katalog & balasan komen siap", sync_github=True)
+    set_staf(state, "reza", "Monitoring", "Shift selesai — otomatis lanjut siklus berikutnya", sync_github=sync_github)
+
+
+def jalankan_otomatis_berkelanjutan() -> None:
+    """
+    Menjalankan tim AI secara terus-menerus sesuai interval (detik).
+    Atur AUTO_LOOP=false untuk menjalankan tepat 1 shift (cocok untuk cron job).
+    Atur SHIFT_INTERVAL_SECONDS (default: 1800 = 30 menit).
+    """
+    auto_loop = os.environ.get("AUTO_LOOP", "true").strip().lower() in ("1", "true", "yes", "on")
+    interval = max(10, int(os.environ.get("SHIFT_INTERVAL_SECONDS", "1800")))
+
+    if not auto_loop:
+        jalankan_shift_affiliate(sync_github=True)
+        return
+
+    while True:
+        try:
+            jalankan_shift_affiliate(sync_github=True)
+        except Exception as e:
+            state = load_state()
+            state["active_work"] = 0
+            tambah_log(state, f"Error pada shift otomatis: {e}", sync_github=False)
+        time.sleep(interval)
 
 
 if __name__ == "__main__":
-    jalankan_shift_affiliate()
+    jalankan_otomatis_berkelanjutan()

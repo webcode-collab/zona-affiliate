@@ -1,8 +1,8 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-09 06:55:21 WIB",
+  "last_updated": "2026-12-09 19:10:25 WIB",
   "active_work": 0,
-  "total_drafts": 10,
+  "total_drafts": 11,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
@@ -10,54 +10,59 @@
     "Kabel Data Fast Charging 3-in-1 Braided Nylon",
     "Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
     "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
-    "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori"
+    "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
+    "Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati"
   ],
   "watchlist": [
     {
-      "title": "[Perawatan & Kecantikan] Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
+      "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Perawatan & Kecantikan] Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
+      "title": "[Perawatan & Kecantikan] Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
+      "title": "[Perawatan & Kecantikan] Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Gadget & Aksesoris HP] Kabel Data Fast Charging 3-in-1 Braided Nylon",
+      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 10% - 15% • 720p 30fps"
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori (Perawatan & Kecantikan)",
-    "delivery_status": "Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi)",
-    "caption": "Udah gak zaman komedoan bikin gak pede! Clay mask stick mugwort ini praktis banget, tinggal putar dan oles langsung bersih tanpa bikin tangan kotor. Wajah langsung mulus bebas bruntusan! #racuntiktok #skincareviral #claymaskstick #mugwortmask"
+    "product_name": "Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati (Skincare & Perawatan Wajah)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7717275292011792405)",
+    "caption": "Bikin kulit cerah seketika dalam sekali semprot! Ampuh rontokkan daki dan sel kulit mati tanpa bikin iritasi. Yuk cobain sekarang! #exfoliatinggel #skincareviral #pembersihdaki #racuntiktok"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi ada flash sale diskon jadi 39 ribuan aja kak khusus checkout hari ini!"
+      "balasan": "Lagi promo flash sale kak, langsung cek keranjang kuning ya!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Netto 40g kak, formulasi Mugwort murni plus Salicylic Acid aman buat kulit berjerawat dan sensitif."
+      "balasan": "Isi 100ml, tekstur gel lembut aman untuk semua jenis kulit."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Langsung klik keranjang kuning di pojok kiri bawah video ini buat klaim voucher gratis ongkir ya kak!"
+      "balasan": "Klik keranjang kuning di bawah video ini lalu pilih warna atau variasi yang diinginkan."
     }
   ],
   "logs": [
+    "[19:10:22 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7717275292011792405) (Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati).",
+    "[19:10:16 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[19:06:17 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[19:06:07 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[06:55:18 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori).",
     "[06:55:17 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[06:51:19 WIB] Vina memilih [Perawatan & Kecantikan] 'Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori' (Riset Pasar Aktif (gemini-3.8-flash)).",
@@ -83,11 +88,7 @@
     "[10:20:06 WIB] Vina memilih [Fashion & Lifestyle] 'Jersey Retro Kolaborasi Persib x Klasik Sepakbola' (Gemini (gemini-3.5-flash-lite) + Google Trends ID).",
     "[10:20:04 WIB] Shift otomatis dimulai — Vina mencari produk baru yang belum pernah tayang.",
     "[10:14:36 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716765786072795156) (Mini Powerbank Magnetic Wireless 10000mAh).",
-    "[10:14:30 WIB] Bima merender video 1080x1920 60fps: Multi-Scene Produk Nyata 60FPS (Format GOOGLE_FLOW_COOKIES_JSON tidak valid).",
-    "[10:13:52 WIB] Vina memilih [Gadget & Aksesoris] 'Mini Powerbank Magnetic Wireless 10000mAh' (Katalog Dinamis Anti-Duplikat).",
-    "[10:13:50 WIB] Shift otomatis dimulai — Vina mencari produk baru yang belum pernah tayang.",
-    "[09:53:37 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7716760273650092040) (Cover Sepatu Hujan PVC Anti Slip).",
-    "[09:53:32 WIB] Bima merender video 1080x1920 60fps menggunakan: Smooth Ken Burns 60FPS (Aset/Studio HD)."
+    "[10:14:30 WIB] Bima merender video 1080x1920 60fps: Multi-Scene Produk Nyata 60FPS (Format GOOGLE_FLOW_COOKIES_JSON tidak valid)."
   ],
   "crew": {
     "nara": {

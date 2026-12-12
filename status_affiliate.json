@@ -1,8 +1,8 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-11 22:58:39 WIB",
+  "last_updated": "2026-12-12 22:14:43 WIB",
   "active_work": 0,
-  "total_drafts": 14,
+  "total_drafts": 15,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
@@ -14,54 +14,59 @@
     "Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati",
     "AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
     "Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
-    "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser"
+    "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
+    "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Riasan Wajah] Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
+      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
+      "title": "[Kecantikan & Riasan Wajah] Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Perawatan Tubuh & Kecantikan] AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
+      "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati",
+      "title": "[Perawatan Tubuh & Kecantikan] AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser (Kecantikan & Riasan Wajah)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718076003301705748)",
-    "caption": "Solusi sat-set tampil flawless tanpa ribet! Sekali tap langsung tutup bekas jerawat, tahan minyak seharian dan gak bikin dempul. Wajib checkout sekarang! ✨ #cushionviral #racuntiktokshop #makeupflawless #skincareviral"
+    "product_name": "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan (Perawatan Tubuh & Deodorant)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718436082320181269)",
+    "caption": "Tinggal semprot ketiak langsung kering, bebas bau seharian, dan makin cerah tanpa bikin baju kuning! Wajib stok sekarang mumpung lagi diskon. #deodorantspray #tawasalami #racuntiktokshop #perawatanketiak"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi flash sale diskon sampai 40% plus voucher gratis ongkir di keranjang kuning ya kak!"
+      "balasan": "Lagi flash sale diskon bundling cuma 20 ribuan per botol kak, buruan amankan sebelum kuota promonya habis!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Netto 15g dengan formula hybrid skincare, mengandung SPF 35 PA++++, Niacinamide, dan aman non-comedogenic."
+      "balasan": "Isi 100ml praktis dibawa bepergian, formula tawas cair alami tanpa alkohol, aman untuk kulit sensitif dan bumil."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Langsung klik keranjang kuning di pojok kiri bawah video, pilih shade yang sesuai kulitmu, lalu checkout!"
+      "balasan": "Langsung klik keranjang kuning di pojok kiri bawah video ini, pilih varian favoritmu dan selesaikan pembayarannya ya kak!"
     }
   ],
   "logs": [
+    "[22:14:39 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718436082320181269) (Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan).",
+    "[22:14:34 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[22:10:33 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[22:09:23 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[22:58:35 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718076003301705748) (Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser).",
     "[22:58:31 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[22:54:33 WIB] Vina memilih [Kecantikan & Riasan Wajah] 'Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser' (Riset Pasar Aktif (gemini-3.8-flash)).",
@@ -87,11 +92,7 @@
     "[18:29:13 WIB] Vina memilih [Perawatan & Kecantikan] 'Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[18:24:48 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[11:27:09 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Lip Tint Jelly Glossy Tahan Lama Anti Luntur).",
-    "[11:27:08 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[11:23:11 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Anti Luntur' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[11:23:07 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[11:15:10 WIB] Maya selesai: Gagal init draft TikTok: spam_risk_too_many_pending_share (Kabel Data Fast Charging 3-in-1 Braided Nylon).",
-    "[11:15:09 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Input prompt Flow tidak muncul (Google Flow - AI Creative))."
+    "[11:27:08 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

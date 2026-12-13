@@ -1,8 +1,8 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-12 22:14:43 WIB",
+  "last_updated": "2026-12-13 21:02:50 WIB",
   "active_work": 0,
-  "total_drafts": 15,
+  "total_drafts": 16,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
@@ -15,54 +15,59 @@
     "AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
     "Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
     "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
-    "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan"
+    "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
+    "Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit"
   ],
   "watchlist": [
     {
-      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
+      "title": "[Skincare & Kecantikan] Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Riasan Wajah] Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
+      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
+      "title": "[Kecantikan & Riasan Wajah] Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Perawatan Tubuh & Kecantikan] AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
+      "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan (Perawatan Tubuh & Deodorant)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718436082320181269)",
-    "caption": "Tinggal semprot ketiak langsung kering, bebas bau seharian, dan makin cerah tanpa bikin baju kuning! Wajib stok sekarang mumpung lagi diskon. #deodorantspray #tawasalami #racuntiktokshop #perawatanketiak"
+    "product_name": "Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit (Skincare & Kecantikan)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718788688318187526)",
+    "caption": "Cukup 10 detik makeup waterproof langsung lumer bersih tanpa sisa! Tekstur sherbet lembut gak bikin pori tersumbat atau mata pedih. Checkout pas flash sale biar hemat! #cleansingbalm #skincareviral #racuntiktokshop #makeupremover"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi flash sale diskon bundling cuma 20 ribuan per botol kak, buruan amankan sebelum kuota promonya habis!"
+      "balasan": "Lagi flash sale cuma 40 ribuan aja kak, langsung checkout sebelum voucher promo habis ya!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi 100ml praktis dibawa bepergian, formula tawas cair alami tanpa alkohol, aman untuk kulit sensitif dan bumil."
+      "balasan": "Isi 50gr tekstur sherbet to oil, mengandung Centella Asiatica dan Vitamin E aman buat kulit sensitif & berjerawat."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Langsung klik keranjang kuning di pojok kiri bawah video ini, pilih varian favoritmu dan selesaikan pembayarannya ya kak!"
+      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini dan klaim gratis ongkirnya sekarang!"
     }
   ],
   "logs": [
+    "[21:02:47 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718788688318187526) (Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit).",
+    "[21:02:45 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[20:58:45 WIB] Vina memilih [Skincare & Kecantikan] 'Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[20:57:14 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[22:14:39 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718436082320181269) (Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan).",
     "[22:14:34 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[22:10:33 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan' (Riset Pasar Aktif (gemini-3.8-flash)).",
@@ -88,11 +93,7 @@
     "[06:51:19 WIB] Vina memilih [Perawatan & Kecantikan] 'Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[06:50:32 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[18:33:13 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah).",
-    "[18:33:12 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[18:29:13 WIB] Vina memilih [Perawatan & Kecantikan] 'Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[18:24:48 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[11:27:09 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Lip Tint Jelly Glossy Tahan Lama Anti Luntur).",
-    "[11:27:08 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[18:33:12 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

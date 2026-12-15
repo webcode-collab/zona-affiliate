@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-826",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
+    "komisi_est": "12% - 18%",
+    "waktu_riset": "2026-12-16 02:55 WIB"
+  },
+  {
     "kode": "BEST-08",
     "kategori": "Kesehatan & Minuman",
     "nama": "Tumbler Stainless Vacuum 900ml dengan Sedotan",
@@ -195,26 +202,6 @@
       "harga_promo": "Cek harga flash sale atau voucher aktif langsung di keranjang kuning ya kak.",
       "ukuran_bahan": "Kompatibel untuk penggunaan harian dan mudah dibawa ke mana saja kak.",
       "cara_order": "Klik keranjang kuning di kiri bawah video ini untuk cek stok & detailnya ya kak."
-    }
-  },
-  {
-    "kode": "DPR-07",
-    "kategori": "Home & Living",
-    "nama": "Lampu LED Sensor Gerak & Meja Estetik",
-    "kata_kunci_aset": "lampu",
-    "query_video": "warm ambient desk lamp room aesthetic",
-    "skor_pencarian": 97,
-    "komisi_est": "12% - 18%",
-    "hooks": [
-      "Sudut kamar atau lemari gelap bikin susah cari barang malam hari? Pasang lampu praktis ini tanpa ribet kabel!",
-      "Cahaya hangat yang bikin suasana ruangan langsung beda—cek detailnya di keranjang kuning."
-    ],
-    "cta": "Amankan harga promonya di keranjang kuning sekarang!",
-    "caption": "Pencahayaan praktis bikin ruangan makin nyaman dan estetik. Cek keranjang kuning sebelum kehabisan! #lampuled #dekorrumah #racuntiktok #shoptokopedia",
-    "balasan_komentar": {
-      "harga_promo": "Cek harga promo dan gratis ongkir langsung di keranjang kuning ya kak.",
-      "ukuran_bahan": "Ringkas, praktis dipasang, dan nyaman untuk penggunaan harian di rumah kak.",
-      "cara_order": "Klik keranjang kuning kiri bawah video ini untuk checkout ya kak."
     }
   }
 ]

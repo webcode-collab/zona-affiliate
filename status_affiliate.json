@@ -1,8 +1,8 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-14 22:02:55 WIB",
+  "last_updated": "2026-12-16 02:59:43 WIB",
   "active_work": 0,
-  "total_drafts": 17,
+  "total_drafts": 18,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
@@ -17,54 +17,59 @@
     "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
     "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
     "Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit",
-    "Tumbler Stainless Vacuum 900ml dengan Sedotan"
+    "Tumbler Stainless Vacuum 900ml dengan Sedotan",
+    "Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata"
   ],
   "watchlist": [
     {
-      "title": "[Kesehatan & Minuman] Tumbler Stainless Vacuum 900ml dengan Sedotan",
+      "title": "[Kecantikan & Perawatan Diri] Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Skincare & Kecantikan] Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit",
+      "title": "[Kesehatan & Minuman] Tumbler Stainless Vacuum 900ml dengan Sedotan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
+      "title": "[Skincare & Kecantikan] Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Riasan Wajah] Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
+      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Tumbler Stainless Vacuum 900ml dengan Sedotan (Kesehatan & Minuman)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7719175301175150612)",
-    "caption": "Jangan tunggu stok habis—Tumbler Stainless Vacuum 900ml dengan Sedotan lagi banyak promo di keranjang kuning! Cek harga promo & gratis ongkir di keranjang kuning! #kesehatanminum #racuntiktok #shoptokopedia #tiktokaffiliate"
+    "product_name": "Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7719622289113008149)",
+    "caption": "Solusi sat-set buat pejuang begadang yang mau mata segar bebas kantung mata bengkak! Sensasi roll-on ademnya bikin rileks seketika. Checkout sekarang sebelum kehabisan voucher diskonnya! #racuntiktok #skincareviral #eyeserum #matapanda"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Kak, harga promo & voucher gratis ongkir terbaru bisa langsung dicek di keranjang kuning ya."
+      "balasan": "Lagi ada flash sale diskon hemat cuma 30 ribuan aja kak, buruan co sebelum harga naik!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Spesifikasi lengkap, varian, dan ribuan ulasan pembeli sudah ada di keranjang kuning ya kak."
+      "balasan": "Isi 15ml dengan kandungan Caffeine, 3D Peptide, Niacinamide, plus aplikator triple roller stainless steel dingin."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih varian yang ready ya kak."
+      "balasan": "Langsung klik logo keranjang kuning di pojok kiri bawah video ini ya kak buat dapetin promo gratis ongkirnya!"
     }
   ],
   "logs": [
+    "[02:59:40 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7719622289113008149) (Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata).",
+    "[02:59:38 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[02:55:26 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[02:55:02 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[22:02:51 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7719175301175150612) (Tumbler Stainless Vacuum 900ml dengan Sedotan).",
     "[22:02:48 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[21:58:49 WIB] Vina memilih [Kesehatan & Minuman] 'Tumbler Stainless Vacuum 900ml dengan Sedotan' (Database Produk Terlaris ID).",
@@ -90,11 +95,7 @@
     "[10:48:30 WIB] Vina memilih [Perawatan Tubuh & Kecantikan] 'AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[10:48:13 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[19:10:22 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7717275292011792405) (Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati).",
-    "[19:10:16 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[19:06:17 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[19:06:07 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[06:55:18 WIB] Maya selesai: Limit Pending Draft TikTok Sandbox (bersihkan draf pending di akun TikTok lalu coba lagi) (Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori).",
-    "[06:55:17 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[19:10:16 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

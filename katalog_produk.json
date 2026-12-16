@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-254",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-17 04:27 WIB"
+  },
+  {
     "kode": "TOP-542",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
@@ -169,26 +176,6 @@
       "harga_promo": "Untuk harga satuan atau bundling promo bisa langsung lihat di keranjang kuning ya kak.",
       "ukuran_bahan": "Cocok dipakai rutin pagi dan malam, pastikan sesuaikan dengan kebutuhan kulit kakak ya.",
       "cara_order": "Klik keranjang kuning di pojok kiri bawah untuk melihat varian dan stok terbarunya kak."
-    }
-  },
-  {
-    "kode": "HOM-04",
-    "kategori": "Home & Living",
-    "nama": "Organizer & Perlengkapan Rumah Minimalis",
-    "kata_kunci_aset": "rumah",
-    "query_video": "modern home interior organization tidy",
-    "skor_pencarian": 92,
-    "komisi_est": "10% - 18%",
-    "hooks": [
-      "Meja dan sudut rumah berantakan bikin mood turun? Solusi praktis biar ruangan langsung rapi dalam hitungan menit!",
-      "Barang kecil receh yang bikin rumah auto estetik dan efisien—wajib banget punya di rumah!"
-    ],
-    "cta": "Klik keranjang kuning di bawah buat amankan harga promonya!",
-    "caption": "Bikin rumah lebih rapi dan nyaman tanpa makan banyak tempat. Cek keranjang kuning sekarang! #homeorganizer #dekorasirumah #perlengkapanrumah #fyp",
-    "balasan_komentar": {
-      "harga_promo": "Harga promo dan ongkir bisa langsung dicek lewat keranjang kuning di video ini ya kak.",
-      "ukuran_bahan": "Desain ringkas dan kokoh untuk pemakaian harian di rumah maupun meja kerja kak.",
-      "cara_order": "Silakan klik keranjang kuning kiri bawah lalu checkout sesuai varian yang diinginkan kak."
     }
   }
 ]

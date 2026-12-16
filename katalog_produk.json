@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-542",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-16 18:58 WIB"
+  },
+  {
     "kode": "TOP-826",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
@@ -182,26 +189,6 @@
       "harga_promo": "Harga promo dan ongkir bisa langsung dicek lewat keranjang kuning di video ini ya kak.",
       "ukuran_bahan": "Desain ringkas dan kokoh untuk pemakaian harian di rumah maupun meja kerja kak.",
       "cara_order": "Silakan klik keranjang kuning kiri bawah lalu checkout sesuai varian yang diinginkan kak."
-    }
-  },
-  {
-    "kode": "TCH-05",
-    "kategori": "Gadget & Aksesoris HP",
-    "nama": "Aksesoris Charging & Audio Harian",
-    "kata_kunci_aset": "gadget",
-    "query_video": "smartphone desk setup tech accessories",
-    "skor_pencarian": 87,
-    "komisi_est": "8% - 14%",
-    "hooks": [
-      "Baterai HP sering nge-drop pas lagi mobilitas tinggi? Cek aksesoris praktis yang paling dicari anak muda & pekerja aktif!",
-      "Upgrade perlengkapan HP harian biar makin praktis, cepat, dan anti ribet ke mana-mana."
-    ],
-    "cta": "Lihat spesifikasi lengkap & promonya di keranjang kuning!",
-    "caption": "Aksesoris wajib buat teman aktivitas seharian. Klik keranjang kuning sebelum promonya berakhir! #aksesorishp #gadget #racuntiktok #fyp",
-    "balasan_komentar": {
-      "harga_promo": "Cek harga flash sale atau voucher aktif langsung di keranjang kuning ya kak.",
-      "ukuran_bahan": "Kompatibel untuk penggunaan harian dan mudah dibawa ke mana saja kak.",
-      "cara_order": "Klik keranjang kuning di kiri bawah video ini untuk cek stok & detailnya ya kak."
     }
   }
 ]

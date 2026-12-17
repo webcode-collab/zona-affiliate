@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-782",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
+    "komisi_est": "15% - 20%",
+    "waktu_riset": "2026-12-17 23:08 WIB"
+  },
+  {
     "kode": "TOP-778",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
@@ -143,26 +150,6 @@
       "harga_promo": "Kak, untuk harga & promo terbaru bisa langsung cek di keranjang kuning ya, sering ada potongan/gratis ongkir.",
       "ukuran_bahan": "Bahan tebal anti rembes dengan potongan lebar supaya nyaman dipakai di atas gamis/outer kak.",
       "cara_order": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih warna yang ready ya kak."
-    }
-  },
-  {
-    "kode": "CSP-02",
-    "kategori": "Aksesoris & Perlengkapan Hujan",
-    "nama": "Cover Sepatu Hujan PVC Anti Slip",
-    "kata_kunci_aset": "sepatu",
-    "query_video": "rainy street shoes puddle walking",
-    "skor_pencarian": 94,
-    "komisi_est": "10% - 15%",
-    "hooks": [
-      "Sepatu mahal rusak dan bau apek gara-gara kehujanan di jalan? Langsung bungkus pakai cover sepatu PVC anti slip ini!",
-      "Gak perlu nyeker lagi pas hujan deras! Cover sepatu hujan elastis dengan sol karet bergerigi, anti licin dan gampang dilipat."
-    ],
-    "cta": "Ambil promo gratis ongkirnya di keranjang kuning kiri bawah sekarang!",
-    "caption": "Selamatkan sepatumu dari becek dan hujan deras! Cover sepatu PVC tebal anti slip, tinggal slup langsung aman. Klik keranjang kuning! #coversepatu #perlengkapanhujan #racuntiktok #tiktokaffiliate",
-    "balasan_komentar": {
-      "harga_promo": "Detail harga & voucher aktif ada di keranjang kuning kiri bawah ya kak, silakan dicek.",
-      "ukuran_bahan": "Material PVC lentur dengan sol anti slip supaya tidak licin saat melangkah kak.",
-      "cara_order": "Tinggal klik keranjang kuning di bawah dan sesuaikan ukuran sepatu kakak ya."
     }
   }
 ]

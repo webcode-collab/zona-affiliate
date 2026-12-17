@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-778",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-17 13:44 WIB"
+  },
+  {
     "kode": "TOP-254",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
@@ -156,26 +163,6 @@
       "harga_promo": "Detail harga & voucher aktif ada di keranjang kuning kiri bawah ya kak, silakan dicek.",
       "ukuran_bahan": "Material PVC lentur dengan sol anti slip supaya tidak licin saat melangkah kak.",
       "cara_order": "Tinggal klik keranjang kuning di bawah dan sesuaikan ukuran sepatu kakak ya."
-    }
-  },
-  {
-    "kode": "SKN-03",
-    "kategori": "Beauty & Skincare",
-    "nama": "Serum & Skincare Barrier Hydrating",
-    "kata_kunci_aset": "skincare",
-    "query_video": "skincare routine serum glowing skin",
-    "skor_pencarian": 97,
-    "komisi_est": "15% - 20%",
-    "hooks": [
-      "Kulit wajah terasa kering, kusam, dan gampang rewel? Ini urutan skincare harian yang paling banyak dicari buat jaga skin barrier!",
-      "Rahasia kulit kelihatan lebih lembap dan segar tanpa ribet: cek detail produk perawatan wajah terlaris ini di keranjang kuning."
-    ],
-    "cta": "Cek detail & promo paketnya di keranjang kuning sekarang juga!",
-    "caption": "Wajib masuk rutin harian buat jaga kelembapan kulit! Cek keranjang kuning sebelum kehabisan promo. #skincare #perawatanwajah #beautyfyp #racuntiktok",
-    "balasan_komentar": {
-      "harga_promo": "Untuk harga satuan atau bundling promo bisa langsung lihat di keranjang kuning ya kak.",
-      "ukuran_bahan": "Cocok dipakai rutin pagi dan malam, pastikan sesuaikan dengan kebutuhan kulit kakak ya.",
-      "cara_order": "Klik keranjang kuning di pojok kiri bawah untuk melihat varian dan stok terbarunya kak."
     }
   }
 ]

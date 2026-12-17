@@ -1,8 +1,8 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-17 04:31:07 WIB",
+  "last_updated": "2026-12-17 13:48:08 WIB",
   "active_work": 0,
-  "total_drafts": 20,
+  "total_drafts": 21,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
@@ -20,54 +20,59 @@
     "Tumbler Stainless Vacuum 900ml dengan Sedotan",
     "Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
     "Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
-    "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur"
+    "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
+    "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
+      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
+      "title": "[Kecantikan & Perawatan Diri] Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
+      "title": "[Kecantikan & Perawatan Diri] Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Kesehatan & Minuman] Tumbler Stainless Vacuum 900ml dengan Sedotan",
+      "title": "[Kecantikan & Perawatan Diri] Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur (Kecantikan & Perawatan Diri)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720017534774282261)",
-    "caption": "Bibir tetap cantik seharian tanpa takut luntur meskipun pakai masker atau makan makanan berminyak! Yuk check out sekarang. #LipCreamViral #RacunTikTok #MakeupLokal #LipmatteTahanLama"
+    "product_name": "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720160361395324949)",
+    "caption": "Bikin bibir keliatan plump dan juicy seharian tanpa bikin kering! Formula ringannya nyaman banget dipakai ngampus atau nongkrong. Yuk check out sekarang sebelum kehabisan! #LipTintViral #LipTintJelly #RacunTikTok #MakeupLokal"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon jadi 30 ribuan aja kak dari harga normal 75 ribu!"
+      "balasan": "Lagi promo flash sale kak, dari harga normal langsung diskon spesial di keranjang kuning!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 4g, tekstur ringan creamy matte formula waterproof."
+      "balasan": "Isi bersih 3.5gr dengan formula gel glossy ringan yang melembapkan bibir."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik keranjang kuning di bawah video ini, pilih warna kesukaanmu ya kak!"
+      "balasan": "Tinggal klik keranjang kuning di pojok kiri bawah video ini ya kak, pilih warna favorit lalu checkout!"
     }
   ],
   "logs": [
+    "[13:48:04 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720160361395324949) (Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump).",
+    "[13:48:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[13:44:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[13:43:56 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[04:31:03 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720017534774282261) (Lip Cream Matte Transferproof Tahan Seharian Anti Luntur).",
     "[04:30:59 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[04:27:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Cream Matte Transferproof Tahan Seharian Anti Luntur' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -93,11 +98,7 @@
     "[22:10:33 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[22:09:23 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[22:58:35 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718076003301705748) (Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser).",
-    "[22:58:31 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[22:54:33 WIB] Vina memilih [Kecantikan & Riasan Wajah] 'Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[22:54:12 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[03:27:23 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7717774156468766741) (Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat).",
-    "[03:27:19 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[22:58:31 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

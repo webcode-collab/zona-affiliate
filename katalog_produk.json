@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-187",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-18 12:59 WIB"
+  },
+  {
     "kode": "TOP-782",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
@@ -131,25 +138,5 @@
     "nama": "Mini Powerbank Magnetic Wireless 10000mAh",
     "komisi_est": "10% - 15%",
     "waktu_riset": "2026-12-08 10:13 WIB"
-  },
-  {
-    "kode": "JHG-01",
-    "kategori": "Fashion & Perlengkapan Hujan",
-    "nama": "Jas Hujan Gamis Syari Anti Rembes",
-    "kata_kunci_aset": "gamis",
-    "query_video": "raincoat woman walking rain fashion",
-    "skor_pencarian": 92,
-    "komisi_est": "12% - 15%",
-    "hooks": [
-      "Musim hujan pakai gamis sering ribet dan bagian bawahnya basah kena cipratan? Coba pakai jas hujan model gamis ini!",
-      "Hujan deras tetap anggun dan kering total! Jas hujan gamis bahan tebal anti rembes, gak perlu takut rok atau gamis basah lagi."
-    ],
-    "cta": "Klik keranjang kuning di pojok kiri bawah sebelum warna favoritmu habis!",
-    "caption": "Musim hujan gak perlu takut gamis basah lagi! Bahan tebal, lebar, anti rembes sampai bawah. Cek keranjang kuning sekarang! #jashujangamis #fashionmuslimah #racuntiktok #shoptokopedia",
-    "balasan_komentar": {
-      "harga_promo": "Kak, untuk harga & promo terbaru bisa langsung cek di keranjang kuning ya, sering ada potongan/gratis ongkir.",
-      "ukuran_bahan": "Bahan tebal anti rembes dengan potongan lebar supaya nyaman dipakai di atas gamis/outer kak.",
-      "cara_order": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih warna yang ready ya kak."
-    }
   }
 ]

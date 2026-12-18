@@ -1,8 +1,8 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-17 23:12:42 WIB",
+  "last_updated": "2026-12-18 13:03:30 WIB",
   "active_work": 0,
-  "total_drafts": 22,
+  "total_drafts": 23,
   "used_products": [
     "Mini Powerbank Magnetic Wireless 10000mAh",
     "Jersey Retro Kolaborasi Persib x Klasik Sepakbola",
@@ -22,54 +22,59 @@
     "Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
     "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
     "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
-    "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur"
+    "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
+    "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
+      "title": "[Kecantikan & Perawatan Diri] Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% • 720p 30fps"
+    },
+    {
+      "title": "[Kecantikan & Perawatan Diri] Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
-      "dub_type": "Komisi 15% • 720p 30fps"
-    },
-    {
-      "title": "[Kecantikan & Perawatan Diri] Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
+      "title": "[Kecantikan & Perawatan Diri] Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur (Kecantikan & Perawatan Diri)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720306334629283861)",
-    "caption": "Bikin bulu mata badai seharian anti luntur walau kena air dan keringat! Wajib punya buat daily makeup kamu. #MaskaraWaterproof #MakeupViralTikTok #BuluMataLentik #RacunShopeeCheck"
+    "product_name": "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720518591921489926)",
+    "caption": "Kulit kembali sehat dan glowing cuma pakai moisturizer ini setiap hari! Wajib checkout sekarang sebelum kehabisan. #MoisturizerViral #SkinBarrierRepair #RacunTikTok #SkincareLokal"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon spesial hari ini jadi Rp39.000 aja Kak, buruan check out!"
+      "balasan": "Lagi diskon spesial jadi 40 ribuan aja Kak dari harga normal, yuk checkout sekarang!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 8ml dengan formula waterproof dan smudgeproof yang tahan seharian."
+      "balasan": "Isi bersih 30gr, tekstur gel ringan, BPOM dan aman untuk semua jenis kulit."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya Kak, bisa COD!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya Kak, lalu pilih metode pembayaran."
     }
   ],
   "logs": [
+    "[13:03:26 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720518591921489926) (Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering).",
+    "[13:03:23 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[12:59:24 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[12:59:22 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:12:38 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720306334629283861) (Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur).",
     "[23:12:34 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[23:08:39 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -95,11 +100,7 @@
     "[21:58:49 WIB] Vina memilih [Kesehatan & Minuman] 'Tumbler Stainless Vacuum 900ml dengan Sedotan' (Database Produk Terlaris ID).",
     "[21:58:43 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[21:02:47 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718788688318187526) (Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit).",
-    "[21:02:45 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[20:58:45 WIB] Vina memilih [Skincare & Kecantikan] 'Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[20:57:14 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[22:14:39 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7718436082320181269) (Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan).",
-    "[22:14:34 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[21:02:45 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

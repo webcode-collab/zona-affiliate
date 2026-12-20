@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-282",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-20 22:28 WIB"
+  },
+  {
     "kode": "TOP-100",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
@@ -131,12 +138,5 @@
     "nama": "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-08 18:29 WIB"
-  },
-  {
-    "kode": "TOP-315",
-    "kategori": "Kecantikan & Perawatan Diri",
-    "nama": "Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
-    "komisi_est": "15% - 20%",
-    "waktu_riset": "2026-12-08 11:23 WIB"
   }
 ]

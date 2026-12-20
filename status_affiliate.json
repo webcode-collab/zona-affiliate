@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-19 22:19:44 WIB",
+  "last_updated": "2026-12-20 12:51:07 WIB",
   "active_work": 0,
-  "total_drafts": 26,
+  "total_drafts": 27,
   "used_products": [
-    "Kabel Data Fast Charging 3-in-1 Braided Nylon",
     "Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
     "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
     "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
@@ -23,54 +22,59 @@
     "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
     "Kaos Kaki Jempol Muslimah Anti Licin Premium",
     "Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
-    "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap"
+    "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
+    "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur"
   ],
   "watchlist": [
     {
-      "title": "[Perawatan Tubuh & Skincare] Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
+      "title": "[Kecantikan & Perawatan Diri] Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Perawatan & Kecantikan Wajah] Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
+      "title": "[Perawatan Tubuh & Skincare] Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Pakaian & Innerwear] Kaos Kaki Jempol Muslimah Anti Licin Premium",
+      "title": "[Perawatan & Kecantikan Wajah] Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 16% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
+      "title": "[Pakaian & Innerwear] Kaos Kaki Jempol Muslimah Anti Licin Premium",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% • 720p 30fps"
+      "dub_type": "Komisi 12% - 16% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap (Perawatan Tubuh & Skincare)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721034712709449735)",
-    "caption": "Kulit belang bekas panas-panasan akhirnya rata lagi cuma pakai body serum viral ini! Tekstur ringan, cepat nyerap, dan wangi seharian. Checkout sekarang mumpung flash sale! #bodyserumviral #kulitbelang #mencerahkankulit #racuntiktokshop"
+    "product_name": "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721258974486284295)",
+    "caption": "Kunci makeup kamu biar stay seharian bebas kilap tanpa drama retak atau geser! #settingsprayviral #racuntiktokshop #makeupantigeser #skincareviral"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi flash sale hemat cuma 30 ribuan aja kak, buruan amankan sebelum harga normal!"
+      "balasan": "Lagi flash sale diskon 45% cuma 30 ribuan aja kak, langsung amankan sebelum harga normal!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 150ml kak, mengandung AHA Alpha Arbutin dan Niacinamide 5% sudah resmi BPOM."
+      "balasan": "Isi 100ml botol spray nano-mist halus, mengandung Centella Asiatica dan Niacinamide untuk mengontrol minyak."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Langsung klik ikon keranjang kuning di pojok kiri bawah video ini ya kak!"
+      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini dan klaim voucher gratis ongkirnya ya!"
     }
   ],
   "logs": [
+    "[12:51:04 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721258974486284295) (Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur).",
+    "[12:51:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[12:47:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[12:45:19 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[22:19:40 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721034712709449735) (Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap).",
     "[22:19:38 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[22:15:42 WIB] Vina memilih [Perawatan Tubuh & Skincare] 'Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap' (Riset Pasar Aktif (gemini-3.8-flash)).",
@@ -96,11 +100,7 @@
     "[13:44:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[13:43:56 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[04:31:03 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720017534774282261) (Lip Cream Matte Transferproof Tahan Seharian Anti Luntur).",
-    "[04:30:59 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[04:27:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Cream Matte Transferproof Tahan Seharian Anti Luntur' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[04:26:50 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[19:02:16 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7719870954729424897) (Sunscreen Spray SPF 50+ PA++++ Invisible White Cast).",
-    "[19:02:14 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[04:30:59 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

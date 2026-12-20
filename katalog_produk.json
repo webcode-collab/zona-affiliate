@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-100",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
+    "komisi_est": "12% - 18%",
+    "waktu_riset": "2026-12-20 12:47 WIB"
+  },
+  {
     "kode": "TOP-520",
     "kategori": "Perawatan Tubuh & Skincare",
     "nama": "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
@@ -131,12 +138,5 @@
     "nama": "Lip Tint Jelly Glossy Tahan Lama Anti Luntur",
     "komisi_est": "15% - 20%",
     "waktu_riset": "2026-12-08 11:23 WIB"
-  },
-  {
-    "kode": "BEST-07",
-    "kategori": "Gadget & Aksesoris HP",
-    "nama": "Kabel Data Fast Charging 3-in-1 Braided Nylon",
-    "komisi_est": "10% - 15%",
-    "waktu_riset": "2026-12-08 11:14 WIB"
   }
 ]

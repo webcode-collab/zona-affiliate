@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-404",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-21 13:32 WIB"
+  },
+  {
     "kode": "TOP-282",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
@@ -131,12 +138,5 @@
     "nama": "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-09 06:51 WIB"
-  },
-  {
-    "kode": "TOP-805",
-    "kategori": "Perawatan & Kecantikan",
-    "nama": "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
-    "komisi_est": "12% - 18%",
-    "waktu_riset": "2026-12-08 18:29 WIB"
   }
 ]

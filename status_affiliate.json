@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-20 22:32:40 WIB",
+  "last_updated": "2026-12-21 13:36:10 WIB",
   "active_work": 0,
-  "total_drafts": 28,
+  "total_drafts": 29,
   "used_products": [
-    "Moisturizer Gel Skin Barrier Ceramide Pencerah Wajah",
     "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
     "Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati",
     "AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
@@ -23,54 +22,59 @@
     "Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
     "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
     "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
-    "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan"
+    "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
+    "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
+      "title": "[Kecantikan & Perawatan Diri] Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
+      "title": "[Kecantikan & Perawatan Diri] Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Perawatan Tubuh & Skincare] Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
+      "title": "[Kecantikan & Perawatan Diri] Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Perawatan & Kecantikan Wajah] Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
+      "title": "[Perawatan Tubuh & Skincare] Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan (Kecantikan & Perawatan Diri)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721409170205100052)",
-    "caption": "Bikin kulit cerah seketika tanpa bikin iritasi! Wajib banget masukin skincare routine kamu sekarang juga. #PeelingGelViral #SkincareTikTok #PencerahKulit #RacunShopee"
+    "product_name": "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35 (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721642159903868934)",
+    "caption": "Bikin wajah mulus seketika tanpa ribet! Cushion viral ini nutup noda hitam seharian tapi tetap ringan di muka. Yuk amankan shade kamu sekarang sebelum kehabisan! #CushionViral #MakeupLokal #RacunShopeeCheck #TikTokShopIndonesia"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi ada promo diskon spesial jadi Rp38.000 saja kak, yuk langsung checkout!"
+      "balasan": "Lagi diskon spesial jadi 75 ribuan saja kak, yuk check out sekarang!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 100ml, tekstur gel lembut aman untuk semua jenis kulit wajah dan badan."
+      "balasan": "Tersedia 4 pilihan shade untuk kulit wanita Indonesia dengan formula ringan SPF 35."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya kak, lalu pilih metode pembayaran."
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya kak, lalu pilih shade yang pas!"
     }
   ],
   "logs": [
+    "[13:36:05 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721642159903868934) (Cushion Matte Coverage Tinggi Tahan Lama & SPF 35).",
+    "[13:36:01 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[13:32:06 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Cushion Matte Coverage Tinggi Tahan Lama & SPF 35' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[13:32:03 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[22:32:36 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721409170205100052) (Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan).",
     "[22:32:32 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[22:28:37 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -96,11 +100,7 @@
     "[12:59:24 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[12:59:22 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:12:38 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720306334629283861) (Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur).",
-    "[23:12:34 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[23:08:39 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[23:08:32 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[13:48:04 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720160361395324949) (Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump).",
-    "[13:48:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[23:12:34 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

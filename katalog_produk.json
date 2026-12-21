@@ -1,5 +1,12 @@
 [
   {
+    "kode": "BEST-10",
+    "kategori": "Laundry & Kebersihan",
+    "nama": "Parfum Laundry & Pelicin Pakaian Tahan Lama",
+    "komisi_est": "12% - 18%",
+    "waktu_riset": "2026-12-22 02:35 WIB"
+  },
+  {
     "kode": "TOP-404",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
@@ -131,12 +138,5 @@
     "nama": "Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati",
     "komisi_est": "15%",
     "waktu_riset": "2026-12-09 19:06 WIB"
-  },
-  {
-    "kode": "TOP-642",
-    "kategori": "Perawatan & Kecantikan",
-    "nama": "Mugwort Clay Mask Stick Pembersih Komedo & Pengecil Pori",
-    "komisi_est": "12% - 18%",
-    "waktu_riset": "2026-12-09 06:51 WIB"
   }
 ]

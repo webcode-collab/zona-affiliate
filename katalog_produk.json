@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-666",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-23 00:18 WIB"
+  },
+  {
     "kode": "TOP-165",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
@@ -131,12 +138,5 @@
     "nama": "Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-11 03:23 WIB"
-  },
-  {
-    "kode": "TOP-575",
-    "kategori": "Perawatan Tubuh & Kecantikan",
-    "nama": "AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
-    "komisi_est": "12% - 18%",
-    "waktu_riset": "2026-12-10 10:48 WIB"
   }
 ]

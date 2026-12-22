@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-22 14:12:00 WIB",
+  "last_updated": "2026-12-23 00:22:03 WIB",
   "active_work": 0,
-  "total_drafts": 31,
+  "total_drafts": 32,
   "used_products": [
-    "AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
     "Serum Retinol Anti Aging Pem 줄 Wajah Berjerawat",
     "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
     "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
@@ -23,54 +22,59 @@
     "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
     "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
     "Parfum Laundry & Pelicin Pakaian Tahan Lama",
-    "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam"
+    "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
+    "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
+      "title": "[Kecantikan & Perawatan Diri] Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Laundry & Kebersihan] Parfum Laundry & Pelicin Pakaian Tahan Lama",
+      "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
+      "dub_type": "Komisi 15% • 720p 30fps"
+    },
+    {
+      "title": "[Laundry & Kebersihan] Parfum Laundry & Pelicin Pakaian Tahan Lama",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% • 720p 30fps"
-    },
-    {
-      "title": "[Kecantikan & Perawatan Diri] Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam (Kecantikan & Perawatan Diri)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722022395900594196)",
-    "caption": "Bikin kulit glowing dan kencang cuma dalam beberapa minggu! Yuk check out sekarang sebelum kehabisan. #SerumRetinol #AntiAging #SkincareViral #RacunTikTok"
+    "product_name": "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722179674461521926)",
+    "caption": "Wajib punya buat kamu yang sering beraktivitas di luar ruangan! Tinggal semprot, langsung adem dan terlindungi maksimal dari sinar UV tanpa bikin makeup geser. #SunscreenSpray #SkincareViral #SunscreenLokal #RacunShopeeTikTok"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon 50% hari ini di keranjang kuning ya kak!"
+      "balasan": "Lagi diskon spesial jadi Rp45.000 saja kak dari harga normal Rp90.000, yuk langsung cek keranjang kuning!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 20ml, aman untuk pemula dan semua jenis kulit."
+      "balasan": "Isi 150ml, formula ringan, mudah meresap, tanpa whitecast, aman untuk semua jenis kulit."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya kak!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini, pilih varian yang diinginkan, lalu selesaikan pembayaran ya kak!"
     }
   ],
   "logs": [
+    "[00:22:00 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722179674461521926) (Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling).",
+    "[00:21:56 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[00:18:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[00:17:55 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[14:11:57 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722022395900594196) (Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam).",
     "[14:11:53 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[14:07:56 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -96,11 +100,7 @@
     "[22:15:42 WIB] Vina memilih [Perawatan Tubuh & Skincare] 'Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[22:14:39 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[12:54:17 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720888661759379464) (Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat).",
-    "[12:54:13 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[12:50:17 WIB] Vina memilih [Perawatan & Kecantikan Wajah] 'Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[12:48:25 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[23:03:03 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7720675113514977287) (Kaos Kaki Jempol Muslimah Anti Licin Premium).",
-    "[23:03:01 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[12:54:13 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

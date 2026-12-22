@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-165",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-22 14:07 WIB"
+  },
+  {
     "kode": "BEST-10",
     "kategori": "Laundry & Kebersihan",
     "nama": "Parfum Laundry & Pelicin Pakaian Tahan Lama",
@@ -131,12 +138,5 @@
     "nama": "AHA Body Serum Booster Pemutih Kulit Belang Cepat Meresap",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-10 10:48 WIB"
-  },
-  {
-    "kode": "TOP-474",
-    "kategori": "Skincare & Perawatan Wajah",
-    "nama": "Exfoliating Gel Peeling Spray Pembersih Daki & Sel Kulit Mati",
-    "komisi_est": "15%",
-    "waktu_riset": "2026-12-09 19:06 WIB"
   }
 ]

@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-24 00:03:50 WIB",
+  "last_updated": "2026-12-24 13:56:27 WIB",
   "active_work": 0,
-  "total_drafts": 33,
+  "total_drafts": 34,
   "used_products": [
-    "Cushion Foundation Glowing Full Coverage Tahan Lama Anti Geser",
     "Deodorant Spray Tawas Alami Pencerah Ketiak Anti Bau Badan",
     "Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit",
     "Tumbler Stainless Vacuum 900ml dengan Sedotan",
@@ -23,54 +22,59 @@
     "Parfum Laundry & Pelicin Pakaian Tahan Lama",
     "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
     "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
-    "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis"
+    "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
+    "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir"
   ],
   "watchlist": [
     {
-      "title": "[Perawatan & Kecantikan] Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
+      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+    },
+    {
+      "title": "[Perawatan & Kecantikan] Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% • 720p 30fps"
-    },
-    {
-      "title": "[Laundry & Kebersihan] Parfum Laundry & Pelicin Pakaian Tahan Lama",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis (Perawatan & Kecantikan)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722546194219714568)",
-    "caption": "Penyelamat jerawat nanah yang mau pecah! Tempel malam, pagi langsung terserap tuntas tanpa ninggalin bekas hitam. Super tipis dan bisa ditimpa makeup! Cuss amankan promo bundlingnya sekarang! #acnepatchviral #skincareviraltiktok #racuntiktokshop #racunshopee"
+    "product_name": "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722760108089985042)",
+    "caption": "Bikin bibir keliatan plump dan juicy seharian tanpa takut luntur pas makan! Warnanya cantik banget buat daily look. Yuk, langsung klik keranjang kuning sekarang! #LipTintViral #LipTintGlossy #MakeupNatural #RacunTikTok"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Flash sale mulai 20 ribuan aja kak udah dapet 36 patch, hemat banget!"
+      "balasan": "Lagi diskon spesial jadi Rp35.000 saja Kak, yuk langsung cek keranjang kuning!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Bahan medical hydrocolloid ultra tipis 0.1mm transparan dan breathable, nyaman seharian."
+      "balasan": "Isi bersih 4.5 gram, tekstur jelly glossy ringan di bibir dan tidak lengket."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini mumpung promo aktif ya!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini, pilih shade warna favorit Kakak, terus langsung checkout ya!"
     }
   ],
   "logs": [
+    "[13:56:24 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722760108089985042) (Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir).",
+    "[13:56:20 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[13:52:22 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[13:52:18 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[00:03:45 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722546194219714568) (Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis).",
     "[00:03:40 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[23:59:44 WIB] Vina memilih [Perawatan & Kecantikan] 'Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis' (Riset Pasar Aktif (gemini-3.8-flash)).",
@@ -96,11 +100,7 @@
     "[22:28:37 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[22:28:35 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[12:51:04 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721258974486284295) (Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur).",
-    "[12:51:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[12:47:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[12:45:19 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[22:19:40 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721034712709449735) (Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap).",
-    "[22:19:38 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[12:51:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

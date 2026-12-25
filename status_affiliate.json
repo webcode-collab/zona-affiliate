@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-24 23:59:15 WIB",
+  "last_updated": "2026-12-25 14:13:43 WIB",
   "active_work": 0,
-  "total_drafts": 35,
+  "total_drafts": 36,
   "used_products": [
-    "Cleansing Balm Pembersih Makeup Waterproof Cepat Lumer Lembut di Kulit",
     "Tumbler Stainless Vacuum 900ml dengan Sedotan",
     "Eye Serum Roller Caffeine Peptide Penghilang Mata Panda dan Kantung Mata",
     "Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
@@ -23,54 +22,59 @@
     "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
     "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
     "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
-    "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian"
+    "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
+    "Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori"
   ],
   "watchlist": [
     {
-      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
+      "title": "[Kecantikan & Perawatan Diri] Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% • 720p 30fps"
+    },
+    {
+      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Perawatan & Kecantikan] Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
-    },
-    {
-      "title": "[Kecantikan & Perawatan Diri] Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian (Perawatan Tubuh & Deodorant)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722916148085901364)",
-    "caption": "Bye ketiak basah dan bau asem! Deodorant spray tawas niacinamide ini bikin wangi seharian tanpa bikin baju kuning. Ambil paket hematnya sekarang! #racuntiktok #deodorantspray #skincareviral #ketiakglowing"
+    "product_name": "Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori (Kecantikan & Perawatan Diri)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723136088370169862)",
+    "caption": "Solusi ampuh basmi komedo membandel dalam sekali angkat! Kulit langsung mulus dan pori-pori tampak lebih ringkas. Yuk checkout sekarang juga sebelum kehabisan! #peeloffmask #pembersihkomedo #skincareviral #racuntiktok"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi flash sale hemat banget kak, beli 2 botol cuma 50 ribuan aja!"
+      "balasan": "Lagi promo diskon spesial Kak, langsung cek keranjang kuning ya!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi 100ml dengan ekstrak tawas cair murni, niacinamide pencerah, tanpa alkohol dan bebas paraben."
+      "balasan": "Isi 60gr, aman BPOM dan halal untuk semua jenis kulit."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di pojok kiri bawah video sekarang sebelum kehabisan voucher!"
+      "balasan": "Klik keranjang kuning di bawah video ini, pilih variasi lalu buat pesanan ya!"
     }
   ],
   "logs": [
+    "[14:13:38 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723136088370169862) (Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori).",
+    "[14:13:36 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[14:09:42 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[14:09:32 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:59:12 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722916148085901364) (Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian).",
     "[23:59:09 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[23:55:12 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian' (Riset Pasar Aktif (gemini-3.8-flash)).",
@@ -96,11 +100,7 @@
     "[02:35:33 WIB] Vina memilih [Laundry & Kebersihan] 'Parfum Laundry & Pelicin Pakaian Tahan Lama' (Database Produk Terlaris ID).",
     "[02:35:30 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[13:36:05 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721642159903868934) (Cushion Matte Coverage Tinggi Tahan Lama & SPF 35).",
-    "[13:36:01 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[13:32:06 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Cushion Matte Coverage Tinggi Tahan Lama & SPF 35' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[13:32:03 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[22:32:36 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7721409170205100052) (Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan).",
-    "[22:32:32 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[13:36:01 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

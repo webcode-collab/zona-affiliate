@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-26 13:54:08 WIB",
+  "last_updated": "2026-12-26 23:01:19 WIB",
   "active_work": 0,
-  "total_drafts": 38,
+  "total_drafts": 39,
   "used_products": [
-    "Sunscreen Spray SPF 50+ PA++++ Invisible White Cast",
     "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
     "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
     "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
@@ -23,54 +22,59 @@
     "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
     "Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori",
     "Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
-    "Tinted Lip Balm pH Changing Moisturizing Bibir Hitam"
+    "Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
+    "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
+      "title": "[Skincare & Body Care] Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
-      "title": "[Kebutuhan Rumah & Dapur] Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
+      "title": "[Kecantikan & Perawatan Diri] Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+    },
+    {
+      "title": "[Kebutuhan Rumah & Dapur] Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% • 720p 30fps"
-    },
-    {
-      "title": "[Perawatan Tubuh & Deodorant] Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Tinted Lip Balm pH Changing Moisturizing Bibir Hitam (Kecantikan & Perawatan Diri)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723499503130707976)",
-    "caption": "Biar gak kelihatan pucet pas daily activities, wajib banget pakai tinted lip balm ini! Warnanya berubah ikutan pH bibir jadi natural banget. Yuk check out sekarang! #LipBalmViral #SkincareTikTok #RacunShopee #LipCare"
+    "product_name": "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian (Skincare & Body Care)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723643387789756424)",
+    "caption": "Mau kulit cerah glowing seketika tanpa dempul? Wajib coba body serum pemutih viral ini! Bikin lembab dan cerah seharian. Yuk, check out sekarang! #BodySerumViral #SkincareTikTok #RacunSkincare #PemutihBadan"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi promo flash sale kak, langsung klik keranjang kuning ya!"
+      "balasan": "Lagi promo flash sale kak, diskon 50% jadi 30 ribuan saja!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Berat bersih 3.8 gram, formula diperkaya Vitamin E dan Shea Butter."
+      "balasan": "Isi bersih 250ml, tekstur ringan tidak lengket di kulit."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik ikon keranjang kuning di bawah video, pilih warna, lalu checkout!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ya kak, lalu pilih metode pembayaran!"
     }
   ],
   "logs": [
+    "[23:01:15 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723643387789756424) (Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian).",
+    "[23:01:13 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[22:57:20 WIB] Vina memilih [Skincare & Body Care] 'Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[22:57:16 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[13:54:04 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723499503130707976) (Tinted Lip Balm pH Changing Moisturizing Bibir Hitam).",
     "[13:54:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[13:50:04 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Tinted Lip Balm pH Changing Moisturizing Bibir Hitam' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -96,11 +100,7 @@
     "[23:59:44 WIB] Vina memilih [Perawatan & Kecantikan] 'Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[23:55:31 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[00:22:00 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722179674461521926) (Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling).",
-    "[00:21:56 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[00:18:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[00:17:55 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[14:11:57 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722022395900594196) (Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam).",
-    "[14:11:53 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[00:21:56 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

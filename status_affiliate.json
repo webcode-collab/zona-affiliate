@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-27 13:46:18 WIB",
+  "last_updated": "2026-12-27 23:46:51 WIB",
   "active_work": 0,
-  "total_drafts": 40,
+  "total_drafts": 41,
   "used_products": [
-    "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
     "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
     "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
     "Kaos Kaki Jempol Muslimah Anti Licin Premium",
@@ -23,54 +22,59 @@
     "Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
     "Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
     "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
-    "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan"
+    "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
+    "Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati"
   ],
   "watchlist": [
     {
-      "title": "[Skincare & Body Care] Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
+      "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+    },
+    {
+      "title": "[Skincare & Body Care] Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
       "title": "[Skincare & Body Care] Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
-    },
-    {
-      "title": "[Kebutuhan Rumah & Dapur] Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan (Skincare & Body Care)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723870818375256071)",
-    "caption": "Bikin kulit cerah seketika tanpa dempul dan wangi seharian! Yuk buruan di-checkout sebelum kehabisan. #bodylotionviral #skincareviral #racuntiktok #pemutihbadan"
+    "product_name": "Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati (Skincare & Perawatan Wajah)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7724025986409220102)",
+    "caption": "Bikin kulit langsung halus dan cerah seketika dalam sekali gosok! Aman untuk semua jenis kulit tanpa bikin iritasi. #SkincareViral #ExfoliatingGel #RacunTikTok #PembersihDaki"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon 50% hari ini jadi 40 ribuan aja kak, yuk gercep!"
+      "balasan": "Lagi promo flash sale kak, dari harga normal langsung dipotong jadi Rp38.000 aja!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi 250ml, sudah BPOM, aman untuk bumil dan busui."
+      "balasan": "Isi bersih 100ml, tekstur gel ringan dengan ekstrak aloe vera dan AHA BHA natural."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya kak, bisa COD!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini, pilih varian lalu checkout ya kak!"
     }
   ],
   "logs": [
+    "[23:46:32 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7724025986409220102) (Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati).",
+    "[23:46:29 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[23:42:36 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[23:42:33 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[13:46:14 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723870818375256071) (Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan).",
     "[13:46:10 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[13:42:11 WIB] Vina memilih [Skincare & Body Care] 'Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -96,11 +100,7 @@
     "[23:55:12 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[23:54:22 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[13:56:24 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722760108089985042) (Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir).",
-    "[13:56:20 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[13:52:22 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[13:52:18 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[00:03:45 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722546194219714568) (Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis).",
-    "[00:03:40 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[13:56:20 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

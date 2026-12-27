@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-482",
+    "kategori": "Skincare & Body Care",
+    "nama": "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-27 13:42 WIB"
+  },
+  {
     "kode": "TOP-264",
     "kategori": "Skincare & Body Care",
     "nama": "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
@@ -131,12 +138,5 @@
     "nama": "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
     "komisi_est": "15%",
     "waktu_riset": "2026-12-17 13:44 WIB"
-  },
-  {
-    "kode": "TOP-254",
-    "kategori": "Kecantikan & Perawatan Diri",
-    "nama": "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
-    "komisi_est": "15%",
-    "waktu_riset": "2026-12-17 04:27 WIB"
   }
 ]

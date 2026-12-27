@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-26 23:01:19 WIB",
+  "last_updated": "2026-12-27 13:46:18 WIB",
   "active_work": 0,
-  "total_drafts": 39,
+  "total_drafts": 40,
   "used_products": [
-    "Lip Cream Matte Transferproof Tahan Seharian Anti Luntur",
     "Lip Tint Jelly Glossy Tahan Lama Transferproof Bibir Plump",
     "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
     "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
@@ -23,54 +22,59 @@
     "Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori",
     "Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
     "Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
-    "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian"
+    "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
+    "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan"
   ],
   "watchlist": [
     {
-      "title": "[Skincare & Body Care] Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
+      "title": "[Skincare & Body Care] Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
+      "title": "[Skincare & Body Care] Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
-      "title": "[Kebutuhan Rumah & Dapur] Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
+      "title": "[Kecantikan & Perawatan Diri] Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori",
+      "title": "[Kebutuhan Rumah & Dapur] Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
-    "product_name": "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian (Skincare & Body Care)",
-    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723643387789756424)",
-    "caption": "Mau kulit cerah glowing seketika tanpa dempul? Wajib coba body serum pemutih viral ini! Bikin lembab dan cerah seharian. Yuk, check out sekarang! #BodySerumViral #SkincareTikTok #RacunSkincare #PemutihBadan"
+    "product_name": "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan (Skincare & Body Care)",
+    "delivery_status": "Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723870818375256071)",
+    "caption": "Bikin kulit cerah seketika tanpa dempul dan wangi seharian! Yuk buruan di-checkout sebelum kehabisan. #bodylotionviral #skincareviral #racuntiktok #pemutihbadan"
   },
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi promo flash sale kak, diskon 50% jadi 30 ribuan saja!"
+      "balasan": "Lagi diskon 50% hari ini jadi 40 ribuan aja kak, yuk gercep!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 250ml, tekstur ringan tidak lengket di kulit."
+      "balasan": "Isi 250ml, sudah BPOM, aman untuk bumil dan busui."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ya kak, lalu pilih metode pembayaran!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini ya kak, bisa COD!"
     }
   ],
   "logs": [
+    "[13:46:14 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723870818375256071) (Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan).",
+    "[13:46:10 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
+    "[13:42:11 WIB] Vina memilih [Skincare & Body Care] 'Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[13:42:08 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:01:15 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723643387789756424) (Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian).",
     "[23:01:13 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[22:57:20 WIB] Vina memilih [Skincare & Body Care] 'Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -96,11 +100,7 @@
     "[13:52:22 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[13:52:18 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[00:03:45 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722546194219714568) (Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis).",
-    "[00:03:40 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[23:59:44 WIB] Vina memilih [Perawatan & Kecantikan] 'Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[23:55:31 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[00:22:00 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722179674461521926) (Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling).",
-    "[00:21:56 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[00:03:40 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

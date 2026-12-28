@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-28 08:18:11 WIB",
+  "last_updated": "2026-12-28 14:36:36 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
     "Kaos Kaki Jempol Muslimah Anti Licin Premium",
     "Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
     "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
@@ -23,32 +22,33 @@
     "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
     "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
     "Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
-    "Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis"
+    "Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis",
+    "Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori"
   ],
   "watchlist": [
     {
-      "title": "[Skincare & Perawatan Wajah] Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis",
+      "title": "[Kecantikan & Perawatan Diri] Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% • 720p 30fps"
+    },
+    {
+      "title": "[Skincare & Perawatan Wajah] Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Skincare & Body Care] Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% • 720p 30fps"
-    },
-    {
-      "title": "[Skincare & Body Care] Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon flash sale cuma 30 ribuan aja kak, buruan amankan sebelum harga normal!"
+      "balasan": "Lagi ada promo diskon spesial di keranjang kuning ya Kak, buruan dicek sebelum kehabisan!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Netto 40gr mengandung Mugwort Extract, Salicylic Acid, dan Centella Asiatica aman untuk kulit sensitif dan berjerawat."
+      "balasan": "Netto 15 gram dengan formula ringan non-comedogenic dan finish velvet matte."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini mumpung masih gratis ongkir!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini, pilih shade yang sesuai, lalu selesaikan pembayaran ya Kak!"
     }
   ],
   "logs": [
+    "[14:36:36 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[14:32:48 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[14:32:45 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[08:18:10 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[08:14:25 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[08:11:41 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
@@ -97,10 +100,7 @@
     "[14:13:38 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723136088370169862) (Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori).",
     "[14:13:36 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[14:09:42 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[14:09:32 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[23:59:12 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722916148085901364) (Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian).",
-    "[23:59:09 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[23:55:12 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian' (Riset Pasar Aktif (gemini-3.8-flash))."
+    "[14:09:32 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli."
   ],
   "crew": {
     "nara": {

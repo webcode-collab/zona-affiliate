@@ -1,6 +1,5 @@
 import asyncio
 from datetime import datetime, timedelta, timezone
-import glob
 import json
 import os
 import random
@@ -21,7 +20,6 @@ import requests
 WIB = timezone(timedelta(hours=7))
 STATE_FILE = "status_affiliate.json"
 CATALOG_FILE = "katalog_produk.json"
-ASET_DIR = "aset_produk"
 TEMP_DIR = "temp_affiliate"
 REFRESH_OUT_FILE = "tiktok_refresh_terbaru.txt"
 FLOW_URL = "https://flow.google.com"
@@ -482,113 +480,6 @@ def generate_video_google_flow(produk: dict, raw_clip_out: str) -> tuple[bool, s
         return False, f"Error Flow: {str(e)[:45]}"
 
 
-def unduh_foto_produk_nyata(produk: dict, jumlah: int = 4) -> list[str]:
-    os.makedirs(TEMP_DIR, exist_ok=True)
-    hasil_paths: list[str] = []
-
-    os.makedirs(ASET_DIR, exist_ok=True)
-    kata_kunci = produk.get("nama", "").lower().split()[0]
-    for ext in ("*.jpg", "*.jpeg", "*.png", "*.webp"):
-        for f in glob.glob(os.path.join(ASET_DIR, ext)):
-            if kata_kunci in os.path.basename(f).lower():
-                hasil_paths.append(f)
-
-    if len(hasil_paths) >= jumlah:
-        return hasil_paths[:jumlah]
-
-    query = produk.get("query_visual") or produk.get("nama", "product")
-    try:
-        q_enc = urllib.parse.quote_plus(query)
-        url = f"https://www.bing.com/images/search?q={q_enc}&qft=+filterui:aspect-tall+filterui:imagesize-large&form=IRFLTR"
-        headers = {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-            "Accept-Language": "en-US,en;q=0.9",
-        }
-        resp = requests.get(url, headers=headers, timeout=20)
-        if resp.status_code == 200:
-            urls_ditemukan = re.findall(r'murl&quot;:&quot;(https?://[^&]+?\.(?:jpg|jpeg|png|webp))', resp.text, re.IGNORECASE)
-            if not urls_ditemukan:
-                urls_ditemukan = re.findall(r'"murl":"(https?://[^"]+?\.(?:jpg|jpeg|png|webp))"', resp.text, re.IGNORECASE)
-
-            random.shuffle(urls_ditemukan)
-            for idx, img_url in enumerate(urls_ditemukan):
-                if len(hasil_paths) >= jumlah:
-                    break
-                try:
-                    r_img = requests.get(img_url, headers=headers, timeout=15)
-                    if r_img.status_code == 200 and len(r_img.content) > 25000:
-                        out_img = os.path.join(TEMP_DIR, f"prod_real_{idx}_{random.randint(10,99)}.jpg")
-                        with open(out_img, "wb") as f:
-                            f.write(r_img.content)
-                        with Image.open(out_img) as im:
-                            w_im, h_im = im.size
-                            if w_im >= 360 and h_im >= 360:
-                                im.convert("RGB").resize((920, 1636), Image.Resampling.LANCZOS).save(out_img, quality=90)
-                                hasil_paths.append(out_img)
-                            else:
-                                os.unlink(out_img)
-                except Exception:
-                    continue
-    except Exception as e:
-        print(f"[Info Foto Produk] {e}", flush=True)
-
-    return hasil_paths
-
-
-def _cari_banyak_klip_video_web(produk: dict, jumlah: int = 2) -> list[str]:
-    os.makedirs(TEMP_DIR, exist_ok=True)
-    klip_paths: list[str] = []
-    queries = [
-        produk.get("query_video") or produk.get("nama", "product"),
-        f"{produk.get('kategori', 'shopping')} product",
-    ]
-    headers = {"User-Agent": "ZonaAffiliateBot/1.0 (https://github.com/webcode-collab)"}
-
-    for q in queries:
-        if len(klip_paths) >= jumlah:
-            break
-        try:
-            r_wm = requests.get(
-                "https://commons.wikimedia.org/w/api.php",
-                headers=headers,
-                params={
-                    "action": "query",
-                    "generator": "search",
-                    "gsrsearch": f"filetype:video {q}",
-                    "gsrnamespace": 6,
-                    "gsrlimit": 6,
-                    "prop": "imageinfo",
-                    "iiprop": "url|mime|size",
-                    "format": "json",
-                },
-                timeout=20,
-            )
-            if r_wm.status_code == 200:
-                pages = list(((r_wm.json().get("query") or {}).get("pages") or {}).values())
-                random.shuffle(pages)
-                for pg in pages:
-                    if len(klip_paths) >= jumlah:
-                        break
-                    ii = (pg.get("imageinfo") or [{}])[0]
-                    mime = ii.get("mime", "")
-                    v_url = ii.get("url", "")
-                    size_bytes = int(ii.get("size") or 0)
-                    if v_url and ("mp4" in mime or "webm" in mime) and 20000 < size_bytes < 45_000_000:
-                        out_v = os.path.join(TEMP_DIR, f"web_motion_{len(klip_paths)}_{random.randint(10,99)}.mp4")
-                        dl = requests.get(v_url, headers=headers, timeout=35, stream=True)
-                        if dl.status_code == 200:
-                            with open(out_v, "wb") as f:
-                                for chunk in dl.iter_content(chunk_size=65536):
-                                    if chunk:
-                                        f.write(chunk)
-                            if os.path.exists(out_v) and os.path.getsize(out_v) > 20000:
-                                klip_paths.append(out_v)
-        except Exception as e:
-            print(f"[Info Klip Gerak Web] {e}", flush=True)
-
-    return klip_paths
-
-
 def buat_banner_overlay_transparan(produk: dict, hook_teks: str, overlay_png: str) -> None:
     w, h = 720, 1280
     canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -637,46 +528,6 @@ def buat_banner_overlay_transparan(produk: dict, hook_teks: str, overlay_png: st
     canvas.save(overlay_png, "PNG")
 
 
-def _buat_potongan_cepat_dari_sumber(sumber_path: str, is_video: bool, out_cut: str, durasi: float = 1.5) -> bool:
-    if not sumber_path or not os.path.exists(sumber_path):
-        return False
-
-    if is_video:
-        if os.path.getsize(sumber_path) < 15000:
-            return False
-        vf = "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,setsar=1,fps=30"
-        cmd = [
-            "ffmpeg", "-y",
-            "-stream_loop", "-1", "-i", sumber_path,
-            "-vf", vf,
-            "-t", str(durasi),
-            "-r", "30",
-            "-an",
-            "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
-            out_cut,
-        ]
-    else:
-        vf = (
-            "scale=920:1636:force_original_aspect_ratio=increase,crop=920:1636,"
-            "zoompan=z='min(zoom+0.0025,1.15)':d=1:x='(iw-ow)/2':y='(ih-oh)/2':s=720x1280:fps=30"
-        )
-        cmd = [
-            "ffmpeg", "-y",
-            "-loop", "1", "-framerate", "30", "-i", sumber_path,
-            "-vf", vf,
-            "-t", str(durasi),
-            "-r", "30",
-            "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
-            out_cut,
-        ]
-
-    try:
-        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        return os.path.exists(out_cut) and os.path.getsize(out_cut) > 5000
-    except Exception:
-        return False
-
-
 def bersihkan_temp_lama(simpan_file: str | None = None) -> None:
     if not os.path.isdir(TEMP_DIR):
         return
@@ -704,54 +555,21 @@ def render_video_bima_720p_30fps(produk: dict, hook_teks: str, video_out: str) -
     asyncio.run(buat_suara_promo_id(naskah_promo, audio_path))
     buat_banner_overlay_transparan(produk, hook_teks, overlay_path)
 
-    label_sumber: list[str] = []
-    klip_gerak_tersedia: list[str] = []
-
+    # WAJIB generate video dari Google Flow (tanpa fallback foto/web)
     ada_flow, info_flow = generate_video_google_flow(produk, raw_flow_path)
-    label_sumber.append(info_flow)
-    if ada_flow and os.path.exists(raw_flow_path):
-        klip_gerak_tersedia.append(raw_flow_path)
-
-    klip_web = _cari_banyak_klip_video_web(produk, jumlah=2)
-    klip_gerak_tersedia.extend(klip_web)
-    if klip_web:
-        label_sumber.append(f"{len(klip_web)} Klip Web")
-
-    foto_produk_list = unduh_foto_produk_nyata(produk, jumlah=4)
-    if not foto_produk_list:
-        fallback_img = os.path.join(TEMP_DIR, "fallback_studio.jpg")
-        bg = Image.new("RGB", (920, 1636), (20, 30, 52))
-        bg.save(fallback_img, quality=90)
-        foto_produk_list = [fallback_img]
-
-    cuts_list: list[str] = []
-    for i in range(8):
-        cut_file = os.path.join(TEMP_DIR, f"fast_cut_{i}.mp4")
-        dibuat = False
-
-        if klip_gerak_tersedia:
-            src_vid = klip_gerak_tersedia[i % len(klip_gerak_tersedia)]
-            dibuat = _buat_potongan_cepat_dari_sumber(src_vid, is_video=True, out_cut=cut_file, durasi=1.5)
-
-        if not dibuat:
-            src_img = foto_produk_list[i % len(foto_produk_list)]
-            dibuat = _buat_potongan_cepat_dari_sumber(src_img, is_video=False, out_cut=cut_file, durasi=1.5)
-
-        if dibuat:
-            cuts_list.append(cut_file)
-
-    concat_list_path = os.path.join(TEMP_DIR, "cuts_concat.txt")
-    with open(concat_list_path, "w", encoding="utf-8") as cf:
-        for c_path in cuts_list:
-            cf.write(f"file '{os.path.abspath(c_path)}'\n")
+    if not ada_flow or not os.path.exists(raw_flow_path):
+        raise RuntimeError(f"Pembuatan video Google Flow gagal: {info_flow}")
 
     merged_cuts_path = os.path.join(TEMP_DIR, "merged_cuts_12s.mp4")
+    vf_flow = "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,setsar=1,fps=30"
     subprocess.run(
         [
             "ffmpeg", "-y",
-            "-f", "concat", "-safe", "0", "-i", concat_list_path,
+            "-stream_loop", "-1", "-i", raw_flow_path,
+            "-vf", vf_flow,
             "-t", "12",
             "-r", "30",
+            "-an",
             "-c:v", "libx264", "-preset", "fast", "-crf", "22", "-pix_fmt", "yuv420p",
             merged_cuts_path,
         ],
@@ -778,8 +596,7 @@ def render_video_bima_720p_30fps(produk: dict, hook_teks: str, video_out: str) -
     subprocess.run(cmd_final, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     bersihkan_temp_lama(simpan_file=video_out)
 
-    info_gabungan = " + ".join(dict.fromkeys(label_sumber))
-    return video_out, f"Promo Cepat 12s 720p 30FPS ({info_gabungan})"
+    return video_out, f"Promo 12s 720p 30FPS (100% {info_flow})"
 
 
 def dapatkan_access_token_tiktok() -> tuple[str | None, str]:
@@ -887,7 +704,7 @@ def load_state() -> dict:
         "logs": [],
         "crew": {
             "vina": {"name": "Vina", "role": "Market Demand & Trend Scout", "division": "Riset Produk Terlaris Anti-Duplikat", "status": "Standby", "bubble": "Siap riset produk paling laku"},
-            "bima": {"name": "Bima", "role": "Promo Video Editor 720p 30fps", "division": "Promo Cepat 12s 720p 30fps", "status": "Standby", "bubble": "Siap render video promo 720p 30fps"},
+            "bima": {"name": "Bima", "role": "Promo Video Editor 720p 30fps", "division": "Promo Cepat 12s 720p 30fps (Google Flow)", "status": "Standby", "bubble": "Siap render video Google Flow 720p 30fps"},
             "maya": {"name": "Maya", "role": "TikTok Draft & Product Manager", "division": "Manajemen Produk & Inbox Draft", "status": "Standby", "bubble": "Siap kelola produk & draf TikTok"},
             "tio": {"name": "Tio", "role": "AI Copywriter & CTR Specialist", "division": "Hook, Caption & Balasan Komen", "status": "Standby", "bubble": "Menyiapkan hook & balasan komen"},
             "reza": {"name": "Reza", "role": "Head of Affiliate Commerce", "division": "Kontrol Konversi & Katalog", "status": "Monitoring", "bubble": "Mengawasi produk terlaris & promo"},
@@ -940,7 +757,7 @@ def kirim_telegram_bos(pesan_teks: str, video_file: str | None = None) -> None:
             with open(video_file, "rb") as vf:
                 requests.post(
                     f"https://api.telegram.org/bot{tg_token}/sendVideo",
-                    data={"chat_id": tg_chat_id, "caption": "Preview Video Promo 12s 720p 30FPS"},
+                    data={"chat_id": tg_chat_id, "caption": "Preview Video Promo 12s 720p 30FPS (Google Flow)"},
                     files={"video": vf},
                     timeout=90,
                 )
@@ -951,7 +768,7 @@ def kirim_telegram_bos(pesan_teks: str, video_file: str | None = None) -> None:
 def jalankan_shift_affiliate() -> None:
     state = load_state()
     state["active_work"] = 1
-    set_staf(state, "reza", "Monitoring", "Menjalankan riset produk laku & promo 720p 30fps")
+    set_staf(state, "reza", "Monitoring", "Menjalankan riset produk laku & promo Google Flow")
     tambah_log(state, "Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.")
 
     set_staf(state, "vina", "Working", "Menganalisis permintaan pasar & produk terlaris...")
@@ -1002,9 +819,23 @@ def jalankan_shift_affiliate() -> None:
     state["comment_replies"] = draf_komentar
     set_staf(state, "tio", "Standby", "Hook & balasan komen siap")
 
-    set_staf(state, "bima", "Working", "Merender video promo 12s 720p 30fps...")
+    set_staf(state, "bima", "Working", "Merender video Google Flow 12s 720p 30fps...")
     video_hasil = os.path.join(TEMP_DIR, f"draft_{produk['kode']}.mp4")
-    _, sumber_video = render_video_bima_720p_30fps(produk, hook_terpilih, video_hasil)
+    try:
+        _, sumber_video = render_video_bima_720p_30fps(produk, hook_terpilih, video_hasil)
+    except Exception as err:
+        pesan_err = str(err)
+        set_staf(state, "bima", "Error", "Gagal render Google Flow")
+        tambah_log(state, f"Bima gagal: {pesan_err}")
+        kirim_telegram_bos(
+            f"⚠️ *ZONA AFFILIATE HQ — ERROR GOOGLE FLOW*\n"
+            f"Produk: {produk['nama']}\n"
+            f"Detail Error: {pesan_err}"
+        )
+        state["active_work"] = 0
+        set_staf(state, "reza", "Monitoring", "Shift dihentikan — Google Flow gagal")
+        return
+
     set_staf(state, "bima", "Standby", f"Selesai 720p 30fps ({sumber_video[:18]})")
     tambah_log(state, f"Bima merender video 720x1280 30fps: {sumber_video}.")
 
@@ -1033,7 +864,7 @@ def jalankan_shift_affiliate() -> None:
     )
 
     state["active_work"] = 0
-    set_staf(state, "reza", "Monitoring", "Shift selesai — video promo 12s 720p 30fps siap")
+    set_staf(state, "reza", "Monitoring", "Shift selesai — video promo Google Flow siap")
 
 
 if __name__ == "__main__":

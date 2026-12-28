@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-27 23:46:51 WIB",
+  "last_updated": "2026-12-28 08:18:11 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Maskara Waterproof Tahan Seharian Melentikkan Bulu Mata Tanpa Luntur",
     "Moisturizer Panthenol Skin Barrier Repair Gel Melembabkan Kulit Kering",
     "Kaos Kaki Jempol Muslimah Anti Licin Premium",
     "Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
@@ -23,29 +22,30 @@
     "Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
     "Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
     "Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
-    "Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati"
+    "Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
+    "Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis"
   ],
   "watchlist": [
     {
-      "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
+      "title": "[Skincare & Perawatan Wajah] Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+    },
+    {
+      "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Skincare & Body Care] Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
       "title": "[Skincare & Body Care] Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
-    },
-    {
-      "title": "[Kecantikan & Perawatan Diri] Tinted Lip Balm pH Changing Moisturizing Bibir Hitam",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi promo flash sale kak, dari harga normal langsung dipotong jadi Rp38.000 aja!"
+      "balasan": "Lagi diskon flash sale cuma 30 ribuan aja kak, buruan amankan sebelum harga normal!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi bersih 100ml, tekstur gel ringan dengan ekstrak aloe vera dan AHA BHA natural."
+      "balasan": "Netto 40gr mengandung Mugwort Extract, Salicylic Acid, dan Centella Asiatica aman untuk kulit sensitif dan berjerawat."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Tinggal klik keranjang kuning di bawah video ini, pilih varian lalu checkout ya kak!"
+      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini mumpung masih gratis ongkir!"
     }
   ],
   "logs": [
+    "[08:18:10 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[08:14:25 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[08:11:41 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:46:32 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7724025986409220102) (Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati).",
     "[23:46:29 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[23:42:36 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
@@ -97,10 +100,7 @@
     "[14:09:32 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:59:12 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722916148085901364) (Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian).",
     "[23:59:09 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[23:55:12 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[23:54:22 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[13:56:24 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7722760108089985042) (Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir).",
-    "[13:56:20 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
+    "[23:55:12 WIB] Vina memilih [Perawatan Tubuh & Deodorant] 'Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian' (Riset Pasar Aktif (gemini-3.8-flash))."
   ],
   "crew": {
     "nara": {

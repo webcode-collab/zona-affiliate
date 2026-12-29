@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-138",
+    "kategori": "Skincare & Body Care",
+    "nama": "Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
+    "komisi_est": "15% - 20%",
+    "waktu_riset": "2026-12-29 14:47 WIB"
+  },
+  {
     "kode": "TOP-176",
     "kategori": "Skincare & Perawatan Wajah",
     "nama": "Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
@@ -131,12 +138,5 @@
     "nama": "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-19 22:15 WIB"
-  },
-  {
-    "kode": "TOP-957",
-    "kategori": "Perawatan & Kecantikan Wajah",
-    "nama": "Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
-    "komisi_est": "12% - 18%",
-    "waktu_riset": "2026-12-19 12:50 WIB"
   }
 ]

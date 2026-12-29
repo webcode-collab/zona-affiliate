@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-29 03:30:46 WIB",
+  "last_updated": "2026-12-29 14:51:02 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Clay Mask Stick Mugwort Salicylic Acid Pembersih Pori dan Jerawat",
     "Body Serum AHA Niacinamide Pencerah Kulit Belang Cepat Meresap",
     "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
     "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
@@ -23,32 +22,33 @@
     "Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
     "Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis",
     "Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori",
-    "Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan"
+    "Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
+    "Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast"
   ],
   "watchlist": [
     {
-      "title": "[Skincare & Perawatan Wajah] Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
+      "title": "[Skincare & Body Care] Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+    },
+    {
+      "title": "[Skincare & Perawatan Wajah] Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 15% • 720p 30fps"
     },
     {
       "title": "[Skincare & Perawatan Wajah] Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
-    },
-    {
-      "title": "[Skincare & Perawatan Wajah] Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi promo flash sale cuma 30 ribuan aja kak, yuk langsung checkout sekarang!"
+      "balasan": "Lagi diskon spesial jadi Rp45.000 saja kak, yuk checkout sekarang!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi 50g dengan tekstur watery gel ringan mengandung 5X Ceramide, Centella Asiatica, dan Hyaluronic Acid."
+      "balasan": "Isi bersih 50ml, aman untuk semua jenis kulit termasuk kulit sensitif dan berjerawat."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik ikon keranjang kuning di kiri bawah video ini sebelum kehabisan harga diskonnya ya!"
+      "balasan": "Klik keranjang kuning di pojok kiri bawah video ini ya kak, lalu pilih metode pembayaran!"
     }
   ],
   "logs": [
+    "[14:51:01 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[14:47:16 WIB] Vina memilih [Skincare & Body Care] 'Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[14:47:14 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[03:30:45 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[03:27:00 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[03:25:49 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
@@ -97,10 +100,7 @@
     "[13:50:04 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Tinted Lip Balm pH Changing Moisturizing Bibir Hitam' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[13:49:59 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[23:59:02 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723286743328294932) (Tisu Dapur Kompor Anti Minyak Bisa Dicuci).",
-    "[23:58:58 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[23:54:56 WIB] Vina memilih [Kebutuhan Rumah & Dapur] 'Tisu Dapur Kompor Anti Minyak Bisa Dicuci' (Database Produk Terlaris ID).",
-    "[23:54:51 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[14:13:38 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723136088370169862) (Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori)."
+    "[23:58:58 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

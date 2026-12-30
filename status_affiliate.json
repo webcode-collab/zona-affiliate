@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-30 00:40:51 WIB",
+  "last_updated": "2026-12-30 14:30:15 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Setting Spray Matte Makeup Lock Tahan 16 Jam Anti Luntur",
     "Exfoliating Gel Pembersih Sel Kulit Mati Wajah & Badan",
     "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
     "Parfum Laundry & Pelicin Pakaian Tahan Lama",
@@ -23,32 +22,33 @@
     "Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori",
     "Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
     "Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
-    "Paket Skincare Brightening & Glowing Viral TikTok"
+    "Paket Skincare Brightening & Glowing Viral TikTok",
+    "Tumbler Stainless Vacuum 900ml dengan Sedotan"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Paket Skincare Brightening & Glowing Viral TikTok",
+      "title": "[Kesehatan & Minuman] Tumbler Stainless Vacuum 900ml dengan Sedotan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Skincare & Body Care] Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
+      "title": "[Kecantikan & Perawatan Diri] Paket Skincare Brightening & Glowing Viral TikTok",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
-      "title": "[Skincare & Perawatan Wajah] Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
+      "title": "[Skincare & Body Care] Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+      "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
-      "title": "[Kecantikan & Perawatan Diri] Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori",
+      "title": "[Skincare & Perawatan Wajah] Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     }
   ],
   "latest_promo": {
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon spesial kak, langsung cek keranjang kuning ya!"
+      "balasan": "Kak, harga promo & voucher gratis ongkir terbaru bisa langsung dicek di keranjang kuning ya."
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Satu paket isi 3 produk lengkap untuk pagi dan malam hari kak."
+      "balasan": "Spesifikasi lengkap, varian, dan ribuan ulasan pembeli sudah ada di keranjang kuning ya kak."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik keranjang kuning di bawah video, pilih produk, lalu checkout ya kak!"
+      "balasan": "Klik ikon keranjang kuning di pojok kiri bawah video ini lalu pilih varian yang ready ya kak."
     }
   ],
   "logs": [
+    "[14:30:10 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[14:26:26 WIB] Vina memilih [Kesehatan & Minuman] 'Tumbler Stainless Vacuum 900ml dengan Sedotan' (Database Produk Terlaris ID).",
+    "[14:26:24 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[00:40:51 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[00:37:02 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Paket Skincare Brightening & Glowing Viral TikTok' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[00:36:56 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
@@ -97,10 +100,7 @@
     "[23:01:15 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723643387789756424) (Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian).",
     "[23:01:13 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
     "[22:57:20 WIB] Vina memilih [Skincare & Body Care] 'Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[22:57:16 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[13:54:04 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723499503130707976) (Tinted Lip Balm pH Changing Moisturizing Bibir Hitam).",
-    "[13:54:00 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[13:50:04 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Tinted Lip Balm pH Changing Moisturizing Bibir Hitam' (Riset Pasar Aktif (gemini-3.5-flash-lite))."
+    "[22:57:16 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli."
   ],
   "crew": {
     "nara": {

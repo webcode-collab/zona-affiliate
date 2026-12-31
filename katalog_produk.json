@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-130",
+    "kategori": "Perawatan Rambut",
+    "nama": "Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat",
+    "komisi_est": "15%",
+    "waktu_riset": "2026-12-31 14:29 WIB"
+  },
+  {
     "kode": "TOP-542",
     "kategori": "Personal Care & Body Care",
     "nama": "Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian",
@@ -131,12 +138,5 @@
     "nama": "Parfum Laundry & Pelicin Pakaian Tahan Lama",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-22 02:35 WIB"
-  },
-  {
-    "kode": "TOP-404",
-    "kategori": "Kecantikan & Perawatan Diri",
-    "nama": "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
-    "komisi_est": "15%",
-    "waktu_riset": "2026-12-21 13:32 WIB"
   }
 ]

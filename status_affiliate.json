@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2026-12-31 00:30:02 WIB",
+  "last_updated": "2026-12-31 14:33:49 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Cushion Matte Coverage Tinggi Tahan Lama & SPF 35",
     "Parfum Laundry & Pelicin Pakaian Tahan Lama",
     "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
     "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
@@ -23,29 +22,30 @@
     "Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
     "Paket Skincare Brightening & Glowing Viral TikTok",
     "Tumbler Stainless Vacuum 900ml dengan Sedotan",
-    "Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian"
+    "Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian",
+    "Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat"
   ],
   "watchlist": [
     {
-      "title": "[Personal Care & Body Care] Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian",
+      "title": "[Perawatan Rambut] Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 15% • 720p 30fps"
+    },
+    {
+      "title": "[Personal Care & Body Care] Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Kesehatan & Minuman] Tumbler Stainless Vacuum 900ml dengan Sedotan",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
+      "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Diri] Paket Skincare Brightening & Glowing Viral TikTok",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 4900,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
-    },
-    {
-      "title": "[Skincare & Body Care] Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi flash sale hemat banget dari 55 ribu jadi cuma 29 ribuan aja kak, buruan amankan sebelum naik!"
+      "balasan": "Lagi promo diskon 50% plus gratis ongkir kak, langsung cek keranjang kuning ya!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Isi 100ml botol spray praktis, formula tawas kristal alami plus niacinamide murni, no alkohol dan aman bumil busui."
+      "balasan": "Isi bersih 100ml, ekstrak ginseng alami dan mint segar."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Langsung klik logo keranjang kuning di pojok kiri bawah video ini buat klaim promo dan gratis ongkir ya kak!"
+      "balasan": "Tinggal klik keranjang kuning di bawah video ini, pilih variasi, lalu checkout ya kak!"
     }
   ],
   "logs": [
+    "[14:33:47 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[14:29:59 WIB] Vina memilih [Perawatan Rambut] 'Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
+    "[14:29:55 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[00:30:00 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[00:26:13 WIB] Vina memilih [Personal Care & Body Care] 'Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[00:21:58 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
@@ -97,10 +100,7 @@
     "[23:42:36 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Exfoliating Gel Gentle Pembersih Daki & Sel Kulit Mati' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[23:42:33 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[13:46:14 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723870818375256071) (Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan).",
-    "[13:46:10 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout).",
-    "[13:42:11 WIB] Vina memilih [Skincare & Body Care] 'Body Lotion Niacinamide & Glutathione Pemutih Kulit Instan' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[13:42:08 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[23:01:15 WIB] Maya selesai: Terkirim ke Draft TikTok Sandbox (ID: v_inbox_file~v2.7723643387789756424) (Body Serum Niacinamide Pemutih Badan Instant Tone Up Tahan Seharian)."
+    "[13:46:10 WIB] Bima merender video 720x1280 30fps: Promo Cepat 12s 720p 30FPS (Google Flow timeout)."
   ],
   "crew": {
     "nara": {

@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-977",
+    "kategori": "Skincare & Perawatan Wajah",
+    "nama": "Acne Spot Gel Salicylic Acid Meredakan Jerawat Meradang Cepat Kempes",
+    "komisi_est": "12% - 18%",
+    "waktu_riset": "2027-01-01 00:36 WIB"
+  },
+  {
     "kode": "TOP-130",
     "kategori": "Perawatan Rambut",
     "nama": "Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat",
@@ -131,12 +138,5 @@
     "nama": "Serum Retinol Anti Aging Pemudar Kerutan & Flek Hitam",
     "komisi_est": "15%",
     "waktu_riset": "2026-12-22 14:07 WIB"
-  },
-  {
-    "kode": "BEST-10",
-    "kategori": "Laundry & Kebersihan",
-    "nama": "Parfum Laundry & Pelicin Pakaian Tahan Lama",
-    "komisi_est": "12% - 18%",
-    "waktu_riset": "2026-12-22 02:35 WIB"
   }
 ]

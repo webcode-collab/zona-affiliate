@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-993",
+    "kategori": "Kecantikan & Perawatan Rambut",
+    "nama": "Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang",
+    "komisi_est": "12% - 18%",
+    "waktu_riset": "2027-01-02 00:50 WIB"
+  },
+  {
     "kode": "TOP-304",
     "kategori": "Kecantikan & Makeup",
     "nama": "Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
@@ -131,12 +138,5 @@
     "nama": "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-23 23:59 WIB"
-  },
-  {
-    "kode": "TOP-666",
-    "kategori": "Kecantikan & Perawatan Diri",
-    "nama": "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
-    "komisi_est": "15%",
-    "waktu_riset": "2026-12-23 00:18 WIB"
   }
 ]

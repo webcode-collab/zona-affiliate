@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2027-01-01 14:54:16 WIB",
+  "last_updated": "2027-01-02 00:53:50 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Sunscreen Spray SPF 50 PA++++ UV Protection Instant Cooling",
     "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
     "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
     "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
@@ -23,32 +22,33 @@
     "Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian",
     "Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat",
     "Acne Spot Gel Salicylic Acid Meredakan Jerawat Meradang Cepat Kempes",
-    "Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir"
+    "Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
+    "Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Makeup] Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
+      "title": "[Kecantikan & Perawatan Rambut] Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Skincare & Perawatan Wajah] Acne Spot Gel Salicylic Acid Meredakan Jerawat Meradang Cepat Kempes",
+      "title": "[Kecantikan & Makeup] Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5050,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Perawatan Rambut] Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat",
+      "title": "[Skincare & Perawatan Wajah] Acne Spot Gel Salicylic Acid Meredakan Jerawat Meradang Cepat Kempes",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
-      "dub_type": "Komisi 15% • 720p 30fps"
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Personal Care & Body Care] Deodorant Spray Tawas Niacinamide Pencerah Ketiak & Pengontrol Keringat Seharian",
+      "title": "[Perawatan Rambut] Hair Tonic Ginseng Anti Rontok & Penumbuh Rambut Cepat",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
-      "dub_type": "Komisi 15% - 20% • 720p 30fps"
+      "dub_type": "Komisi 15% • 720p 30fps"
     }
   ],
   "latest_promo": {
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon flash sale cuma 30 ribuan aja kak, langsung amankan sebelum habis!"
+      "balasan": "Lagi flash sale diskon sampai 50% di keranjang kuning kak, buruan amankan sekarang sebelum kembali ke harga normal!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Netto 3.8g dengan tekstur airy velvet creamy yang lembut, ringan, dan tidak lengket."
+      "balasan": "Isi jumbo 500ml kaya kandungan Hydrolyzed Keratin dan Argan Oil untuk menutrisi rambut rusak dan bercabang."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Langsung klik ikon keranjang kuning di pojok kiri bawah video ini ya kak!"
+      "balasan": "Langsung klik keranjang kuning di kiri bawah video ini, pilih jumlahnya, lalu checkout sebelum kupon gratis ongkir habis kak!"
     }
   ],
   "logs": [
+    "[00:53:49 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[00:50:01 WIB] Vina memilih [Kecantikan & Perawatan Rambut] 'Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[00:48:16 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[14:54:15 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[14:50:27 WIB] Vina memilih [Kecantikan & Makeup] 'Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir' (Riset Pasar Aktif (gemini-3.8-flash)).",
     "[14:48:14 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
@@ -97,10 +100,7 @@
     "[03:25:49 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[14:36:36 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[14:32:48 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Cushion Matte Coverage Tinggi Tahan Air & Samarkan Pori' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[14:32:45 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[08:18:10 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
-    "[08:14:25 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Mugwort Clay Mask Stick Pembersih Pori & Meredakan Jerawat Praktis' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[08:11:41 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli."
+    "[14:32:45 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli."
   ],
   "crew": {
     "nara": {

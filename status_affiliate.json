@@ -1,10 +1,9 @@
 {
   "office_open": true,
-  "last_updated": "2027-01-02 14:21:13 WIB",
+  "last_updated": "2027-01-02 23:51:45 WIB",
   "active_work": 0,
   "total_drafts": 41,
   "used_products": [
-    "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
     "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
     "Peel Off Mask Charcoal Pengangkat Komedo & Pengecil Pori",
     "Tisu Dapur Kompor Anti Minyak Bisa Dicuci",
@@ -23,29 +22,30 @@
     "Acne Spot Gel Salicylic Acid Meredakan Jerawat Meradang Cepat Kempes",
     "Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
     "Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang",
-    "Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir"
+    "Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir",
+    "Exfoliating Peeling Gel Angkat Sel Kulit Mati & Bersihkan Pori Wajah"
   ],
   "watchlist": [
     {
-      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir",
+      "title": "[Skincare & Perawatan Wajah] Exfoliating Peeling Gel Angkat Sel Kulit Mati & Bersihkan Pori Wajah",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 5200,
+      "dub_type": "Komisi 12% - 18% • 720p 30fps"
+    },
+    {
+      "title": "[Kecantikan & Perawatan Diri] Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir",
+      "url": "https://webcode-collab.github.io/zona-affiliate/",
+      "engagement_score": 5050,
       "dub_type": "Komisi 15% - 20% • 720p 30fps"
     },
     {
       "title": "[Kecantikan & Perawatan Rambut] Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
-      "engagement_score": 5050,
-      "dub_type": "Komisi 12% - 18% • 720p 30fps"
-    },
-    {
-      "title": "[Kecantikan & Makeup] Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
-      "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4900,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
     },
     {
-      "title": "[Skincare & Perawatan Wajah] Acne Spot Gel Salicylic Acid Meredakan Jerawat Meradang Cepat Kempes",
+      "title": "[Kecantikan & Makeup] Lip Velvet Matte Transferproof Tahan Seharian Samarkan Garis Bibir",
       "url": "https://webcode-collab.github.io/zona-affiliate/",
       "engagement_score": 4750,
       "dub_type": "Komisi 12% - 18% • 720p 30fps"
@@ -59,18 +59,21 @@
   "comment_replies": [
     {
       "topik": "Harga & Promo",
-      "balasan": "Lagi diskon jadi 30 ribuan aja kak dari harga normal, buruan di-checkout sebelum naik!"
+      "balasan": "Lagi flash sale dari harga normal 65rb jadi cuma 30 ribuan aja kak khusus checkout di keranjang kuning hari ini!"
     },
     {
       "topik": "Detail & Varian",
-      "balasan": "Netto 3.5ml dengan formula jelly gloss yang ringan dan melembapkan di bibir."
+      "balasan": "Isi bersih 50ml, formulasi AHA BHA PHA plus Centella Asiatica yang lembut dan aman dipakai 2-3 kali seminggu."
     },
     {
       "topik": "Cara Checkout",
-      "balasan": "Klik keranjang kuning di bawah video ini ya kak, terus pilih warna favoritmu!"
+      "balasan": "Langsung klik logo keranjang kuning di pojok kiri bawah video ini sebelum promo diskon dan gratis ongkirnya berakhir ya kak!"
     }
   ],
   "logs": [
+    "[23:51:44 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
+    "[23:47:55 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Exfoliating Peeling Gel Angkat Sel Kulit Mati & Bersihkan Pori Wajah' (Riset Pasar Aktif (gemini-3.8-flash)).",
+    "[23:41:07 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[14:21:12 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[14:17:27 WIB] Vina memilih [Kecantikan & Perawatan Diri] 'Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
     "[14:17:25 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
@@ -97,10 +100,7 @@
     "[00:36:56 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
     "[14:51:01 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
     "[14:47:16 WIB] Vina memilih [Skincare & Body Care] 'Sunscreen Gel SPF 50 PA++++ Melindungi dari UV & Cepat Meresap Tanpa White Cast' (Riset Pasar Aktif (gemini-3.5-flash-lite)).",
-    "[14:47:14 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli.",
-    "[03:30:45 WIB] Bima gagal: Pembuatan video Google Flow gagal: Google Flow timeout",
-    "[03:27:00 WIB] Vina memilih [Skincare & Perawatan Wajah] 'Moisturizer Gel Ceramide Cica Perbaiki Skin Barrier & Kemerahan' (Riset Pasar Aktif (gemini-3.8-flash)).",
-    "[03:25:49 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli."
+    "[14:47:14 WIB] Shift otomatis dimulai — Vina riset produk terlaris yang paling banyak dicari & dibeli."
   ],
   "crew": {
     "nara": {

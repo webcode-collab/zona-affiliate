@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-430",
+    "kategori": "Skincare & Perawatan Wajah",
+    "nama": "Exfoliating Peeling Gel Angkat Sel Kulit Mati & Bersihkan Pori Wajah",
+    "komisi_est": "12% - 18%",
+    "waktu_riset": "2027-01-02 23:47 WIB"
+  },
+  {
     "kode": "TOP-323",
     "kategori": "Kecantikan & Perawatan Diri",
     "nama": "Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir",
@@ -131,12 +138,5 @@
     "nama": "Deodorant Spray Tawas Niacinamide Pencerah Ketiak Alami Tahan Bau Seharian",
     "komisi_est": "12% - 18%",
     "waktu_riset": "2026-12-24 23:55 WIB"
-  },
-  {
-    "kode": "TOP-406",
-    "kategori": "Kecantikan & Perawatan Diri",
-    "nama": "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
-    "komisi_est": "15% - 20%",
-    "waktu_riset": "2026-12-24 13:52 WIB"
   }
 ]

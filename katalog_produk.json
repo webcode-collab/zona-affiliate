@@ -1,5 +1,12 @@
 [
   {
+    "kode": "TOP-323",
+    "kategori": "Kecantikan & Perawatan Diri",
+    "nama": "Lip Tint Jelly Glossy Tahan Lama & Melembapkan Bibir",
+    "komisi_est": "15% - 20%",
+    "waktu_riset": "2027-01-02 14:17 WIB"
+  },
+  {
     "kode": "TOP-993",
     "kategori": "Kecantikan & Perawatan Rambut",
     "nama": "Hair Mask Keratin Smooth Perawatan Rambut Rusak Kering & Mengembang",
@@ -131,12 +138,5 @@
     "nama": "Lip Tint Jelly Glossy Tahan Lama Anti Transfer & Melembabkan Bibir",
     "komisi_est": "15% - 20%",
     "waktu_riset": "2026-12-24 13:52 WIB"
-  },
-  {
-    "kode": "TOP-643",
-    "kategori": "Perawatan & Kecantikan",
-    "nama": "Acne Patch Hydrocolloid Bening Tipis Penyerap Nanah Jerawat Cepat Kempis",
-    "komisi_est": "12% - 18%",
-    "waktu_riset": "2026-12-23 23:59 WIB"
   }
 ]
